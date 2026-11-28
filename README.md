@@ -18,6 +18,71 @@
 06_工作流与参数/        ComfyUI 工作流 JSON、节点 schema、流程图
 ```
 
+> **参考图来源**：`01_角色参考图/` 中的部分剪影参考图由 **Qwen-Image 2.1** 文生图生成，
+> 再经脚本调色/平涂处理，非原作截图或设定集扫描件。
+
+## 测试环境
+
+本项目全部实测数据来自以下**低配置笔记本**，非高端工作站：
+
+| 项目 | 配置 |
+|---|---|
+| **GPU** | NVIDIA GeForce RTX 3070 Ti **Laptop** GPU |
+| **显存** | 8192 MiB（8 GB），实际可用约 7.9 GB |
+| **驱动** | 617.14 |
+| **功耗上限** | 142 W |
+| **内存** | 物理 23.26 GB（可用约 5–15 GB 波动）|
+| **页面文件** | 55.26 GB |
+| **系统** | Windows |
+
+> 选这个配置做参考，是因为 8 GB 显存是 AI 视频生成的最低门槛之一。
+> 本文档记录的显存峰值、分块策略、OOM 边界，都是在这个约束下测出来的。
+
+## 下载的 MiniMax H3 组件
+
+本项目实际用到以下组件，全部下载约 **78 GB**，按 ComfyUI 的 models 目录分类存放。
+
+### 主模型（diffusion_models）
+
+| 文件 | 大小 | 用途 |
+|---|---|---|
+| `minimax_h3_ref2va_pruned_w6a8.safetensors` | 14.89 GB | 一采主模型（ref2va：参考图/视频转音视频）|
+
+### 文本编码器（text_encoders）
+
+| 文件 | 大小 | 用途 |
+|---|---|---|
+| `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors` | 14.61 GB | 提示词编码 |
+
+### VAE
+
+| 文件 | 大小 | 用途 |
+|---|---|---|
+| `minimax_h3_video_vae_fp16.safetensors` | 4.85 GB | 视频 VAE（编解码画面）|
+| `minimax_h3_audio_vae_fp32.safetensors` | 0.56 GB | 音频 VAE（音视频联合生成）|
+
+### LoRA（8 步加速）
+
+| 文件 | 大小 | 用途 |
+|---|---|---|
+| `minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors` | 1.82 GB | 一采加速 LoRA，强度 0.7 |
+
+### Latent 超分模型（latent_upscale_models）
+
+| 文件 | 大小 | 用途 |
+|---|---|---|
+| `minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors` | 0.34 GB | 二采 latent 放大（2D 卷积，scale 1.43）|
+| `minimax_h3_latent_upscaler_3d_fp16.safetensors` | 0.64 GB | 二采 latent 放大（3D 版）|
+
+### 插件与其他依赖
+
+| 组件 | 说明 |
+|---|---|
+| ComfyUI 0.43.0 | 主框架 |
+| `Comfyui_Minimax_h3_latent_Upscaler` | 分块采样插件（`MMH3SplitUpscale` 等节点）|
+| `Nvidia_RTX_Nodes_ComfyUI` | RTX VSR 超分节点 |
+| ffmpeg | 拼接、裁尾、抽帧 |
+
 ## 技术栈
 
 - ComfyUI 0.43 + MiniMax H3（ref2va）
@@ -67,3 +132,13 @@ python join_final_2cai.py
 ## 许可
 
 代码与文档可自由使用。参考图与效果图仅作技术演示，请勿用于商业分发。
+
+## 二创声明
+
+- 本项目的**原片素材与音乐均来源于网络**，版权归原作者及版权方所有。
+- 本项目为**非商业性的技术交流与学习**，目的是探索低配置电脑（8 GB 显存）上进行
+  AI 视频换角色与超分的可行方案，为同配置用户提供参数参考。
+- 仓库内**不含**原片视频、音轨、动画截图或设定集扫描件；
+  仅包含工作流、脚本、技术文档，以及程序生成的剪影参考图与效果缩略图。
+- 如版权方认为内容不当，请联系删除，本人将立即配合处理。
+- 请勿将本项目产出的成品用于任何商业用途或二次分发。
