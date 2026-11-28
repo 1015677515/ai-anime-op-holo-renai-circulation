@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale mint-green background covered with pale pink handwritten kana, two figures of the same girl appear at once in the first few frames. One of them is a fading image of the girl from the previous shot, standing in the upper part of the frame with her face slowly fading away, and the other is the girl herself rising up from the bottom edge of the frame, her head coming into view first and then her face and shoulders. Once the fading image is gone the girl who rose from below is the only figure, and she opens her mouth, spreads both arms wide with her palms open, then brings her hands together in front of her chest with her eyes closed.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: she has long straight chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, and exactly one large fluffy brown wolf tail, which curls out behind her toward the right side of the frame. She has only one tail. She wears a pale cream blouse with a thick fluffy white fur collar, a deep red sash wrapped at her waist and tied in a large bow on her left hip, a long dark brown skirt, and brown boots.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video continues from the first frame of <Video 1>, and its first frame matches <Video 1> exactly. In the first frame the girl from the previous shot stands in the upper part of the frame against the pale blue background of that shot. From the second frame on the background becomes a pale mint-green around RGB 229 254 243 covered with pale pink handwritten kana, that girl fades away as a soft ghosted image until she is completely gone, and at the same time <Subject 2> rises up from the bottom edge of the frame, her head coming into view first and then her face and shoulders, until she is the only figure in the picture. She then opens her mouth, spreads both arms wide with her palms open, holds that open pose, brings both hands together in front of her chest with her fingers laced and her eyes closed, and holds that praying pose to the last frame.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pale mint-green background with its pale pink handwritten kana, the fading image of the previous girl, the rise of the new figure from the bottom edge, the open mouth, the wide spread arms, the bringing together of the hands and the closed-eye praying pose are all retained.
+<Subject 2>: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the one large fluffy brown wolf tail curling out toward the right side of the frame, the pale cream blouse with its thick fluffy white fur collar, the deep red sash bow on her left hip, the long dark brown skirt and the brown boots are all retained.
+The fading image at the start: fully_preserved - the girl from the previous shot is still visible in the upper part of the frame as a soft ghosted image whose face fades away first and whose outline then breaks up, and she is completely gone by the time the new figure is fully in view.
+Her two arms: fully_preserved - she has exactly two arms and two hands, she spreads both arms wide out to her sides with her palms turned up and her fingers open, then she brings both hands together in front of her chest with her fingers laced, and no third arm and no extra hand appears anywhere.
+Her face and her praying pose: fully_preserved - her mouth is open at first, then her eyes close and her brows relax as her hands come together in front of her chest, and she holds that closed-eye praying pose to the last frame.
+The pale mint-green background: fully_preserved - it replaces the pale blue of the first frame on the second frame, and from then on it stays the same pale mint-green tone around RGB 229 254 243 with the same pale pink handwritten kana drifting across it.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale mint-green background covered with pale pink handwritten kana.
+[Shot 1] During 00:00.000-00:03.042, the camera holds a static medium close shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The first frame matches <Video 1> exactly: the girl from the previous shot stands in the upper part of the frame against the pale blue background of <Video 1>. From the second frame on the background becomes a pale mint-green around RGB 229 254 243 covered with pale pink handwritten kana.
+The shot progresses in five stages inside this single fixed framing.
+First, during 00:00.000-00:00.208, the girl from the previous shot is still visible as a soft ghosted image in the upper part of the frame, her face fading away first and her outline breaking up, while the top of <Subject 2>'s head rises into the picture from the bottom edge of the frame.
+Then, during 00:00.208-00:00.458, the fading image is completely gone, and <Subject 2> has risen until her face and shoulders fill the frame, her mouth open and her eyes looking straight out of the picture.
+Then, during 00:00.458-00:00.833, she spreads both arms wide out to her sides with her palms turned up and her fingers open, her sleeves falling open and her fluffy white fur collar showing, and she holds that wide open pose.
+Then, during 00:00.833-00:01.667, she brings both hands in toward the middle and laces her fingers together in front of her chest, her elbows drawn in close to her body, her eyes closing and her brows relaxing.
+Finally, during 00:01.667-00:03.042, she holds her hands laced in front of her chest with her eyes closed and her face calm, and she keeps that praying pose to the last frame.
+
+Her hair and her costume stay clearly readable the whole time: her long chestnut-brown hair is drawn in flat colour blocks with clean separated strands, her two fluffy wolf ears stand upright on top of her head, exactly one large fluffy brown wolf tail curls out behind her toward the right side of the frame and no second tail appears anywhere, and her pale cream blouse, thick fluffy white fur collar, deep red sash bow and long dark brown skirt are all visible.
+She has exactly two arms and two hands for the whole shot: both arms spread wide out to her sides with her palms turned up and her fingers open, then both hands come together in front of her chest with her fingers laced, each hand has five fingers, the fingers are drawn as separate flat shapes with clean edges, and no third arm and no extra hand appears anywhere in any frame.
+Her face carries the whole range of the shot: her mouth open and her eyes looking out at first, then her eyes closing and her brows relaxing as her hands come together, and she holds that calm closed-eye expression to the last frame.
+The pale mint-green background is around RGB 229 254 243 with pale pink handwritten kana drifting across it, and it stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the girl in <Video 1>, showing on a plain pure white background a low-angle close-up that begins on her walking legs, then the camera pulls back and tilts up continuously so that her waist and then her torso come into view while she keeps walking; above her sits a large glowing title set in three broad characters in a Japanese Mincho-style serif face, drawn in white with a heavy soft pink halo, and a wide pale yellow horizontal bar and thin pastel arc lines sit in the background.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing] The target video is an edited version of <Video 1>. Two things change: the girl in the source video is replaced by <Subject 2>, and the first character of the glowing title becomes the character 狼 instead of 化, so the title reads 狼物語. The shot opens on an extreme close-up of her walking legs, and the camera pulls back and tilts up steadily so that her waist and then her torso come into view while she keeps walking.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing, the continuous pull-back, the upward tilt, the steady walking gait and the pastel background bars and arcs are retained; the original character's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+The title: partially_preserved - it keeps exactly the same position, the same overall width, the same character height, the same tight spacing between characters, the same thick white strokes, the same Japanese Mincho-style serif letterforms and the same heavy soft pink halo; only its first character changes from 化 to 狼.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a plain pure white background.
+[Shot 1] During 00:00.000-00:08.333, the camera starts at an extreme low angle very close to <Subject 2>'s feet and pulls back steadily and continuously for the whole shot while tilting slowly upward, so the framing widens from her feet to her torso. The camera does not pan, does not roll, does not zoom in and never stops moving.
+
+The glowing title in the upper part of the frame is written in a broad Japanese Mincho serif face: thick white strokes with clear serif terminals and strong thick-to-thin contrast. Its three characters sit tight against one another at exactly the same positions and the same scale as in <Video 1>. The first character is 狼, the second is 物 and the third is 語, so the whole title reads 狼物語. The title block is not widened, the characters are not spread apart and the characters are not enlarged. The small yellow characters tucked between them and the pale blue subtitle line beneath them stay exactly where they are in <Video 1>.
+
+The shot progresses in four stages inside this single continuous move:
+First, only her walking legs fill the frame: brown ankle boots stepping forward on the white background, the hem of a long dark brown skirt swinging just above her ankles, and the pale yellow horizontal bars sliding past behind her.
+Then the pull-back reveals her waist: the deep red sash tied in a large bow on her left hip becomes clearly readable, the long dark brown skirt opens and swings from side to side with each step, and the thin pastel arc lines drift behind her.
+Then her torso enters the frame: the pale pink blouse with its fluffy white fur collar fills the upper part of the picture, her chestnut-brown hair falls over her shoulders, and the tips of her two fluffy wolf ears appear at the top edge of the frame.
+Finally the camera settles on a medium shot of her upper body and the very top of her skirt, her fluffy brown wolf tail swinging behind her, and she keeps walking forward at a steady even pace until the last frame.
+Throughout the whole shot she walks at a steady pace with an even gait; the skirt swings softly from side to side with each step, the white background stays perfectly clean and blank white with no lettering, no script, no marks and no texture of any kind drawn on it except the title described above, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

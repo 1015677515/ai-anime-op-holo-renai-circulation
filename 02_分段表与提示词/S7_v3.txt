@@ -1,0 +1,21 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing an extreme close-up on a pale pink background: the lower half of a girls face with a thin brown stick held between her lips and one hand pinching its other end at the left edge, until the stick snaps and the bitten piece swings away.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes and pale skin. She wears a pale pink blouse with a fluffy white fur collar. The thin object in her lips is a golden stalk of wheat.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The lower half of the girls face is replaced by that of <Subject 2>, who holds a golden stalk of wheat between her lips; the stalk snaps partway through the shot and the bitten piece swings up toward the left edge while a few crumbs stay on her lips.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:00.667, the camera holds an extreme close-up that is almost completely still, framing only the lower half of <Subject 2>'s face from just below the nose down to the chin. The camera holds its pan, holds its tilt, holds its zoom and holds its roll.
+Chestnut-brown hair falls in flat colour blocks down both sides of the frame and across the top corners, and her pale pink sleeve shows at the bottom edge.
+The shot progresses in three stages inside this single framing:
+First, a thin golden stalk of wheat is held horizontally between her parted lips, its ear of grain pointing toward the left edge of the frame, and pale fingers pinch the stalk just outside the left edge so the hand is only partly visible.
+Then, a moment later, the stalk snaps: the bitten piece separates from her lips and swings up toward the upper-left corner of the frame while the fingers stay closed around it, and the short piece left in her mouth tilts slightly downward.
+Finally her lips stay slightly parted and hold that shape, a few small dark crumbs sit on her lower lip and chin and stay there for the rest of the shot, and nothing else moves.
+Throughout the whole shot the pose stays otherwise completely still; only the stalk snaps and the lips shift by a small amount, and every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,23 @@
+subject_definitions:
+<Video 1> is the source video being edited, one continuous shot of a girl walking on a pure white background.
+<Subject 1> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears her usual outfit.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 1> across one continuous shot. The glowing title is already large in the frame at the start, keeps shrinking slightly until it reaches its final size, and a short pale blue subtitle fades in beneath it. The background, the title text and the subtitle text all stay identical in every frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes.
+The background is a single flat pure-white field carrying the same pale pink handwritten kana at the same positions and the same density in every single frame. The background tone, its brightness and its colour are identical from the first frame to the last: there is no brightness shift, no colour drift, no vignetting and no seam where the tone changes at any point.
+The figure keeps taking small walking steps in the same spot on the ground at an even pace across the whole shot with no jump, no reset, no change of stride and no cut.
+[Shot 1] During 00:00.000-00:07.292, the camera holds one continuous framing of <Subject 1> walking on the white field. The shot moves through three stages inside this single framing.
+The glowing title is present from the very first frame: its three characters are 狼 first, 物 second and 語 third, so the whole title reads 狼物語, drawn in a broad Japanese Mincho serif face with thick white strokes, clear serif terminals and strong thick-to-thin contrast. Each of the three characters carries its own soft round halo of pale pink light, and each halo is a separate soft cloud that swells out around its own character and fades gently away into the surrounding white. The title stays exactly the same as in <Video 1> in every frame: same three characters, same face, same colour, same three pink halos.
+First, during 00:00.000-00:00.208, the title is still slightly larger than its final size and keeps shrinking steadily.
+Then, during 00:00.208-00:03.417, the title settles at its final size and stays completely still, and a short line of small pale blue subtitle text fades in directly beneath the title. The subtitle reads なでこスネイク in the same position, the same size and the same pale blue colour as in <Video 1>.
+Finally, during 00:03.417-00:07.292, the title, its three pink halos and the pale blue subtitle all stay completely still and unchanged, while <Subject 1> keeps taking small walking steps in the same spot on the ground and the framing holds.
+Throughout the whole shot every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, each hair strand of <Subject 1> separates as one clean line, and every frame reads as a single clean instant with sharp outlines. The pale pink kana of the background keep exactly the same strokes, the same positions and the same pale pink tone in every frame of the shot.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

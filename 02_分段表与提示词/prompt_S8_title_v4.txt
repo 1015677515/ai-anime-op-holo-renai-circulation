@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a white background a small girl walks in place inside a ring of pale pastel lines. Above her sits a large glowing title set in three broad characters in a Japanese Mincho-style serif face, drawn in white with a heavy soft pink halo. Underneath the title runs one short line of small pale blue subtitle text. The white background behind everything is covered with faint pink handwritten kana, and a wide pale yellow horizontal bar crosses the frame at the girl's waist level with a narrow pink vertical bar at its left.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly two things change: the small girl walking in place is replaced by <Subject 2>, and the first character of the large glowing title becomes the character 狼 instead of 化, so the title reads 狼物語. The second and third characters stay 物 and 語. Nothing else in the frame changes.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the exact spot where the small figure walks in place, the pale yellow horizontal bar, the narrow pink vertical bar, the pastel arc lines and the faint pink handwritten kana covering the background are all retained; the original character's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+The title: partially_preserved - it keeps exactly the same position, the same overall width, the same character height, the same tight spacing between characters, the same thick white strokes, the same Japanese Mincho-style serif letterforms and the same heavy soft pink halo; only its first character changes from 化 to 狼.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a white background.
+[Shot 1] During 00:00.000-00:01.583, the camera holds a completely static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot.
+
+The title is the one thing that must be drawn as text, and it is written in a broad Japanese Mincho serif face: thick white strokes with clear serif terminals and strong thick-to-thin contrast, each character glowing with a heavy soft pink halo that bleeds a long way outward, exactly as in <Video 1>. Its three characters are set tight against one another at the same positions and the same scale as in <Video 1>. The first character is 狼, the second is 物 and the third is 語, so the whole title reads 狼物語. The title block is not widened, the characters are not spread apart, the characters are not enlarged, and the halo is not reduced.
+
+Directly beneath the title, at the same place and the same small size as in <Video 1>, runs one short line of pale blue subtitle text reading ホロ ウルフ.
+
+Everything else in the frame is carried over from <Video 1> without being redrawn, moved, resized or restyled: the wide pale yellow horizontal bar keeps its exact height and thickness and still passes behind the girl at her waist level, the narrow pink vertical bar keeps its exact position at its left, the faint pink handwritten kana stay exactly as dense and as spread out as they are in <Video 1> and still cover the whole white background including the area above and around the title, and the thin pastel arc lines keep their exact positions.
+
+<Subject 2> stands at exactly the same spot as the small girl in <Video 1> and walks in place without travelling: her body stays at the same point of the frame, her legs take small alternating steps, the hem of her long dark brown skirt sways gently with each step, her chestnut-brown hair lifts slightly, and her fluffy brown wolf tail swings behind her. Her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay readable even at this small size.
+
+Throughout the whole shot nothing except the walking figure moves: the title, the pale blue subtitle, the yellow bar, the pink vertical bar, the handwritten kana and the arc lines are all frozen in place, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

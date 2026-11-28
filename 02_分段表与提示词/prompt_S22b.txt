@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background covered with pale blue handwritten kana, a girl sits facing the camera with both hands raised to the sides of her head, then turns her body to the side and lowers her head, then comes back round to the front with her hands raised again, and finally settles with her hands lowered in a smile. She has long chestnut-brown hair, two fluffy wolf ears, a large fluffy brown wolf tail, a pale cream blouse with a thick fluffy white fur collar, a deep red sash bow at her waist and a long dark brown skirt.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: she has long straight chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, and exactly one large fluffy brown wolf tail, which curls out behind her toward the right side of the frame. She has only one tail. She wears a pale cream blouse with a thick fluffy white fur collar, a deep red sash wrapped at her waist and tied in a large bow on her left hip, a long dark brown skirt, and brown boots.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video continues from the first frame of <Video 1>, and its first frame matches <Video 1> exactly: she sits facing the camera with both hands raised to the sides of her head, her long chestnut-brown hair around her face, and her two fluffy wolf ears upright. Her pose and her appearance carry straight through from the first frame without any change; only the background changes, going from the pale cream-yellow of the first frame to a pale blue covered with pale blue handwritten kana on the second frame, and that pale blue background then stays for the rest of the shot. During the shot she turns her body to the side and lowers her head with her hair swinging across the frame, then comes back round to the front with her mouth open, raises both hands in front of her chest with the sleeves of her blouse falling open, and finally settles with her hands lowered and her mouth in a smile.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pale blue background with its pale blue handwritten kana, the first pose with both hands at the sides of her head, the turn to the side, the swing of her hair, the return to the front, the raised hands and the final settled pose are all retained.
+<Subject 2>: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the one large fluffy brown wolf tail curling out toward the right side of the frame, the pale cream blouse with its thick fluffy white fur collar, the deep red sash bow on her left hip, the long dark brown skirt and the brown boots are all retained.
+Her hair: fully_preserved - it stays long, straight and chestnut brown for the whole shot, drawn in flat colour blocks with clean separated strands, and it swings across the frame when she turns her head and comes back when she turns to the front.
+Her hands: fully_preserved - both hands stay clean and readable with five fingers each, raised at the sides of her head at the start, then open in front of her chest in the middle of the shot, then lowered at the end.
+The pale blue background: fully_preserved - it replaces the pale cream-yellow of the first frame on the second frame, and from then on it stays the same pale blue tone around RGB 230 244 252 with the same pale blue handwritten kana drifting across it.
+Her pose at the cut: fully_preserved - her pose, her hair, her ears and her hands carry straight through from the first frame to the second without any jump or redraw, so only the background colour changes at that point.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale blue background covered with pale blue handwritten kana.
+[Shot 1] During 00:00.000-00:02.333, the camera holds a static medium close shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The first frame matches <Video 1> exactly: she sits facing the camera with both hands raised to the sides of her head, her long chestnut-brown hair falling around her face, and her two fluffy wolf ears upright on top of her head, against the pale cream-yellow background of <Video 1>. From the second frame on, the background becomes a pale blue around RGB 230 244 252 covered with pale blue handwritten kana, while her pose carries straight through without any jump.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.625, the background changes from the pale cream-yellow of the first frame to the pale blue around RGB 230 244 252 covered with pale blue handwritten kana, and without any break in her pose she turns her body to the side and lowers her head, her long chestnut-brown hair swinging across the frame in front of her face, her hands coming down from the sides of her head.
+Then, during 00:00.625-00:01.375, she comes back round to the front with her mouth open, her hair settling back around her shoulders, and she raises both hands in front of her chest with the sleeves of her pale cream blouse falling open and her fluffy white fur collar showing.
+Finally, during 00:01.375-00:02.333, she lowers both hands and settles facing the camera with her mouth in a smile, her deep red sash bow at her waist and her long dark brown skirt below, and she holds that pose to the last frame.
+
+Her hair and her costume stay clearly readable the whole time: her long chestnut-brown hair is drawn in flat colour blocks with clean separated strands, her two fluffy wolf ears stand upright on top of her head, exactly one large fluffy brown wolf tail curls out behind her toward the right side of the frame and no second tail appears anywhere, and her pale cream blouse, thick fluffy white fur collar, deep red sash bow and long dark brown skirt are all visible.
+Both of her hands stay clean and readable: each hand has five fingers, the fingers are drawn as separate flat shapes with clean edges, and her hands keep their shape as they rise and fall.
+Her face stays clearly readable: her eyes are open, and her mouth is open in the middle of the shot and closed in a smile at the end.
+The pale blue background is around RGB 230 244 252 with pale blue handwritten kana drifting across it, and it stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

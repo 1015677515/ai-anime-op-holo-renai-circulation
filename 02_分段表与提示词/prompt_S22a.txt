@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale cream-yellow background covered with pale pink handwritten kana, a girl lies on her side across the lower part of the frame and then sits up. At the start only her mint-green hair and her salmon pink jacket are in view, with her body lying horizontally across the bottom of the picture. She then rolls and lifts her head, her face coming into view as her hair spreads out, and she sits up facing the camera with her jacket falling open over a white blouse. At the end she raises both hands to the sides of her head and holds them there with a smile.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: she has long straight chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, and exactly one large fluffy brown wolf tail, which curls out behind her toward the right side of the frame. She has only one tail. She wears a pale cream blouse with a thick fluffy white fur collar, a deep red sash wrapped at her waist and tied in a large bow on her left hip, a long dark brown skirt that reaches her ankles, and brown boots.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is completely replaced by <Subject 2>: the mint-green hair, the salmon pink jacket, the white blouse and the pale skin of the source figure are all gone, and in their place <Subject 2> has long chestnut-brown hair, two fluffy wolf ears, exactly one large fluffy brown wolf tail curling out toward the right side of the frame, a pale cream blouse with a thick fluffy white fur collar, a deep red sash bow on her left hip and a long dark brown skirt. Everything else is carried over from <Video 1> unchanged: the pale cream-yellow background with its pale pink handwritten kana, the whole motion of lying on her side and sitting up, the spreading of her hair as she lifts her head, and the final pose with both hands raised to the sides of her head.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pale cream-yellow background with its pale pink handwritten kana, the pose of lying on her side across the lower part of the frame, the roll and the lift of her head, the spread of her hair, the sit-up facing the camera and the final pose with both hands raised to the sides of her head are retained; the mint-green hair, the salmon pink jacket, the white blouse and the pale skin are not.
+<Subject 2>: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the one large fluffy brown wolf tail curling out toward the right side of the frame, the pale cream blouse with its thick fluffy white fur collar, the deep red sash bow on her left hip, the long dark brown skirt and the brown boots are all retained.
+The pale cream-yellow background: fully_preserved - it stays the same pale cream-yellow tone around RGB 253 254 241 with the same pale pink handwritten kana drifting across it.
+The final pose: fully_preserved - she sits facing the camera with both hands raised to the sides of her head, her elbows out, and her mouth open in a smile, and she holds that pose to the last frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale cream-yellow background covered with pale pink handwritten kana.
+[Shot 1] During 00:00.000-00:02.333, the camera holds a static medium shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.458, she lies on her side across the lower part of the frame with her body horizontal, and at this stage her long chestnut-brown hair and the shoulder of her pale cream blouse are what fill the bottom of the picture, with her face turned away.
+Then, during 00:00.458-00:01.000, she rolls and lifts her head, her long chestnut-brown hair spreading out across the frame, her face coming into view with her two fluffy wolf ears upright, and she pushes herself up until she sits facing the camera with her pale cream blouse and its fluffy white fur collar in view.
+Finally, during 00:01.000-00:02.333, she sits facing the camera with her deep red sash bow at her waist and her long dark brown skirt below, she raises both hands to the sides of her head with her elbows out, and she holds that pose with her mouth open in a smile to the last frame.
+
+Her hair and her costume stay clearly readable the whole time: her long chestnut-brown hair is drawn in flat colour blocks with clean separated strands, her two fluffy wolf ears stand upright on top of her head, exactly one large fluffy brown wolf tail curls out behind her toward the right side of the frame and no second tail appears anywhere, and her pale cream blouse, thick fluffy white fur collar, deep red sash bow and long dark brown skirt are all visible.
+Both of her hands stay clean and readable in the final pose: each hand has five fingers, the fingers are drawn as separate flat shapes with clean edges, and her hands rest at the sides of her head.
+Her face stays clearly readable once it comes into view: her eyes are open and her mouth is open in a smile.
+The pale cream-yellow background is around RGB 253 254 241 with pale pink handwritten kana drifting across it, and it stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the figure is new.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

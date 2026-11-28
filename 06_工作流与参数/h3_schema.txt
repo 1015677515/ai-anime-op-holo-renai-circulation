@@ -1,0 +1,80 @@
+### MiniMaxH3FunControlNetApply  [model/patch/minimax]
+desc: Apply a MiniMax H3 Fun ControlNet to a text-to-video model as a model patch.
+  [required] model                        MODEL {}
+  [required] model_patch                  MODEL_PATCH {}
+  [required] vae                          VAE {}
+  [required] strength                     FLOAT {'default': 1.0, 'min': 0.0, 'max': 10.0, 'step': 0.01}
+  [required] start_percent                FLOAT {'default': 0.0, 'min': 0.0, 'max': 1.0, 'step': 0.001}
+  [required] end_percent                  FLOAT {'default': 1.0, 'min': 0.0, 'max': 1.0, 'step': 0.001}
+  [optional] control_video                IMAGE {}
+  [optional] mask                         MASK {}
+  [optional] source_video                 IMAGE {}
+
+### MiniMaxH3AddGuide  [model/conditioning/minimax]
+desc: Anchor an image, a short clip, audio, or a clip with its soundtrack at any frame of a MiniMax H3 video. Chain several nodes to anchor several frames.
+  [required] positive                     CONDITIONING {}
+  [required] latent                       LATENT {}
+  [required] frame_idx                    INT {'default': 0, 'min': -9999, 'max': 9999}
+  [optional] vae                          VAE {}
+  [optional] audio_vae                    VAE {}
+  [optional] image                        IMAGE {}
+  [optional] audio                        AUDIO {}
+
+### MiniMaxH3SigmaShift  [model/patch/minimax]
+desc: Set the video/audio flow shifts.
+  [required] model                        MODEL {}
+  [required] shift_video                  FLOAT {'default': 12.0, 'min': 0.01, 'max': 100.0, 'step': 0.01}
+  [required] shift_audio                  FLOAT {'default': 3.0, 'min': 0.01, 'max': 100.0, 'step': 0.01}
+
+### EmptyMiniMaxH3LatentAV  [model/latent/minimax]
+desc: Joint video+audio latent for MiniMax H3. Duration snaps to the model's 17k+5 frame grid at 24 fps.
+  [required] width                        INT {'default': 1344, 'min': 32, 'max': 16384, 'step': 32}
+  [required] height                       INT {'default': 768, 'min': 32, 'max': 16384, 'step': 32}
+  [required] length                       INT {'default': 124, 'min': 5, 'max': 3600, 'step': 17}
+
+### MiniMaxH3ReferenceToVideo  [model/conditioning/minimax]
+desc: <Picture i> / <Video k> / <Audio j> reference conditioning for MiniMax H3. Use the same tags when prompting.
+  [required] clip                         CLIP {}
+  [required] prompt                       STRING {}
+  [required] width                        INT {'default': 1344, 'min': 32, 'max': 16384, 'step': 32}
+  [required] height                       INT {'default': 768, 'min': 32, 'max': 16384, 'step': 32}
+  [required] length                       INT {'default': 124, 'min': 5, 'max': 3600, 'step': 17}
+  [required] ref_image_size               COMBO {'default': 'match'}
+  [optional] vae                          VAE {}
+  [optional] audio_vae                    VAE {}
+  [optional] ref_images                   COMFY_AUTOGROW_V3 {}
+  [optional] ref_videos                   COMFY_AUTOGROW_V3 {}
+  [optional] ref_video_audios             COMFY_AUTOGROW_V3 {}
+  [optional] ref_audios                   COMFY_AUTOGROW_V3 {}
+
+### MiniMaxH3ImageToVideo  [model/conditioning/minimax]
+desc: 
+  [required] clip                         CLIP {}
+  [required] vae                          VAE {}
+  [required] prompt                       STRING {}
+  [required] width                        INT {'default': 1344, 'min': 32, 'max': 16384, 'step': 32}
+  [required] height                       INT {'default': 768, 'min': 32, 'max': 16384, 'step': 32}
+  [required] length                       INT {'default': 124, 'min': 5, 'max': 3600, 'step': 17}
+  [optional] first_frame                  IMAGE {}
+  [optional] last_frame                   IMAGE {}
+
+### LoadVideo  [video]
+desc: 
+  [required] file                         COMBO {}
+
+### CreateVideo  [video]
+desc: Create a video from images.
+  [required] images                       IMAGE {}
+  [required] fps                          FLOAT {'default': 30.0, 'min': 1.0, 'max': 120.0, 'step': 1.0}
+  [optional] audio                        AUDIO {}
+  [optional] bit_depth                    COMBO {'default': 'auto'}
+  [optional] color_space                  COMBO {'default': 'sRGB'}
+  [optional] codec                        COMBO {'default': 'none'}
+
+### SaveVideo  [video]
+desc: Saves the input videos to your ComfyUI output directory.
+  [required] video                        VIDEO {}
+  [required] filename_prefix              STRING {'default': 'video/ComfyUI'}
+  [required] format                       COMFY_DYNAMICCOMBO_V3 {}
+  [optional] codec                        COMFY_DYNAMICCOMBO_V3 {}
+

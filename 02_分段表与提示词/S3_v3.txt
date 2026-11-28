@@ -1,0 +1,22 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing a girl on a pure white background covered with pink handwritten kana: a static side view in which she slides into the frame from the lower-left corner, settles on the floor with her legs stretched out to the right, and then raises her head to look at the camera.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>: she slides into a static side view from the lower-left, settles on the floor with her legs stretched out, and lifts her head to look at the camera.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:01.958, the camera holds a static side view from her left, looking at <Subject 2> at seated eye level. The camera holds its tilt, holds its zoom and holds its roll; its only motion is a slow steady truck to the right, so the pink handwritten kana of the background drifts past behind her.
+The shot progresses in four stages inside this single framing:
+First, at the lower-left corner of the frame only the rounded tip of one brown boot appears, and the rest of the picture is still the empty white background.
+Then her outstretched leg follows the boot in and the visible mass grows quickly as her calf, knee and thigh slide in from the lower-left, the hem of her black fur-trimmed skirt trailing behind the leg.
+Then her whole body slides in and settles onto the floor: both legs stretched out together toward the right side of the frame, knees slightly bent, torso leaning forward a little, one hand resting on her knee, head lowered so only the side of her face is visible, her dark blue top and red belt clearly readable.
+Finally she lifts her head and turns it toward the camera, revealing both red-amber eyes and a calm expression, while the camera keeps trucking slowly to the right; her fluffy brown wolf tail lies on the floor curled around her right hip, clearly attached at her lower back.
+Throughout the whole shot her silhouette stays at the same height in the frame and only travels sideways, the camera holds a constant tilt and a constant zoom, and every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

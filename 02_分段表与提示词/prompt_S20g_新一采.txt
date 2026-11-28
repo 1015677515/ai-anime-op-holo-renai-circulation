@@ -1,0 +1,55 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit: on a pure white background around RGB 249 249 250, two small full-body figures face the camera while a pale pink cross of two thick bands travels across the frame behind them. On the left stands a green-haired girl in an open pink jacket with cream fur cuffs over a white top and blue jeans, her hands folded together in front of her waist, shifting her weight slowly from one leg to the other. On the right stands a taller young man in a pale short-sleeved shirt with a notched hem and grey-brown trousers, his arms hanging loosely at his sides with one hand near his belt, standing completely still. Both figures drift steadily toward the right side of the frame and grow a little larger as the shot runs.
+<Picture 1> is the identity reference for the girl on the left: it defines her face, her hair, her wolf ears, her outfit colours and her proportions.
+<Picture 2> is the identity reference for the young man on the right: it defines his hair, his jacket, his shirt, his belt, his trousers, his boots and his overall muted grey-brown tone.
+<Subject 1> is Holo on the left, whose appearance comes from <Picture 1>: long straight chestnut-brown hair falling past her waist, red-amber eyes, two fluffy wolf ears upright on top of her head, a pale pink blouse with a thick fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt reaching her ankles, brown ankle boots and a fluffy brown wolf tail hanging behind her. Her position, pose, motion and screen size come from the green-haired girl on the left of <Video 1>: she keeps her hands folded together in front of her waist and shifts her weight slowly from one leg to the other.
+<Subject 2> is the tall young man on the right, whose appearance comes from <Picture 2>: one single flat deep greyish-brown tone around RGB 181 163 161 filling his whole inside evenly, whose outline reads as a tall young man with short pale hair and a soft fringe, a jacket worn open down the front over a pale shirt, a belt with a zigzag pattern at his waist, a small pouch hanging on his right hip, straight trousers and dark boots. His position, pose and screen size come from the taller figure on the right of <Video 1>, and he stands completely still with his arms hanging loosely at his sides.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The small figure on the left is replaced by <Subject 1>, Holo. The tall figure on the right is replaced by <Subject 2>, the flat grey-brown young man. Both keep the same spot, the same size and the same motion as their counterparts in <Video 1>: the girl on the left keeps her hands folded in front of her waist and sways slowly from one leg to the other, while the young man on the right stands completely still. Behind them a pale pink cross of two thick bands travels across the frame in the same order and at the same timing as in <Video 1>. Everything else is carried over from <Video 1> unchanged.
+
+retention_analysis:
+<Video 1>: partially_preserved - the pure white background, the two figures facing the camera, the rightward drift, the slight enlargement and the whole travel of the pale pink cross are retained; both figures' identities change.
+<Subject 1>: fully_preserved - the long chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar, the deep red sash bow on the left hip, the long dark brown skirt, the brown ankle boots and the fluffy brown wolf tail from <Picture 1> are retained.
+<Subject 2>: fully_preserved - the single flat deep greyish-brown tone around RGB 181 163 161, the short pale hair with its soft fringe, the jacket worn open over a pale shirt, the belt with its zigzag pattern, the pouch on his right hip, the straight trousers and the dark boots from <Picture 2> are retained as one flat tone with an outline.
+Holo's slow sway: fully_preserved - her hands stay folded together in front of her waist, her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, and her brown ankle boots stay planted on the same spot for the whole shot.
+The young man staying still: fully_preserved - he stands completely still for the whole shot, his shoulders level, his arms hanging loosely at his sides with one hand near his belt, his boots planted on the same spot.
+The rightward drift and enlargement: fully_preserved - the pair travels steadily toward the right side of the frame and grows a little larger from the first frame to the last.
+The pale pink cross: fully_preserved - the horizontal band enters from the right edge and thickens, the vertical band grows up from the bottom edge, the cross travels toward the left and passes out of the picture, and one thin horizontal band is left low in the frame at the end.
+The white background: fully_preserved - one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame, with one soft brightness across the whole picture.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background around RGB 249 249 250.
+
+[Shot 1] During 00:00.000-00:06.250, one continuous shot. The framing is a wide shot that eases in very slowly and drifts a little to the right, so both figures grow slightly larger and sit a little further right as the shot runs.
+
+Holo stands on the left as a small full-body figure facing the camera, her long chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, the pale pink blouse with its thick fluffy white fur collar around her neck, the deep red sash tied in a large bow on her left hip, the long dark brown skirt reaching her ankles, brown ankle boots and her fluffy brown wolf tail hanging behind her. Her hands stay folded together in front of her waist for the whole shot.
+Holo keeps a slow unhurried sway in place: her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, her brown ankle boots stay planted on the same spot, her long skirt and her fluffy wolf tail sway a little with each shift, and her hair lifts slightly. Her arms stay folded in front of her waist and her shoulders stay level.
+The young man stands on the right as a taller full-body figure facing the camera, one unbroken flat deep greyish-brown tone around RGB 181 163 161 from the top of his head to the soles of his boots, his inside one even flat colour throughout, his outline reading as a young man with short pale hair and a soft fringe, a jacket worn open down the front over a pale shirt, a belt with a zigzag pattern at his waist, a small pouch hanging on his right hip, straight trousers and dark boots.
+The young man stays completely still for the whole shot: his shoulders stay level, his head stays level, his arms hang loosely at his sides with one hand near his belt, and his boots stay planted on the same spot.
+
+At the same time the whole pair drifts steadily toward the right side of the frame and grows a little larger, so the left figure starts about the left third of the frame and ends nearer the centre, and both figures read slightly bigger at the last frame than at the first.
+
+The shot progresses in these stages inside this one continuous framing.
+First, during 00:00.000-00:00.250, the plain white background sits behind the two figures, with both of them alone in the frame.
+Then, during 00:00.250-00:01.250, a narrow pale pink horizontal band slides in from the right edge at about shoulder height and stops partway across the upper part of the frame.
+Then, during 00:01.250-00:01.750, that horizontal band thickens while a narrow pale pink vertical band grows up from the bottom edge of the frame.
+Then, during 00:01.750-00:02.250, the two bands meet and form one pale pink cross standing behind the figures on the right side of the frame.
+Then, during 00:02.250-00:03.500, the whole cross travels steadily toward the left while the horizontal band keeps thickening.
+Then, during 00:03.500-00:04.500, the cross keeps moving up and to the left, its vertical band edge coming close to the figures.
+Then, during 00:04.500-00:05.250, the cross passes out of the picture on the left, leaving only the horizontal band running across the frame.
+Finally, during 00:05.250-00:06.250, the remaining horizontal band slides down and thins out, so one thin pale pink line is left low in the frame at the last frame.
+
+Both bands are one flat even pale pink with hard clean edges and square corners, and they stay exactly horizontal and vertical.
+The white background stays one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame, with the same soft brightness across the whole picture and identical from frame to frame. Every horizontal row of the background carries the same tone as every other row, so the white reads as one continuous even surface from the top of the frame to the bottom.
+
+Holo reads clearly even though she is small in the frame: her wolf ears, her tail, her red-amber eyes and the deep red sash bow stay readable at this size, and she is drawn with the same level of finish as the young man beside her.
+The young man reads clearly even though he is small in the frame: the soft fringe of his hair, the open front of his jacket, the zigzag belt and the pouch on his hip stay readable as one flat grey-brown tone with a clean outline.
+Produce the entire composition as one video; each figure is drawn whole inside the frame and the background stays one continuous surface behind them.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

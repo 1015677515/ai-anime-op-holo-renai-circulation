@@ -1,0 +1,24 @@
+subject_definitions:
+<Video 1> is the source video being edited, one continuous shot of a girl walking on a pure white background.
+<Subject 1> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears her usual outfit.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 1> across one continuous shot: she walks steadily while a glowing title descends into the frame from the top edge and shrinks to its final size. The background and the title text both stay identical in every frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes.
+The background is a single flat pure-white field carrying the same pale pink handwritten kana at the same positions and the same density in every single frame. The background tone, its brightness and its colour are identical from the first frame to the last: there is no brightness shift, no colour drift, no vignetting and no seam where the tone changes at any point.
+The figure walks continuously at an even pace across the whole shot with no jump, no reset, no change of stride and no cut.
+[Shot 1] During 00:00.000-00:08.708, the camera holds one continuous framing of <Subject 1> walking steadily across the white field. The shot moves through four stages inside this single framing.
+First, during 00:00.000-00:03.833, <Subject 1> walks at a steady even pace. The whole upper part of the frame stays plain empty white in this stage.
+Then, during 00:03.833-00:04.500, she keeps walking at the same pace and the upper part of the frame still stays plain empty white.
+Then, during 00:04.500-00:08.208, a glowing title descends into the frame from the top edge. Only the lower ends of its strokes hang down from the top edge at first, then it keeps descending and shrinking steadily so that by 00:08.208 all three characters are complete and sit at their final size.
+The glowing title stays exactly the same as in <Video 1> in every frame: its three characters are 狼 first, 物 second and 語 third, so the whole title reads 狼物語, drawn in a broad Japanese Mincho serif face with thick white strokes, clear serif terminals and strong thick-to-thin contrast. Each of the three characters carries its own soft round halo of pale pink light, and each halo is a separate soft cloud that swells out around its own character and fades gently away into the surrounding white.
+Finally, during 00:08.208-00:08.708, the title settles at its final size and stays completely still, while <Subject 1> keeps taking small walking steps in the same spot on the ground and the framing holds.
+Throughout the whole shot every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, each hair strand of <Subject 1> separates as one clean line, and every frame reads as a single clean instant with sharp outlines. The pale pink kana of the background keep exactly the same strokes, the same positions and the same pale pink tone in every frame of the shot.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

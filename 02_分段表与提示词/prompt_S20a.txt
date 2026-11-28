@@ -1,0 +1,35 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background, two small full-body figures stand side by side and barely move, and a pale pink cross of two thick bands grows across the frame behind them. On the left stands a girl with mint-green hair in a salmon pink jacket over a white top and blue jeans with white shoes. On the right stands a taller figure in a deep greyish-brown silhouette, drawn as one flat tone with his hands in his pockets. The pink cross starts as a single narrow horizontal band entering from the right edge, thickens until it runs edge to edge, then a narrow vertical band grows up from the bottom edge and thickens until the two bands form one thick pale pink cross that spans the whole frame behind the two figures.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: a small full-body figure standing upright with her hands at her sides, long straight chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, and a fluffy brown wolf tail behind her. She wears a pale pink blouse with a thick fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt that reaches her ankles, and brown ankle boots.
+<Subject 3> is the tall figure on the right, whose appearance comes from <Picture 2>: a deep greyish-brown silhouette drawn as a single flat tone, standing upright with both hands in his pockets, his face and clothes readable only as soft flat shapes.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl on the left is completely replaced by <Subject 2>: the mint-green hair, the salmon pink jacket, the white top, the blue jeans and the white shoes are all gone, and in their place <Subject 2> stands as a small full-body figure in a pale pink blouse with a fluffy white fur collar, a deep red sash bow on her left hip, a long dark brown skirt and brown ankle boots. The tall figure on the right is replaced by <Subject 3>, the same deep greyish-brown flat silhouette with his hands in his pockets. Everything else is carried over from <Video 1> unchanged: the pure white background, the two figures standing side by side at the same size and in the same places, and the pale pink cross of two thick bands growing across the frame behind them.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pure white background, the two small figures standing side by side, their still poses, and the growth of the pale pink cross from one horizontal band to a full thick cross are retained; the original girl's mint-green hair, salmon pink jacket, white top, blue jeans and white shoes are not.
+<Subject 2>: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the fluffy wolf tail, the pale pink blouse with its fluffy white fur collar, the deep red sash bow on her left hip, the long dark brown skirt and the brown ankle boots are all retained, and she stays a small full-body figure at the same size and in the same place in the frame.
+<Subject 3>: fully_preserved - the deep greyish-brown silhouette stays one single flat tone with his hands in his pockets, at the same size and in the same place in the frame.
+The pale pink cross: fully_preserved - it starts as a narrow horizontal band entering from the right edge, thickens until it runs edge to edge, then a narrow vertical band grows up from the bottom edge and thickens until both bands form one thick pale pink cross behind the two figures, drawn in one flat pale pink tone.
+The pure white background: fully_preserved - it stays pure white around RGB 249 249 250 from edge to edge in every frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:03.750, the camera holds a static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The two figures stand still in the same places for the whole shot: <Subject 2> on the left at about one sixth of the frame height, and <Subject 3> on the right, a little taller, both standing upright with their feet on an invisible ground line.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:01.250, the background is pure white and only the two figures are visible: a narrow pale pink horizontal band enters from the right edge of the frame at about the height of their shoulders and slides leftward, growing wider as it comes, while the two figures stay completely still.
+Then, during 00:01.250-00:02.500, that horizontal band reaches the left edge and thickens until it runs from edge to edge across the whole frame, and at the same time a narrow pale pink vertical band starts to grow up from the bottom edge of the frame, widening as it rises behind the two figures.
+Finally, during 00:02.500-00:03.750, the vertical band reaches the top edge and thickens until the two bands meet and form one thick pale pink cross that spans the whole frame, and the two figures keep standing still in front of it with the cross running behind their bodies.
+
+Both figures stay completely still for the whole shot: they do not walk, do not turn, do not gesture and do not change their size or their place in the frame; only the pale pink bands grow and thicken.
+<Subject 2> stays clearly readable as a small full-body figure: her chestnut-brown hair, her two wolf ears, her pale pink blouse with its white fur collar, her deep red sash bow and her long dark brown skirt are all visible even at this small size, drawn in flat colour blocks with clean edges.
+<Subject 3> stays one single flat deep greyish-brown tone from head to feet, with no interior detail beyond the soft flat shapes of his face, his shirt and his trousers.
+The pale pink bands and the cross are drawn in one flat pale pink tone with clean straight edges and square corners, and they stay exactly horizontal and vertical.
+The background is pure white around RGB 249 249 250 and stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the two figures are new.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

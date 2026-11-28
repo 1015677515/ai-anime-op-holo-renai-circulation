@@ -1,0 +1,38 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a plain pure white background a girl walks on a spot inside a ring of pale pastel lines while the camera pulls back steadily and continuously, so the framing opens from a close-up of her legs to a distant full-body wide shot; in the second half of the shot a huge glowing title drops into the frame from the top edge and grows fully readable.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Picture 2> is the first frame of [Shot 1], showing <Subject 2> standing on a plain pure white background at the size and the spot she occupies when the shot opens.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. Two things change: the girl is replaced by <Subject 2>, and the first character of the glowing title in the upper part of the frame is 狼 instead of 化, so the title reads 狼物語. The camera pull-back, the walking gait, the pastel ring, the pale yellow horizontal bar and the plain white background are carried over from <Video 1> unchanged.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the continuous camera pull-back, the even walking gait on the spot, the pale pastel ring on the ground, the wide pale yellow horizontal bar and the plain pure white background are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject placement, subject size and background.
+The glowing title: partially_preserved - it keeps the same entry timing, the same descent from the top edge of the frame, the same steady shrink at the same pace, the same overall width, the same character height, the same tight spacing between the characters, the same thick white strokes, the same Japanese Mincho serif letterforms and the same soft pink halo; only its first character changes from 化 to 狼.
+The entire background of <Video 1>: fully_preserved, untouched and unaltered except for the single character swap described above.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a plain pure white background.
+[Shot 1] During 00:00.000-00:03.750, the camera pulls back steadily and continuously for the whole shot. The camera does not pan from side to side, does not roll, does not zoom in and never stops moving back.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with <Subject 2> at the same spot, at the same size, on the same plain white background.
+
+The task is a character replacement plus one single character swap in the title, nothing more. Take the frame of <Video 1> as it is, repaint only the walking figure as <Subject 2>, and change only the first character of the glowing title.
+
+The shot progresses in three stages inside this single continuous pull-back:
+First, during 00:00.000-00:01.375, the framing is still fairly close: <Subject 2> fills a large part of the frame, her brown ankle boots, the hem of her long dark brown skirt, the deep red sash and her pale pink blouse all clearly readable, and the wide pale yellow horizontal bar crosses the frame behind her. The whole upper part of the frame stays plain empty white in this stage.
+Then, during 00:01.375-00:02.167, a glowing title drops into the frame from the top edge: only the lower ends of its strokes hang down from the top edge, the characters are very large at this moment, and the pale pink light around them spreads wide across the upper white area.
+Finally, during 00:02.167-00:03.750, the title keeps descending and shrinks steadily so that by the last frame all three characters are complete, clearly readable and sitting well inside the upper part of the frame, while the camera has pulled back all the way to a distant full-body wide shot in which <Subject 2> is small and walks on the spot inside the ring of pale pastel lines.
+
+The glowing title is written in a broad Japanese Mincho serif face: thick white strokes with clear serif terminals and strong thick-to-thin contrast. The first character is 狼, the second is 物 and the third is 語, so the whole title reads 狼物語. Each of the three characters carries its own soft round halo of pale pink light, and each halo is a separate soft cloud that swells out around its own character and fades gently away into the surrounding white. The title block keeps exactly the same overall width, the same character height and the same tight character spacing as the title in <Video 1>: the title block is not widened, the characters are not spread apart and the characters are not enlarged. The small yellow characters tucked between the title characters stay exactly where they are in <Video 1>, at the same size and the same colour.
+
+Throughout the whole shot <Subject 2> walks on the spot inside the ring rather than travelling across it: she keeps taking small alternating steps in the same spot on the ground, and the change in her size within the frame comes only from the camera pull-back itself. The hem of her long dark brown skirt sways with each step, her chestnut-brown hair lifts and settles, and her fluffy brown wolf tail swings behind her. Her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay clearly readable.
+
+Every other element of the picture is carried over from <Video 1> unchanged and only follows the camera pull-back: the wide pale yellow horizontal bar keeps its exact thickness and its exact height relative to the figure, and the thin pastel arc lines keep their exact shape and their exact curvature. The scene is lit flat and evenly on the plain pure white background, and the white background stays bright and clean from edge to edge in every single frame.
+
+Do not add anything, do not remove anything and do not re-arrange anything. Only the walking figure and the first character of the title are new. Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

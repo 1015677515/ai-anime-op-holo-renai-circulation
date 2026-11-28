@@ -1,0 +1,33 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background with a soft cyan glow behind her, a girl holds a white cloth banner up in both hands in front of her face, lifts it above her head and ties it around her head as a headband; the banner carries three marks in a row along it: a teal character on the left, a small solid pink heart in the middle, and a teal character on the right.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, and two fluffy wolf ears on top of her head. She wears a pale pink blouse with a fluffy white fur collar. Her hair falls on both sides of her face and her eyes are red-amber.
+<Picture 2> is the lettering reference for the three marks on the white cloth banner: the teal character 贤 on the left, the small solid pink heart in the middle, and the teal character 狼 on the right. It only fixes the shapes and the order of the three marks, not the layout of the picture.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>. The white cloth banner, the two raised arms, the lift of the banner over her head and the motion of tying it into a headband are carried over from <Video 1> unchanged, and the pale blue background with its soft cyan glow stays as it is. The three marks on the white cloth are the teal character 贤, the small solid pink heart and the teal character 狼, in that order from left to right.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the two raised arms gripping the cloth, the lift of the banner from chin height to above the head, the tying motion into a headband and the pale blue background with its soft cyan glow are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - the long straight chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar and the readable face are retained.
+<Picture 2>: used as the lettering reference - the three marks on the cloth keep the same shapes, the same left-to-right order 贤, heart, 狼, the same size and the same teal and pink colours as <Picture 2>.
+The white cloth banner and its three marks: fully_preserved - the character 贤, the small solid pink heart and the character 狼 stay in the same left-to-right order, at the same size and in the same teal and pink colours on the white cloth in every frame where the banner is visible.
+The pale blue background with its soft cyan glow: fully_preserved in the same pale blue tone with the same soft glow behind her.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pale blue background with a soft cyan glow behind her.
+[Shot 1] During 00:00.000-00:01.333, the camera holds a completely static medium close-up of <Subject 2> from the chest up. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot opens on the white cloth banner held straight across her face at chin height, hiding the lower half of her face, with the teal character 贤 on the left of the cloth, the small solid pink heart in the middle and the teal character 狼 on the right.
+
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.292, both of her hands hold the cloth out at chin height and the banner hangs level across her face: the teal character 贤 sits on the left of the cloth, the small solid pink heart sits in the middle, and the teal character 狼 sits on the right, and only her eyes and the top of her head show above the cloth.
+Then, during 00:00.292-00:00.667, she lifts the banner steadily upward with both hands: the cloth rises past her eyes and reaches the top of her head, her face comes fully into view with her red-amber eyes open and her chestnut-brown hair falling on both sides, and the three marks 贤, the pink heart and 狼 stay in the same order on the cloth as it rises.
+Finally, during 00:00.667-00:01.333, the cloth settles around her head as a headband, both of her hands come down and rest at her sides, the three marks 贤, the pink heart and 狼 sit in a row across her forehead on the band, and her expression softens into a small calm smile.
+
+The white cloth is a plain flat white strip with soft folds that shift as it moves, drawn with hard clean edges and simple flat shading. The three marks on it are painted flat: the character 贤 in teal, the heart in solid pink with no outline, and the character 狼 in teal, each one upright, clearly formed and easy to read, in the same left-to-right order for as long as the cloth is in the picture.
+Her long straight chestnut-brown hair is drawn in flat colour blocks with clean separated strands, her two fluffy wolf ears sit on top of her head, and her face stays clearly readable in every frame.
+The scene is lit flat and evenly, and the pale blue background stays even and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

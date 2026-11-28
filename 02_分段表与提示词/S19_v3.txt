@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale mint-green background with pale blue handwritten kana at the left edge, the shot is an extreme close-up of a torso only, framed from just below the neck down to the waist, so the head and the legs are both out of frame. The figure wears a pale cream blouse around RGB 221 205 195 with a thick fluffy white fur collar around RGB 203 176 164 at the neck and a small dark red pouch hanging on a thin cord at the chest, and a deep red sash around RGB 118 58 52 wrapped around the waist and tied in a large bow on the left hip with its ends hanging down; long straight chestnut-brown hair around RGB 185 163 145 in the lit areas and RGB 153 115 76 in the shadowed strands falls past the shoulders in flat colour blocks on both the left and the right side of the frame. The two hands move in front of the body: they start low at the waist with the fingers spread wide and open, they rise in front of the chest and belly with the fingers still spread, then they close into two loose fists that come together in front of the chest just under the collarbone, and the fists hold there until the last frame.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Framed from just below the neck down to the waist, Holo's long straight chestnut-brown hair falls past her shoulders on both sides of the frame, over a pale cream blouse with a thick fluffy white fur collar, a small dark red pouch on a cord at her chest, and a deep red sash wrapped at her waist and tied in a large bow on her left hip. Everything stays exactly as it is in <Video 1>: the framing from just below the neck down to the waist, the pale mint-green background with its pale blue kana, and the whole motion of the hands, spread wide and low at the waist, rising in front of her body with the fingers open, then closing into two fists that come together in front of her chest.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the framing from just below the neck down to the waist, the rise of the hands from the waist to the chest, the spreading of the fingers and the closing of both hands into fists in front of the chest are retained exactly as in <Video 1>.
+Her costume: fully_preserved - the pale cream blouse, the thick fluffy white fur collar, the small dark red pouch on its cord and the deep red sash wrapped at her waist with its large bow on her left hip are all retained.
+Her hair: fully_preserved - it stays long, straight and chestnut brown for the whole shot, drawn in flat colour blocks with clean separated strands, hanging down on both sides of the frame in front of her blouse.
+Her two hands: fully_preserved - both hands stay clearly readable with five fingers each through the whole shot, spread wide and open while they rise, then closed into two loose fists in front of her chest.
+The pale mint-green background: fully_preserved - it stays the same pale mint-green tone around RGB 225 254 234 with the same pale blue handwritten kana at the left edge.
+The framing: fully_preserved - her head and her legs stay out of frame for the whole shot, and only her torso, her hands and the top of her chest appear.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale mint-green background.
+[Shot 1] During 00:00.000-00:01.250, the camera holds a static extreme close-up of the torso: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+The shot progresses in four stages inside this single fixed framing.
+First, during 00:00.000-00:00.458, both of her hands are low in front of her waist with the fingers spread wide apart and the palms turned a little toward each other, the deep red sash and its large bow on her left hip clearly visible behind them, and the fluffy white fur collar and the small dark red pouch readable at the top of the frame.
+Then, during 00:00.458-00:00.583, her hands close: the spread fingers curl in and both hands draw into two loose fists, one on each side, as they come up past her belly.
+Then, during 00:00.583-00:00.875, the two fists come together in front of her chest just under her collarbone and stay there, the knuckles of the two fists almost touching, the fluffy white fur collar sitting just above them and the pale cream blouse falling in soft folds below.
+Finally, during 00:00.875-00:01.250, the two fists hold together in front of her chest and rise a little, her hands staying closed, the fur collar and the small dark red pouch staying readable at the top of the frame, and the long chestnut-brown strands of her hair hanging down on both sides of the picture sway a little.
+
+Her hair and her costume stay clearly readable the whole time: her long straight chestnut-brown hair falls in flat colour blocks on both sides of the frame, the thick fluffy white fur collar sits around her neck as a soft even band, the pale cream blouse falls below it in flat colour blocks, the small dark red pouch hangs on its thin cord at her chest, and the deep red sash is wrapped at her waist with its large bow tied on her left hip and its ends hanging down.
+Both of her hands stay clean and readable: each hand has five fingers, the fingers are drawn as separate flat shapes with clean edges, and the hands keep their shape as they open and close.
+Her head and her legs stay out of frame the whole time; only her torso, her two hands, the top of her chest and the sash at her waist appear in the picture.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of hair resolves as one crisp line, each tuft of the fur collar reads as a separate soft shape, and each fold of the blouse keeps one flat tone with a hard clean edge.
+The scene is lit flat and evenly, and the pale mint-green background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing an extreme close-up on a pale pink background: a girls chest in a red jacket over a cream inner layer, with one hand reaching down and pressing flat on a colourfully striped book that lies open at the lower left of the frame.
+<Subject 2> is Holo. Only her hand, forearm and the front of her torso appear in this shot; her head is out of frame. She wears a pale pink blouse with a fluffy white fur collar and a deep red sash.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The hand, forearm and torso in the source video are replaced by those of <Subject 2>, whose hand rests flat on a colourfully striped book lying open at the lower left, in an almost completely still extreme close-up.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:00.917, the camera holds an extreme close-up that is almost completely still, framing only the chest and one hand of <Subject 2> on a pale pink background. The camera holds its pan, holds its tilt, holds its zoom and holds its roll.
+The upper half of the frame is filled by her pale pink blouse with its fluffy white fur collar and the deep red sash across her waist, with a cream inner layer visible at the neckline; the fabric folds are drawn in flat cel-shaded colour blocks with a single hard shadow tone.
+Her right arm reaches down from the upper right and her hand rests flat on a book that lies open at the lower left of the frame. The book is spread open so both facing pages are visible; its cover is striped in diagonal bands of blue, green, yellow and red with a white star at the corner, and her fingers spread across the page edge, pressing it flat.
+Throughout the whole shot the pose stays almost entirely still; the hand holds its position, the pages hold still and the arm holds its place, so the framing reads as a held close-up, and every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

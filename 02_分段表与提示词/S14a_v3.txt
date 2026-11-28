@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a plain white background Holo in her pale pink blouse sits small at a pale yellow desk writing on a sheet of paper, with a pink desk lamp leaning over from the left, a cup of pink pens and a small stack of colourful books at her right, and a window with pale pink curtains standing to the right of the desk; through the shot wide flat bands of pale blue, pale pink and pale mint green drift slowly across the picture from the right side toward the left, and a high pale yellow wall rail runs across the upper part of the frame.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, and two fluffy wolf ears on top of her head. She wears a pale pink blouse with a fluffy white fur collar. She sits leaning slightly forward over the desk with her head bowed toward the paper, and her whole seated figure stays small in the frame.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Holo sits behind the pale yellow desk at the left of the frame writing on a sheet of paper, her head bowed and her right hand moving in small even strokes, while wide flat bands of pale blue, pale pink and pale mint green drift slowly across the white background behind her. The pale yellow desk, the pink desk lamp, the cup of pink pens, the small stack of colourful books, the window with pale pink curtains, the pale yellow wall rail and the plain white background all stay exactly as they are in <Video 1>, and Holo's look matches <Picture 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the static distant wide framing, the seated posture over the desk, the writing motion of her hand, the pale yellow desk, the pink desk lamp, the cup of pink pens, the stack of colourful books, the curtained window, the pale yellow wall rail and the drifting pale blue, pale pink and pale mint green bands are retained exactly as in <Video 1>.
+<Subject 2>: fully_preserved - the long straight chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar and the small seated silhouette are retained.
+The plain white background and the drifting colour bands: fully_preserved - the background stays plain white and the wide flat bands of pale blue, pale pink and pale mint green keep drifting slowly from the right side of the picture toward the left side at the same even pace.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a plain white background.
+[Shot 1] During 00:00.000-00:03.708, the camera holds a completely static distant wide shot: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+<Subject 2> sits behind the pale yellow desk at the left of the frame, leaning slightly forward with her head bowed over a sheet of paper, and her right hand moves in small even strokes as she writes. Her chestnut-brown hair falls forward over her shoulders, her two fluffy wolf ears sit on top of her head, and her whole seated figure is small in the frame against the white background.
+On the desk beside her, the pink desk lamp leans over from the left, the cup of pink pens stands in front of it and the small stack of colourful books sits at her right. The window with pale pink curtains with a pale blue sky and soft white clouds behind them stands to the right of the desk, and a pale yellow wall rail runs across the upper part of the frame above the window.
+Wide flat bands drift slowly across the picture through the whole shot, drawn as broad solid rectangles with hard clean edges: a pale blue vertical band, a pale pink horizontal band and a pale mint green vertical band, each one sliding steadily from the right side of the frame toward the left side at an even pace, passing behind the desk and the window as they go, and each band keeps its flat even colour and its crisp edge the whole time it is in the picture.
+Her long straight chestnut-brown hair is drawn in flat colour blocks with clean separated strands, and her seated silhouette stays clearly readable against the white background in every frame.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of hair resolves as one crisp line, each contour of the lamp, the cup, the books and the window frame resolves as one crisp line with a sharp boundary, and each band keeps one flat even fill with a hard clean edge.
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

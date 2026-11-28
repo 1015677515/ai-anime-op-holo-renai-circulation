@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a white background a girl walks across the frame inside a ring of pale pastel lines, her long coat swinging behind her, and the upper part of the frame carries the artwork that is already there in <Video 1>.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which one single thing changes: the girl walking across the frame is replaced by <Subject 2>. Everything else in the frame is copied across untouched.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the walking route across the frame, the camera framing, and the whole background are retained exactly as they are; the original character's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+The entire background and upper artwork of <Video 1>: fully_preserved, untouched and unaltered.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a white background.
+[Shot 1] During 00:00.000-00:03.750, the camera holds a wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot; the only thing that moves through the frame is the walking figure.
+
+The task is a character replacement, nothing more. Take the frame of <Video 1> as it is and repaint only the walking figure as <Subject 2>.
+
+<Subject 2> walks across the frame along exactly the same route and at exactly the same pace as the girl in <Video 1>: she enters from the left side, crosses toward the right, and keeps walking with small even steps while her long dark brown skirt sways from side to side, her chestnut-brown hair lifts and settles with each step, and her fluffy brown wolf tail swings behind her. Her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay clearly readable. Her brown ankle boots step forward one after the other on the pale line of the ground.
+
+Every other pixel of the frame is carried over from <Video 1> without being redrawn, moved, resized or restyled: the pale yellow horizontal bar keeps its exact height and thickness, the narrow pink vertical bar keeps its exact position, the faint pink handwritten kana keep their exact density and placement, the thin pastel lines keep their exact positions, and the entire artwork in the upper half of the frame keeps its exact position, scale and proportions.
+
+Do not add anything, do not remove anything and do not re-arrange anything. Only the walking figure is new. Throughout the whole shot nothing except that figure moves, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

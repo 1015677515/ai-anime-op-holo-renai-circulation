@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background around RGB 213 235 241 with soft white shapes and clear blue shapes, Holo in one pink palette rises into the frame from below, so the shot opens on a nearly empty pale blue field with only a thin dark vertical line at the left, then her red-pink boots and legs come into view at the bottom, then her long skirt, then her blouse and her arms, and by the end her whole figure stands facing the camera framed from the top of her head down past her hips, with both arms held out horizontally on either side while the long sleeves of her coat fly out past her wrists. Behind her stands one large pale blue silhouette figure to the right. In this shot her whole figure is painted in one pink palette that follows the shading of her outfit: her hair is a mid pink around RGB 228 153 158, her blouse is a pale pink around RGB 251 217 218, the thick fluffy fur collar is the lightest near-white pink around RGB 251 232 232, the sash bow on her left hip is a deep rose, and her long skirt is a deeper rose-red, darker than the blouse.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Holo in one pink palette rises into the frame from below against the pale blue background with its soft white and clear blue shapes: the shot opens on a nearly empty field, then her red-pink boots and legs appear at the bottom, then her long rose-red skirt, then her blouse and her arms, and by the end her whole figure stands facing the camera framed from the top of her head down past her hips with both arms held out horizontally and the long sleeves flying out past her wrists, her two fluffy wolf ears upright on top of her head, her long pink hair falling past her waist, the near-white fur collar bunched around her neck, the deep rose sash bow on her left hip and her fluffy tail swinging out behind her, while the large pale blue silhouette figure behind her to the right keeps rising too. Everything else stays exactly as it is in <Video 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the pale blue background around RGB 213 235 241 with its soft white shapes and clear blue shapes held at one steady brightness, the thin dark vertical line at the left of the first frames, the rise of her figure from below into the final standing framing, the horizontal spread of both arms, the sleeves flying out past her wrists, and the large pale blue silhouette figure standing behind her to the right are all retained exactly as in <Video 1>.
+Her pink palette: fully_preserved - her hair stays a mid pink around RGB 228 153 158, her blouse a pale pink around RGB 251 217 218, the fluffy fur collar the lightest near-white pink around RGB 251 232 232, the sash bow a deep rose, and her long skirt a deeper rose-red.
+Her two fluffy wolf ears: fully_preserved - exactly two ears stand upright on top of her head, tall narrow triangles with a soft furry outline, filled with the same pink as her hair.
+Her tail: fully_preserved - exactly one large fluffy tail swings out to the right behind her.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pale blue background with soft white shapes and clear blue shapes.
+[Shot 1] During 00:00.000-00:06.583, the camera holds a fixed framing: the horizon, the scale and the lateral position stay fixed from the first frame to the last, and only her figure moves up through the picture.
+The shot progresses in four stages.
+First, during 00:00.000-00:00.833, the frame is almost empty pale blue with soft white shapes and clear blue shapes, and only a thin dark vertical line hangs at the left edge of the picture.
+Then, during 00:00.833-00:02.500, her red-pink boots and her legs come up into view at the bottom of the frame, then her long rose-red skirt rises after them, the hem swaying as it comes up, and behind her the large pale blue silhouette figure begins to rise as well.
+Then, during 00:02.500-00:04.583, her blouse and her arms come into view: the near-white fur collar appears around her neck, her long pink hair rises into the frame on both sides, her two fluffy wolf ears come up on top of her head, the deep rose sash bow appears on her left hip, and her arms spread out horizontally on either side with the long sleeves flying out past her wrists.
+Finally, during 00:04.583-00:06.583, her whole figure stands facing the camera framed from the top of her head down past her hips, holding both arms out horizontally with the sleeves flying out past her wrists, her two ears upright, her fur collar bunched soft and furry around the base of her neck, the sash bow on her left hip, her fluffy tail swung out to the right behind her, and she holds that pose to the last frame while the large silhouette figure keeps rising behind her.
+
+The large silhouette figure behind her is one single flat pale blue tone filling its whole inside, with the outline reading as a tall figure with long hair, and its lineart stays only at its outer contour.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of hair resolves as one crisp line with a fine pointed tip, each tuft of the fur collar and of the tail reads as a separate soft shape, and each fold of the coat and of the skirt keeps one flat tone with a hard clean edge.
+The pale blue background stays one single even tone around RGB 213 235 241 across the whole shot: the same tone fills the frame behind her from the first frame to the last, with the same soft white shapes and the same clear blue shapes held at the same place, the same size and the same brightness in every single frame, and the lighting on the background keeps one steady level from edge to edge throughout.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

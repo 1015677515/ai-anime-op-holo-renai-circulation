@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: a top-down view of a pale blue desktop scattered with pale lavender kana, where a hand opens a notebook, the page turns to show handwritten lines and a burst of purple ink, and the shot cuts to a plain cream field carrying three large marks in a row: the teal character 贤 on the left, a solid pink heart in the middle, and the teal character 狼 on the right.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. A hand opens a notebook on the pale blue desktop, the page turns to show a page of thin green ruled lines with handwriting and a burst of purple ink, and the shot then cuts to a plain cream field with the three large marks 贤, a solid pink heart and 狼 in a row. The desktop items, the notebook, the hand, the ink burst, the three marks and their colours all stay exactly as they are in <Video 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the pale blue desktop with its scattered lavender kana, the notebook with its pale cover and its ruled inner page, the purple ballpoint pen, the pink pencil case, the small eraser, the hand that turns the page, the handwriting and the burst of purple ink, and the plain cream field with the three marks are all retained exactly as in <Video 1>.
+The three marks: fully_preserved - the teal character 贤, the solid pink heart and the teal character 狼 stay in that left-to-right order, at the same size, in the same teal and pink colours and in the same upright shapes in every frame where they appear.
+
+detailed_description:
+The target video is a flat 2D cel-shaded anime illustration with hard edges, thin uniform lineart and simple flat shading, seen from directly above the desktop. Every colour is one flat even fill and every shadow is a single flat tone with a hard clean edge.
+[Shot 1] During 00:00.000-00:00.875, the camera holds a completely static top-down shot of the desktop: the framing, the angle and the scale stay fixed, and the only motion inside the frame comes from the hand and the page.
+
+During 00:00.000-00:00.375, a notebook with a pale cover lies at the lower left, a purple ballpoint pen lies at the upper left pointing toward the lower right, a tall pink pencil case stands at the upper right, and a small eraser sits at the right; a hand holds the corner of the cover and lifts it, and the pale lavender kana scattered across the pale blue desktop stay in their places.
+During 00:00.375-00:00.875, the cover is open and the inner page is fully in view: thin even green ruled lines cross the page from edge to edge, a row of small rounded handwriting runs along the upper part of the page, a small pink heart sits at the upper left of the page, and a dense burst of purple ink spreads across the right half of the page, its strokes fine and radiating outward; the corner of the page still lifts slightly under the hand at the lower right, and the purple pen, the pink pencil case and the eraser keep their places around the notebook.
+
+[Shot 2] At 00:00.917, the picture cuts to a plain cream field that fills the frame, and the three large marks sit in a row across it: the teal character 贤 on the left, a solid pink heart in the middle and the teal character 狼 on the right, each one upright, clearly formed and easy to read, in that order and at that size until the last frame. The camera holds a completely static shot for this second shot as well.
+
+Every edge in both shots stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

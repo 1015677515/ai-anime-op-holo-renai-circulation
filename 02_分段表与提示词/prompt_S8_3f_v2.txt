@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background a small girl stands inside a ring of pale pastel lines and walks on the spot, a wide pale yellow horizontal bar passes behind her at her waist level, a narrow pink vertical bar stands at its left, and the upper part of the frame carries the glowing title artwork that is already there in <Video 1>.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Picture 2> is the first frame of [Shot 1], showing <Subject 2> standing on a pure white background at the size and the spot she occupies when the shot opens.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. Two things change: the girl who stands and walks on the spot is replaced by <Subject 2>, and the first character of the glowing title in the upper part of the frame becomes the character 狼 instead of 化, so the title reads 狼物語. Everything else in the frame is copied across untouched.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the exact spot where the figure stands, the pure white background, the pale yellow horizontal bar, the narrow pink vertical bar and the pastel arc lines are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject placement and background.
+The entire background and upper title artwork of <Video 1>: fully_preserved, untouched and unaltered except for the single character swap described above.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background.
+[Shot 1] During 00:00.000-00:03.000, the camera holds a completely static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with <Subject 2> at the same spot, at the same size, on the same plain white background.
+
+The task is a character replacement plus one single character swap in the title, nothing more. Take the frame of <Video 1> as it is, repaint only the standing figure as <Subject 2>, and change only the first character of the glowing title.
+
+<Subject 2> stands where she stands in <Picture 2> and walks on the spot without travelling: her body stays at that same point of the frame, her legs take small alternating steps, her hem of her long dark brown skirt sways gently with each step, her chestnut-brown hair lifts slightly, and her fluffy brown wolf tail swings behind her. Her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay readable even at this small size.
+
+The glowing title in the upper part of the frame is written in a broad Japanese Mincho serif face: thick white strokes with clear serif terminals and strong thick-to-thin contrast. Its three characters sit tight against one another at exactly the same positions and the same scale as in <Video 1>. The first character is 狼, the second is 物 and the third is 語, so the whole title reads 狼物語. The title block is not widened, the characters are not spread apart and the characters are not enlarged. The small yellow characters tucked between them and the pale blue subtitle line beneath them stay exactly where they are in <Video 1>.
+
+Every other pixel of the frame is carried over from <Video 1> without being redrawn, moved, resized or restyled: the pale yellow horizontal bar keeps its exact height and thickness, the narrow pink vertical bar keeps its exact position, the faint pink handwritten kana keep their exact density and placement, the thin pastel lines keep their exact positions, and the entire artwork in the upper half of the frame keeps its exact position, scale and proportions.
+
+The scene is lit flat and evenly on a pure white background, and the white background stays bright and clean from edge to edge in every single frame.
+
+Do not add anything, do not remove anything and do not re-arrange anything. Only the standing figure is new and only the first title character differs. Throughout the whole shot nothing except that figure moves, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: a flat typographic transition on a plain pale mint background, where a wide pale pink panel slides in across the picture and the thin white lettering on it changes from the word LIKE? to the word LOVE?.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The picture is a flat graphic transition showing only colour fields and lettering: the pale mint background, the pale pink panel that slides in, and the thin white lettering all stay exactly as they are in <Video 1>, and the lettering keeps the same two words in the same order, first LIKE? and then LOVE?.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the plain pale mint background, the wide pale pink panel with its straight angled leading edge, and the thin white uppercase lettering with its question marks are retained exactly as in <Video 1>, including the moment the lettering changes from LIKE? to LOVE?.
+The composition: fully_preserved - the panel keeps the same size, the same angle and the same travel across the picture, and the lettering keeps the same place on the panel.
+
+detailed_description:
+The target video is a flat 2D graphic animation: solid even colour fields with hard clean edges, thin uniform white lettering, and a frame that holds only colour fields and lettering. Every colour is one flat even fill and every edge is a straight clean line.
+[Shot 1] During 00:00.000-00:01.625, the camera holds a completely static shot: the framing, the angle and the scale stay fixed from the first frame to the last.
+
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.500, the whole picture is a plain pale mint field, and the thin white uppercase word LIKE? with its question mark sits in the left half of the frame, set in tall narrow letters with wide even spacing.
+Then, during 00:00.500-00:00.833, a wide pale pink panel slides in and covers most of the picture: it is one flat even pink field with a straight angled leading edge, and the thin white uppercase letters L, O, V, E and a question mark are drawn on it, so the word on the panel reads LOVE?.
+Finally, during 00:00.833-00:01.625, the pale pink panel fills the whole picture and the thin white word LOVE? sits centred on it, upright and clearly legible, and it holds that position and that shape until the last frame.
+
+The lettering is a single even weight of thin white line on both panels, the same height and the same spacing in both words, and every letterform stays sharp and clearly readable in every frame. The pale pink panel keeps one flat even tone across its whole surface, and the pale mint field keeps one flat even tone wherever it still shows.
+
+The scene is lit flat and evenly. Every edge stays sharp and clean: each boundary resolves as one crisp straight line, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

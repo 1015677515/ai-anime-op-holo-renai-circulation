@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the girl in <Video 1>, a small figure standing in the middle of a pure white background covered with faint pink handwritten kana, inside a ring of pale pastel lines and behind a wide pale yellow horizontal bar.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Picture 2> is the first frame of [Shot 1], showing <Subject 2> standing on a pure white background at the size and the spot she occupies when the shot opens.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. The girl who stands and walks on the spot in <Video 1> is replaced by <Subject 2>, the opening frame reproduces <Picture 2>, and every other element of the picture is carried over from <Video 1> unchanged.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the exact spot where the figure stands, the pure white background, the pale yellow horizontal bar, the narrow pink vertical bar and the pastel arc lines are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject placement and background.
+The entire background and upper artwork of <Video 1>: fully_preserved, untouched and unaltered.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background.
+[Shot 1] During 00:00.000-00:03.000, the camera holds a completely static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with <Subject 2> at the same spot, at the same size, on the same plain white background.
+
+The task is a character replacement, nothing more. Take the frame of <Video 1> as it is and repaint only the standing figure as <Subject 2>.
+
+<Subject 2> stands where she stands in <Picture 2> and walks on the spot without travelling: her body stays at that same point of the frame, her legs take small alternating steps, the hem of her long dark brown skirt sways gently with each step, her chestnut-brown hair lifts slightly, and her fluffy brown wolf tail swings behind her. Her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay readable even at this small size.
+
+Every other pixel of the frame is carried over from <Video 1> without being redrawn, moved, resized or restyled: the pale yellow horizontal bar keeps its exact height and thickness, the narrow pink vertical bar keeps its exact position, the faint pink handwritten kana keep their exact density and placement, the thin pastel lines keep their exact positions, and the entire artwork in the upper half of the frame keeps its exact position, scale and proportions.
+
+Do not add anything, do not remove anything and do not re-arrange anything. Only the standing figure is new. Throughout the whole shot nothing except that figure moves, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

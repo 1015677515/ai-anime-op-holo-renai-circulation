@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing a girl on a pure white background covered with pink handwritten kana: a low-angle shot from near the ground looking up at her from behind as she walks away, her hands clasped behind her back, her skirt swaying, until she turns her head over her shoulder and smiles at the camera.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>: a low-angle shot looking up at her from behind as she walks away with her hands clasped behind her back, then her turning her head over her shoulder and smiling at the camera.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:00.833, the camera sits just above the ground and looks slightly upward at <Subject 2> from behind as she walks away from it. The camera holds its framing; the only camera motion is a slow continuous tilt upward. The frame is filled from the bottom by her walking legs: her bare legs stepping forward, her brown boots, and the hem of her black fur-trimmed skirt swinging just above her knees. The skirt lifts into a wide bell as she steps, the black fur trim catching the air, her hands clasped at the small of her back. The camera tilts slowly upward until her upper back and the back of her chestnut-brown hair fill the frame, her two fluffy wolf ears visible at the top of her head and her fluffy brown wolf tail swinging behind her.
+[Shot 2] At 00:00.833, the shot changes to a static medium close-up of <Subject 2>, only her head and shoulders in the frame. The head-turn is the only motion: she is seen from behind with the back of her chestnut-brown hair filling most of the frame, then she turns her head from left to right, the profile of her face slides into view, one red-amber eye appears, then both red-amber eyes and the whole front of her face become visible, her hair settling across her shoulders and her wolf ears swivelling slightly, and finally she faces the camera directly with a warm smile.
+[Shot 3] At 00:01.500, the shot returns to the low-angle view of <Subject 2> walking away, her chestnut-brown hair and fluffy brown wolf tail filling the frame, and the camera holds until the last frame.
+Throughout the whole video every silhouette edge stays sharp and clean, each hair strand resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale pink background a figure leaps and runs through the frame, drawn in one flat pale mint green palette; the shot opens on a lower body seen from a steep angle with only a pair of legs and boot cuffs inside the frame, and as the figure drops into view the whole body comes into the picture, leaning forward into a long sprint while the long garment behind the back keeps swinging out and settling as the legs cycle steadily.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>. She is a girl with long straight hair that reaches her waist, two large fluffy wolf ears standing upright on top of her head, and a large fluffy wolf tail. She wears a pale pink blouse with a thick fluffy white fur collar around her neck, a deep red sash tied in a large bow on her left hip, a long dark brown skirt that reaches her ankles, and brown ankle boots. In this shot her whole outfit keeps exactly that shape and every piece of it is repainted in the one flat pale mint green palette: the blouse is the palest mint, the thick fluffy fur collar is the lightest near-white mint, the sash bow on her left hip is the deepest green, the long skirt that reaches her ankles is the mid mint green, and her ankle boots are the deepest green.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The running figure is replaced by <Subject 2>, drawn in the same flat pale mint green silhouette palette as the original. The action is carried over from <Video 1> unchanged: the steep high angle on the lower body at the open, the drop of the figure into the frame, and then the long forward-leaning sprint with the skirt and the hair streaming out behind her back. The pale pink background and the soft pale orange brush strokes drift behind the figure as before.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the steep high angle on the lower body at the open of the shot, the drop of the figure into the frame, the long forward-leaning sprint and the swing of the long garment behind the back are retained; the original character's identity and costume are not.
+<Subject 2>: fully_preserved - the long waist-length hair, the two large fluffy wolf ears standing upright on top of her head, the large fluffy wolf tail, the pale pink blouse with its thick fluffy white fur collar, the deep red sash tied in a large bow on her left hip, the long dark brown skirt reaching her ankles and the brown ankle boots are all retained in shape, and every one of them is repainted inside the one flat pale mint green palette.
+The pale pink background and the soft pale orange brush strokes: fully_preserved in the same pale pink tone around RGB 251 226 229 with the same soft pale orange shapes behind the figure.
+The single flat palette: fully_preserved - every part of <Subject 2> is painted in the same pale mint green family, with the deepest green reserved for the lines, the sash bow and the boots and the lightest near-white reserved for the fluffy fur collar.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale pink background.
+[Shot 1] During 00:00.000-00:04.458, the camera holds a static shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The whole picture is drawn in one narrow palette: the lines are a deep grey-green around RGB 111 147 143, the mid tone is a pale mint green around RGB 147 192 185, the light tone is a paler mint around RGB 176 222 219 and the lightest areas are almost white around RGB 226 251 247, all of them set against the pale pink background around RGB 251 226 229.
+
+The shot progresses in three stages.
+First, during 00:00.000-00:00.750, only the lower body is inside the frame: a steep high angle looks down on a pair of pale mint green legs below a long mid green skirt and the deep green ankle boots as they kick and swing, and the rest of the picture is flat pale pink with soft pale orange brush shapes, with the head and the torso still above the top edge of the frame.
+Then, during 00:00.750-00:02.292, the figure drops down into the picture and the whole body comes into view: <Subject 2> leans forward with her chest low and her head down, one arm bent in front of her chest and the other reaching back, the thick fluffy near-white fur collar bunched around her neck and the deep green sash bow riding on her left hip, and her long mid green skirt flies open and swings out wide behind her back as she runs while her long hair streams out behind her head.
+Finally, during 00:02.292-00:04.458, she keeps sprinting in place with the same forward lean and the same place in the frame: her legs cycle steadily under the long skirt, the skirt whips out wider behind her back and then settles back in a broad bell shape, her long hair streams out and lifts at the tips, her two fluffy wolf ears tip slightly with the rhythm and her fluffy tail swings out behind her, and the soft pale orange brush shapes drift slowly behind her until the last frame.
+
+Her costume stays clearly readable the whole time: the thick fluffy fur collar sits around her neck in a soft even band, the deep green sash bow sits on her left hip tied as a large bow with its ends hanging down, the long skirt reaches her ankle boots and opens into a wide bell as she runs, and the two large fluffy wolf ears stand upright on top of her head with their tips catching the pale mint light.
+She keeps the same size and the same position in the frame for the whole sprint, and only her limbs and the fabric of her skirt and her hair move.
+The scene is lit flat and evenly, and the pale pink background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

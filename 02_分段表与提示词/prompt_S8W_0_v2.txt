@@ -1,0 +1,38 @@
+# S8W-0 — length 90 单尾锚方案（用户 2026-11-16 21:50）
+# 参考视频 = 原片 f232-f320（89 帧）+ S8W-A 首帧尾锚（1 帧）= 90
+# 生成 90 帧 → 取 [0..88] 共 89 帧真内容 → 末尾复制 3 帧 → 92 帧成品
+# ① 已彻底删除全部"假名"类表述（左侧竖排污染根因）
+# ② <Picture 2> 是尾帧锚点，声明 00:03.708 到达它
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing on a pure white background with pale yellow horizontal bars a low-angle close-up that begins on a girl's walking legs in blue jeans, white socks and orange slippers, with thin pastel arc lines drifting across the background, while the camera pulls back and tilts up continuously so that her body and then her upper figure come into view as she walks.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Picture 2> is the frame this shot must arrive at: it shows <Subject 2> from her brown ankle boots up to her shoulders, with her head above the top edge of the frame, standing on the pure white background at the size and the spot she occupies at the end of the shot, with the pale yellow horizontal bar crossing behind her at hip height and a narrow pale pink vertical bar behind her body.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>: the shot opens on an extreme close-up of her walking legs below a long dark brown skirt and brown ankle boots, and the camera pulls back and tilts up steadily so that her waist, then her torso come into view as she keeps walking, until the framing arrives at exactly <Picture 2> at 00:03.708, which is the last frame of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing, the continuous pull-back, the upward tilt, the steady walking gait and the pastel background bars and arcs are retained; the original character's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+<Picture 2>: used as the concrete ending frame - the last frame of the target video reproduces <Picture 2> exactly in composition, subject placement, subject size and background.
+The plain white background of <Video 1>: fully_preserved as plain blank white.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes, a pure white background with pale yellow horizontal bars and thin pastel arc lines.
+[Shot 1] During 00:00.000-00:03.708, the camera starts at an extreme low angle very close to <Subject 2>'s feet and pulls back steadily and continuously while tilting slowly upward, so the framing widens from her feet all the way to her shoulders. The camera does not pan, does not roll, does not zoom in and never stops moving.
+
+The white background is almost completely plain: any faint marking on it is so light that it does not read as text at all, and the background stays blank white behind the figure. The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+
+The shot progresses in four stages inside this single continuous move:
+First, only her walking legs fill the frame: brown ankle boots stepping forward on the white background, the hem of a long dark brown skirt swinging just above her ankles, and the pale yellow horizontal bars sliding past behind her.
+Then the pull-back reveals her waist: the deep red sash tied in a large bow on her left hip becomes clearly readable, the long dark brown skirt opens and swings from side to side with each step, and the thin pastel arc lines drift behind her.
+Then her torso enters the frame: the pale pink blouse with its fluffy white fur collar fills the upper part of the picture, her chestnut-brown hair falls over her shoulders, and the tips of her two fluffy wolf ears appear at the top edge of the frame.
+Finally the camera pulls back the rest of the way so that her body from the boots up to the shoulders is fully inside the frame while the top of her head passes above the top edge, her fluffy brown wolf tail swinging behind her as she keeps walking at a steady even pace.
+
+The last frame of the shot is exactly <Picture 2>: <Subject 2> sits at the same spot, at the same size, on the same plain white background, with the pale yellow horizontal bar and the narrow pale pink vertical bar in the same places.
+
+Throughout the whole shot she walks at a steady pace with an even gait; the skirt swings softly from side to side with each step and never reads as a rigid trouser leg, the pale yellow horizontal bars keep their exact height and thickness as in <Video 1>, the thin pastel arc lines keep their exact positions, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

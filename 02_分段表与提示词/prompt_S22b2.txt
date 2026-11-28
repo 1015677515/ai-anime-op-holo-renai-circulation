@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background covered with pale blue handwritten kana, a girl first appears as a fading afterimage of the previous shot, then reappears from off-frame, turns her body to the side and stoops forward, whips back round to the front with her mouth wide open in a shout, raises both fists to the sides of her shoulders with her brows drawn down in an angry glare, and finally lowers her fists and lets her face soften into a smile.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: she has long straight chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, and exactly one large fluffy brown wolf tail, which curls out behind her toward the right side of the frame. She has only one tail. She wears a pale cream blouse with a thick fluffy white fur collar, a deep red sash wrapped at her waist and tied in a large bow on her left hip, a long dark brown skirt, and brown boots.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video continues from the first frame of <Video 1>, and its first frame matches <Video 1> exactly: the girl sits facing the camera with both hands raised to the sides of her head, against the pale cream-yellow background of the previous shot. From the second frame on the background becomes a pale blue around RGB 230 244 252 covered with pale blue handwritten kana, and the girl from the previous shot fades out as a ghosted afterimage while <Subject 2> reappears from off-frame. She then turns her body to the side and stoops forward with her hands drawn in, whips back round to the front with her mouth wide open in a shout, raises both fists to the sides of her shoulders with her brows drawn down in an angry glare, and finally lowers her fists and lets her face soften into a smile.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pale blue background with its pale blue handwritten kana, the fading afterimage of the previous shot, the reappearance of the figure from off-frame, the stoop forward, the whip back round to the front, the shout, the raised fists with the angry glare and the final softening into a smile are all retained.
+<Subject 2>: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the one large fluffy brown wolf tail curling out toward the right side of the frame, the pale cream blouse with its thick fluffy white fur collar, the deep red sash bow on her left hip, the long dark brown skirt and the brown boots are all retained.
+The fading afterimage: fully_preserved - in the first few frames the girl from the previous shot is still visible as a soft ghosted image that fades away completely, leaving the pale blue background and her own body behind it.
+Her angry face and fists: fully_preserved - her brows draw down, her eyes narrow into an angry glare, her mouth is wide open in a shout, and both of her hands are closed into fists held up at the sides of her shoulders, before her face softens into a smile at the end.
+Her hands: fully_preserved - both hands stay clean and readable with five fingers each, open at the sides of her head at the start, closed into fists at her shoulders in the middle of the shot, and lowered at the end.
+The pale blue background: fully_preserved - it replaces the pale cream-yellow of the first frame on the second frame, and from then on it stays the same pale blue tone around RGB 230 244 252 with the same pale blue handwritten kana drifting across it.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale blue background covered with pale blue handwritten kana.
+[Shot 1] During 00:00.000-00:02.333, the camera holds a static medium close shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The first frame matches <Video 1> exactly: she sits facing the camera with both hands raised to the sides of her head, against the pale cream-yellow background of <Video 1>. From the second frame on the background becomes a pale blue around RGB 230 244 252 covered with pale blue handwritten kana.
+The shot progresses in five stages inside this single fixed framing.
+First, during 00:00.000-00:00.208, the girl from the previous shot is still visible as a soft ghosted afterimage over the pale blue background, her outline breaking up and growing fainter with every frame, while <Subject 2> begins to come into view from the right side of the frame.
+Then, during 00:00.208-00:00.500, the afterimage fades away completely, leaving only <Subject 2> in the frame, and she turns her body to the side and stoops forward with her head lowered and her hands drawn in close to her chest.
+Then, during 00:00.500-00:00.750, she whips back round to the front with her hair swinging across the frame and her mouth wide open in a shout, her eyes wide and her brows lifting.
+Then, during 00:00.750-00:01.375, she raises both fists up to the sides of her shoulders with her elbows out, her brows drawn down hard and her eyes narrowed into an angry glare, her mouth pressed shut in a tight line, and she holds that angry pose.
+Finally, during 00:01.375-00:02.333, she lowers both fists and her face softens, her brows lifting and her mouth opening into a small smile, and she holds that smile to the last frame.
+
+Her hair and her costume stay clearly readable the whole time: her long chestnut-brown hair is drawn in flat colour blocks with clean separated strands, her two fluffy wolf ears stand upright on top of her head, exactly one large fluffy brown wolf tail curls out behind her toward the right side of the frame and no second tail appears anywhere, and her pale cream blouse, thick fluffy white fur collar, deep red sash bow and long dark brown skirt are all visible.
+Her face carries the whole range of the shot: her mouth wide open in a shout, then her brows drawn down and her eyes narrowed in an angry glare with her mouth pressed shut, then a soft small smile at the end.
+Both of her hands stay clean and readable: each hand has five fingers, the fingers are drawn as separate flat shapes with clean edges, and her hands close into clean fists at her shoulders in the middle of the shot.
+The pale blue background is around RGB 230 244 252 with pale blue handwritten kana drifting across it, and it stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

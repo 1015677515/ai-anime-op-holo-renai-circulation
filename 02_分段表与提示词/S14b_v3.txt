@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a plain white background Holo in her pale pink blouse sits small at a pale yellow desk writing on a sheet of paper, with a pink desk lamp leaning over from the left, a cup of pink pens and a small stack of colourful books at her right, and a window with pale pink curtains standing to the right of the desk; through the shot countless pale white books slide in from the right edge of the frame and pile up into tall swaying stacks that grow until they fill most of the picture, while wide flat bands of pale blue, pale pink and pale mint green drift slowly across the background.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, and two fluffy wolf ears on top of her head. She wears a pale pink blouse with a fluffy white fur collar. She sits leaning slightly forward over the desk with her head bowed toward the paper, and her whole seated figure stays small in the frame.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Holo stays seated at the pale yellow desk at the left of the frame writing on a sheet of paper while countless pale white books slide in from the right edge and pile up into tall swaying stacks that grow until they fill most of the right half and the centre of the picture and hide a large part of the window. The pale yellow desk, the pink desk lamp, the cup of pink pens, the small stack of colourful books, the window with pale pink curtains, the plain white background and the drifting pale blue, pale pink and pale mint green bands all stay exactly as they are in <Video 1>, and Holo's look matches <Picture 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the static wide framing, the seated posture over the desk, the writing motion of her hand, the pale yellow desk, the pink desk lamp, the cup of pink pens, the stack of colourful books, the curtained window and the books that keep sliding in and piling up into taller stacks are retained exactly as in <Video 1>.
+<Subject 2>: fully_preserved - the long straight chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar and the small seated silhouette are retained.
+The book stacks: fully_preserved - the pale white books slide in from the right edge at a steady rate, one book settling on top of another with small soft taps, and the stacks grow tall and sway gently until they fill most of the right half and the centre of the picture.
+The plain white background and the drifting colour bands: fully_preserved - the background stays plain white and the wide flat bands of pale blue, pale pink and pale mint green keep drifting slowly from the right side of the picture toward the left side at the same even pace.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a plain white background.
+[Shot 1] During 00:00.000-00:02.375, the camera holds a completely static wide shot: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+<Subject 2> sits behind the pale yellow desk at the left of the frame, leaning slightly forward with her head bowed over a sheet of paper, and her right hand moves in small even strokes as she writes. Her chestnut-brown hair falls forward over her shoulders, her two fluffy wolf ears sit on top of her head, and her whole seated figure stays small in the frame against the white background.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.792, the desk and the window hold their places while the first pale white books slide in from the right edge of the frame and begin to stack, one book settling on top of another with small soft taps, and the stacks stay low and separate.
+Then, during 00:00.792-00:01.583, the books keep arriving at a steady rate and the stacks grow tall and begin to sway gently, one tall stack rising in the middle of the picture and another at the right edge, and by the middle of the shot the stacks reach well above the window sill and start to cover the window on the right side of the frame.
+Finally, during 00:01.583-00:02.375, the stacks keep growing until they fill most of the right half and the centre of the picture and hide a large part of the window, the books keep sliding in from the right the whole time and the tallest stacks sway a little as they settle, while <Subject 2> and the desk stay small and clearly visible at the left of the frame in the same place as at the start.
+
+Each book is a flat pale white slab with a thin darker rim, hard clean edges and simple flat shading, and the books stack with their spines facing the same way in long uneven columns.
+On the desk beside her, the pink desk lamp leans over from the left, the cup of pink pens stands in front of it and the small stack of colourful books sits at her right, and the window with pale pink curtains stands to the right of the desk.
+Wide flat bands keep drifting slowly across the background through the whole shot, drawn as broad solid rectangles with hard clean edges: a pale blue vertical band, a pale pink horizontal band and a pale mint green vertical band, each one sliding steadily from the right side of the frame toward the left side at an even pace.
+Her long straight chestnut-brown hair is drawn in flat colour blocks with clean separated strands, and her seated silhouette stays clearly readable against the white background in every frame.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of hair resolves as one crisp line, each contour of the books, the lamp and the window frame resolves as one crisp line with a sharp boundary, and each book keeps one flat even fill with a hard clean edge.
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale pink background a young figure in a pale mint green shirt, a long deep green coat, pale mint green trousers and white boots leaps and runs through the frame; the shot opens on a lower body seen from a steep angle, only a pair of pale mint green legs and white boot cuffs inside the frame, and as the figure drops into view the whole body comes into the picture, leaning forward with the long deep green coat caught in the air behind the back.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight hair, two fluffy wolf ears on top of her head, and a fluffy wolf tail. For this shot her whole figure is drawn in one flat pale mint green palette: a pale mint green shirt, a long deep green coat that hangs open down the back, pale mint green trousers and white boots, and her hair, her ears and her tail are all drawn in the same pale mint green family.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The running figure in the source video is replaced by <Subject 2>, drawn in the same flat pale mint green silhouette palette as the original. The entire action is carried over from <Video 1> unchanged: the shot opens on a lower body seen steeply from above, the figure drops into the frame, leans forward into a run, and the long coat swings out behind the back. The pale pink background and the soft pale orange brush strokes behind the figure stay as they are.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the steep high angle on the lower body at the open of the shot, the drop of the figure into the frame, the forward-leaning run, the swing of the long coat and the pale pink background with its soft pale orange brush strokes are retained; the original character's identity is not.
+<Subject 2>: fully_preserved - the two fluffy wolf ears, the long hair, the fluffy tail, the long deep green coat, the pale mint green shirt and trousers and the white boots are retained, and the whole figure stays inside the one flat pale mint green palette.
+The pale pink background and the soft pale orange brush strokes: fully_preserved in the same pale pink tone around RGB 251 226 229 with the same soft pale orange shapes behind the figure.
+The single flat palette: fully_preserved - every part of <Subject 2> is painted in the same pale mint green family, with the deepest green reserved for the lines and the shadowed side of the long coat and the lightest mint reserved for the shirt and the boot cuffs, so the figure reads as one flat two-tone silhouette drawing rather than a fully rendered character.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale pink background.
+[Shot 1] During 00:00.000-00:03.708, the camera holds a static shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The whole picture is drawn in one narrow palette: the lines are a deep grey-green around RGB 111 147 143, the mid tone is a pale mint green around RGB 147 192 185, the light tone is a paler mint around RGB 176 222 219 and the lightest areas are almost white around RGB 226 251 247, all of them set against the pale pink background around RGB 251 226 229.
+
+The shot progresses in three stages.
+First, during 00:00.000-00:00.750, only the lower body is inside the frame: a steep high angle looks down on a pair of pale mint green legs and the white cuffs of the boots as they kick and swing, and the rest of the picture is flat pale pink with soft pale orange brush shapes, the head and the torso still above the top edge of the frame.
+Then, during 00:00.750-00:02.000, the figure drops down into the picture and the whole body comes into view: <Subject 2> leans forward with her chest low and her head down, one arm bent in front of her chest and the other reaching back, her long hair sweeping out behind her head, and the long deep green coat flies open and swings out wide behind her back as she runs.
+Finally, during 00:02.000-00:03.708, she keeps running in place with the same forward lean, her legs cycling steadily, the long deep green coat whipping and settling behind her back in a wide smooth curve, the soft pale orange brush shapes drifting slowly behind her, and the pale pink background staying flat and even across the whole frame.
+
+<Subject 2> is drawn as one flat two-tone figure: the pale mint green areas are filled with a single even colour, the deep green is used only for the lines and for the inner face of the long coat, there is one small pale patch of skin tone at the face, and the two fluffy wolf ears and the fluffy tail read as simple pale mint green shapes.
+Her long hair is drawn in flat pale mint green strands with clean separated edges, and her face stays turned down and away for most of the shot with the eyes closed or looking down.
+The scene is lit flat and evenly, and the pale pink background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

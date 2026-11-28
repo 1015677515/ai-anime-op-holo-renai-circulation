@@ -1,0 +1,33 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background around RGB 249 249 250, two small full-body figures stand side by side, and a pale pink cross of two thick bands grows across the frame behind them. On the left stands Holo, small and full-body: long chestnut-brown hair, two fluffy wolf ears on top of her head, a pale pink blouse with a fluffy white fur collar, a deep red sash bow on her left hip and a long dark brown skirt. On the right stands a taller figure drawn as one flat deep greyish-brown silhouette around RGB 181 163 161, filling its whole inside evenly: its outline reads as a tall young man with short hair, a short beard along his jaw, a jacket open over a buttoned vest, straight trousers and boots, and he walks slowly forward on the spot. The pink cross starts as a narrow horizontal band entering from the right edge, thickens until it runs edge to edge, then a narrow vertical band grows up from the bottom edge until the two bands form a cross behind the figures.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. On the pure white background two small full-body figures stand side by side: Holo on the left in her pale pink blouse with its fluffy white fur collar, the deep red sash bow on her left hip and her long dark brown skirt, and on the right a taller figure drawn as one single flat deep greyish-brown silhouette who walks slowly forward on the spot in a steady unhurried rhythm. A pale pink cross of two thick bands grows across the frame behind them, starting as a narrow horizontal band entering from the right edge, thickening until it runs edge to edge, then a narrow vertical band growing up from the bottom edge until the two bands form a cross. Everything stays exactly as it is in <Video 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the pure white background, the two small full-body figures standing side by side, their positions and their sizes, and the whole growth of the pale pink cross behind them are retained exactly as in <Video 1>.
+<Subject 2>: fully_preserved - the tall figure on the right stays one single flat deep greyish-brown tone around RGB 181 163 161 filling its whole inside evenly, its outline reading as a tall young man with short hair, a short beard, a jacket open over a buttoned vest, straight trousers and boots, and his slow walk on the spot stays the same.
+Holo on the left: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar, the deep red sash bow on her left hip and the long dark brown skirt are all retained.
+The pale pink cross: fully_preserved - the narrow horizontal band enters from the right edge, thickens until it runs edge to edge, then the narrow vertical band grows up from the bottom edge until the two bands form a cross behind the figures.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:06.583, the camera holds a static wide shot: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+Holo stands on the left as a small full-body figure: long chestnut-brown hair falling past her shoulders, two fluffy wolf ears upright on top of her head, a pale pink blouse with a thick fluffy white fur collar, a deep red sash tied in a large bow on her left hip, and a long dark brown skirt reaching her ankles.
+The tall figure on the right stands as one single flat deep greyish-brown silhouette around RGB 181 163 161, filling its whole inside evenly with its lineart only at the outer contour: his outline reads as a tall young man with short hair, a short beard along his jaw, a jacket open over a buttoned vest, straight trousers and boots, and he walks slowly forward on the spot in a steady unhurried rhythm, his arms swinging a little with each step.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:02.167, a narrow pale pink horizontal band enters from the right edge of the frame and slides steadily toward the left.
+Then, during 00:02.167-00:04.167, that horizontal band thickens until it runs edge to edge across the whole frame behind the figures, staying one flat even pink tone.
+Finally, during 00:04.167-00:06.583, a narrow pale pink vertical band grows up from the bottom edge until it runs the full height of the frame, so the two bands form a cross behind the figures, and the cross holds that shape to the last frame.
+
+Both bands are one flat even pale pink with hard clean edges, and the cross stays a single flat tone across its whole surface.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of Holo's hair resolves as one crisp line, each tuft of her fur collar reads as a separate soft shape, and each fold of her skirt keeps one flat tone with a hard clean edge.
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

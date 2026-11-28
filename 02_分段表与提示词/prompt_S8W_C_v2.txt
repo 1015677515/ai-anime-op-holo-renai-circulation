@@ -1,0 +1,45 @@
+# S8W-C v2 — 修「上半部背景被压暗」的崩坏
+# 相对 v1 的四处改动：
+#   ① 加三段式时间轴（v1 只有一句 During，模型无阶段可依，第 7 帧就自己编出暗背景）
+#   ② 标题+副标题只用一句交代"与锚点相同"，删掉全部字形/光晕的重复描述
+#   ③ 白底描述放两处，且明确"黄条上方与下方亮度一致"（v1 没有这个约束）
+#   ④ 加亮度锚定：上半部与下半部一样亮
+# 参考视频 = 1 锚点 + 84 原片 + 5 填充 = 90 / 生成 90 → 去首帧 + 去末 5 = 84 帧
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a plain pure white background a small girl walks on the spot inside a ring of pale pastel lines, a wide pale yellow horizontal bar passes behind her, and the upper part of the frame carries a large glowing pink title with three broad characters plus one short line of small pale blue subtitle text underneath it.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Picture 2> is the first frame of [Shot 1], showing <Subject 2> standing on a plain pure white background at the size and the spot she occupies when the shot opens, with the complete glowing title above her reading 狼物語 and the pale blue subtitle line beneath it.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. One single thing changes: the girl who walks on the spot is replaced by <Subject 2>. Everything else in the frame is copied across from <Video 1> exactly as it is.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing, the walking gait on the spot, the pale yellow horizontal bar, the pastel ring and the plain pure white background are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject placement, subject size, title size and background.
+The glowing title and the pale blue subtitle line: fully_preserved, untouched and unaltered.
+The plain white background of <Video 1>: fully_preserved as plain blank white.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a plain pure white background.
+[Shot 1] During 00:00.000-00:03.750, the camera holds a completely static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with <Subject 2> at the same spot, at the same size, on the same plain white background.
+
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+
+The shot progresses in three stages inside this single fixed framing:
+First, during 00:00.000-00:01.250, <Subject 2> takes small alternating steps on the spot: her front boot lifts and lands a little ahead of the other, the hem of her long dark brown skirt swings slightly to one side, and her fluffy brown wolf tail sways behind her.
+Then, during 00:01.250-00:02.500, she takes the next small steps in the same spot: the other boot lifts and lands, the skirt swings back to the other side, and her chestnut-brown hair lifts and settles on her shoulders.
+Finally, during 00:02.500-00:03.750, she takes the last small steps in the same place: the boots keep stepping one after the other, the skirt keeps swaying gently, and her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay clearly readable at this small size.
+
+The glowing title and the pale blue subtitle line beneath it stay exactly as they are in <Picture 2> from the first frame to the last: the same characters at the same positions and the same sizes, on the same plain white background, with the small yellow characters tucked between the title characters in the same places.
+
+The pale yellow horizontal bar keeps its exact thickness and its exact height in the picture, and the thin pastel arc lines on the ground keep their exact shape and their exact curvature.
+
+The plain white background spans the whole picture at one even brightness, from edge to edge and from top to bottom, and it stays that way in every single frame.
+
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

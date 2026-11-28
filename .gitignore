@@ -1,0 +1,21 @@
+# 大文件与产物（版权与体积）
+*.mp4
+*.m4a
+*.wav
+*.mov
+
+# 临时与调试残留
+_tmp_*/
+_tmp_*
+_bak*/
+*.bak
+*.log
+*.csv
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.idea/
+.vscode/

@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing a girl on a pure white background covered with pink handwritten kana: she lies on her stomach on top of an open picture book among a pile of plush toys, with a thin stalk held in her lips, while the camera trucks slowly sideways to the right.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>, who lies on her stomach on an open picture book among a pile of plush toys with a thin stalk of wheat in her lips, while the camera trucks slowly to the right at a constant speed.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:02.208, the camera trucks sideways to the right at a slow constant speed, holding its tilt, holding its roll and holding its distance, so the whole arrangement of <Subject 2> and the plush toys slides steadily toward the left edge of the frame while the framing stays at the same scale.
+<Subject 2> lies on her stomach on top of a large open picture book, the pale cream pages spread out beneath her. Her upper body is raised slightly and one forearm rests on the open page, supporting her. Her head is turned toward the left of the frame with a calm, half-lidded expression, and a thin stalk of wheat is held lightly between her lips, pointing out toward the left. Her chestnut-brown hair falls forward over one shoulder, her two fluffy wolf ears sit on top of her head, and her fluffy brown wolf tail curls out behind her on the floor to the right.
+Her pale pink blouse with its fluffy white fur collar, the deep red sash tied in a large bow on her left hip, her long dark brown skirt and her brown ankle boots stay clearly readable throughout.
+The plush toys keep fixed positions relative to her body as the camera slides: a big round pale-green plush toy with a dark oval nose sits at the far left, a small purple and pink plush toy sits just right of her head, a tall yellow giraffe plush toy with brown spots rises behind her in the upper right of the frame, a small brown teddy bear lies in the lower right beside her, and a white plush toy sits at the far right edge.
+Throughout the whole shot she holds her body still and holds her pose; only the camera's sideways truck changes the framing, and every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

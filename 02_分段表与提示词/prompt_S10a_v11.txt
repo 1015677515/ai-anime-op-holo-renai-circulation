@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background two half-figures stand side by side, both partly outside the frame, and late in the shot a pale mint-green panel slides in from the left edge and covers the picture.
+<Subject 2> is Kraft Lawrence, whose appearance comes from <Picture 1>: he is drawn as one single flat purple silhouette around RGB 160 154 193, with no interior colour at all. His outline reads as a young man in an open jacket worn over a shirt, with a wide belt at his waist and his right hand resting at his hip; the jacket has a stand collar, a row of buttons down its front and one flapped pocket low on each side, and the shirt underneath has an open collar with no necktie and no cravat. The very top of his head is cut off by the upper edge of the frame, so the lower half of his face and his jaw are visible, and his whole body is one unbroken flat tone in which the shapes of the jacket collar, the jacket front, the sleeves, the belt and the hand are all readable.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video continues from the first frame of <Video 1>, and its first frame matches <Video 1> exactly. The figure on the right is completely replaced by <Subject 2>: the short tousled silver-grey hair, the square face with its slightly rounded jaw, the plain short-sleeved shirt with its turned collar, its square chest pocket and its vertical front placket, the straight trousers, the flat shoes, and the whole pale grey-violet outline of that figure, are all gone, and in their place <Subject 2> is one single flat purple silhouette around RGB 160 154 193 whose outline reads as Kraft Lawrence in an open jacket worn over a shirt, with a wide belt at his waist and his right hand resting at his hip, framed so that the very top of his head is cut off by the upper edge of the frame. Everything else is carried over from <Video 1> unchanged, including the figure on the left, the pure white background and the pale mint-green panel that covers the picture late in the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pure white background, the two half-figures standing side by side, the figure on the left, and the pale mint-green panel that slides in from the left edge and covers the picture late in the shot are retained; the short tousled silver-grey hair, the square face, the plain short-sleeved shirt with its turned collar, its square chest pocket and its vertical front placket, the straight trousers, the flat shoes and the whole pale grey-violet outline of the figure on the right are all gone.
+<Subject 2>: fully_preserved - the single flat purple tone around RGB 160 154 193, the open jacket worn over a shirt, its stand collar, its row of buttons and its two flapped side pockets, the wide belt at his waist, his right hand resting at his hip, and the crop that cuts the very top of his head off by the upper edge of the frame are all retained.
+Everything else: fully_preserved - the figure on the left, the pure white background and the pale mint-green panel stay exactly as they are in <Video 1> for the whole shot.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:02.333, the camera holds a completely static shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The first frame matches <Video 1> exactly: the two half-figures stand where they stand in <Video 1>, the figure on the left is seen from behind, and the figure on the right stands facing the camera with the very top of his head cut off by the upper edge of the frame.
+The shot progresses in two stages inside this single fixed framing.
+First, during 00:00.000-00:01.708, everything holds as it is in <Video 1>: both figures keep their own place and their own motion, and the soft pale blue area at the upper right fades away.
+Finally, during 00:01.708-00:02.333, a large pale mint-green panel enters from the left edge of the frame and sweeps steadily toward the right, covering the white background and then covering both figures in turn, until it fills the whole picture by the last frames; the panel is a flat even mint green block with a clean straight leading edge, and the tall thin white letters L, I, K, E and a question mark are drawn on it, so the word on the panel reads LIKE? and stays upright and legible as the panel moves.
+
+The silhouette on the right is drawn as one single flat purple tone around RGB 160 154 193 for the whole shot: his jacket, his shirt, his belt and his hand are all the same one flat colour, and no second colour appears anywhere on him.
+His outline reads clearly as a young man in an open jacket worn over a shirt, with a wide belt at his waist and his right hand resting at his hip, and the very top of his head is cut off by the upper edge of the frame.
+He keeps the same size and the same place in the frame from the first frame to the last, and he does not change his pose.
+Everything else is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the outline of the figure on the right is new.
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

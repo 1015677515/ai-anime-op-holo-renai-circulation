@@ -1,0 +1,35 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background, the shot is framed on two half-figures standing side by side, both cropped by the edges of the picture. On the left stands a girl with mint-green hair in a salmon pink jacket over a white blouse, seen from the top of her head down to her chest, and her head and shoulders sit in the lower half of the frame. On the right stands a taller figure in a flat mid-grey shirt, seen from his shoulders down to his waist, and the top of his head is cut off by the upper edge of the frame. A pale pink vertical block sits behind them and changes width from frame to frame: it starts as a narrow strip on the right, grows until it covers about a third of the frame, then narrows and grows again.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: she is framed from the top of her head down to her chest, and her head and shoulders sit in the lower half of the frame. She has long straight chestnut-brown hair falling past her shoulders on both sides, two fluffy wolf ears upright on top of her head, and she wears a pale pink blouse with a thick fluffy white fur collar and a deep red sash at her waist.
+<Subject 3> is Kraft Lawrence, whose appearance comes from <Picture 2>: he is drawn as one single flat mid-grey silhouette around RGB 161 166 170, with no interior colour at all, framed from his shoulders down to his waist so that the top of his head is cut off by the upper edge of the frame. His outline reads as a young man in a shirt with the collar open at his neck and his hands out of sight below the frame, and his whole body is one unbroken flat tone with only the soft edge shapes of his shoulders, his shirt and his arms readable.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl on the left is completely replaced by <Subject 2>: the mint-green hair, the salmon pink jacket and the white blouse are all gone, and in their place <Subject 2> has long chestnut-brown hair, two fluffy wolf ears and a pale pink blouse with a fluffy white fur collar, framed from the top of her head down to her chest with her head and shoulders in the lower half of the frame. The figure on the right is completely replaced by <Subject 3>: the mid-grey shirt is all gone, and in its place <Subject 3> is a single flat mid-grey silhouette around RGB 161 166 170 framed from his shoulders down to his waist with the top of his head cut off by the upper edge of the frame. Everything else is carried over from <Video 1> unchanged: the pure white background, the pale pink vertical block behind them changing width from frame to frame, and both figures staying completely still.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pure white background, the framing on two half-figures standing side by side, the girl on the left with her head and shoulders in the lower half, the figure on the right with the top of his head cut off by the upper edge, both figures staying completely still, and the pale pink vertical block behind them changing width from frame to frame are retained; the girl's mint-green hair, salmon pink jacket and white blouse are not, and the flat mid-grey shirt on the right is not.
+<Subject 2>: fully_preserved - the long chestnut-brown hair, the two fluffy wolf ears, the pale pink blouse with its thick fluffy white fur collar and the deep red sash are all retained, and she stays framed from the top of her head down to her chest with her head and shoulders in the lower half of the frame.
+<Subject 3>: fully_preserved - the single flat mid-grey tone around RGB 161 166 170, the open shirt collar and the crop from his shoulders down to his waist are all retained as an outline only, with the top of his head cut off by the upper edge of the frame.
+The pale pink vertical block: fully_preserved - it sits behind both figures as one flat pale pink tone around RGB 248 193 199 with clean straight vertical edges, and it changes width from frame to frame: narrow at the start, wider as the shot runs, then narrower again.
+The pure white background: fully_preserved - it stays pure white around RGB 250 250 250 from edge to edge in every frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:03.750, the camera holds a static medium close shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+Both figures stay completely still in the same places for the whole shot: <Subject 2> on the left with her head and shoulders in the lower half of the frame, and <Subject 3> on the right with the top of his head cut off by the upper edge of the frame.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:01.250, the pale pink vertical block is a narrow strip standing behind the two figures on the right side of the frame, and both figures hold their poses without moving.
+Then, during 00:01.250-00:02.500, the pale pink block grows steadily wider until it covers about a third of the frame behind the two figures, its left edge moving leftward in a straight vertical line, while both figures stay completely still.
+Finally, during 00:02.500-00:03.750, the pale pink block narrows again to about a quarter of the frame and then begins to grow once more, its edges staying straight and vertical, while both figures hold their poses to the last frame.
+
+Both figures stay completely still for the whole shot: they do not walk, do not turn, do not gesture and do not change their size or their place in the frame; only the pale pink block changes width.
+<Subject 2> stays clearly readable: her long chestnut-brown hair falls on both sides of her face, her two fluffy wolf ears stand upright on top of her head, her pale pink blouse and thick fluffy white fur collar are visible, and her deep red sash shows at the bottom of the frame.
+<Subject 3> stays one single flat mid-grey tone around RGB 161 166 170 for the whole shot: his shoulders, his shirt, his collar and his arms are all the same one flat colour, and no second colour appears anywhere on him.
+The pale pink block is drawn in one flat pale pink tone around RGB 248 193 199 with clean straight vertical edges, and it keeps its colour and its flat tone as it changes width.
+The background is pure white around RGB 250 250 250 and stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the two figures are new.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

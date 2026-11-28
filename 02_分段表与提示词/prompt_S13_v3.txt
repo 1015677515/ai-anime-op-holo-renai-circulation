@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background with a soft cyan glow behind her, a girl with long chestnut-brown hair and two wolf ears holds a white cloth banner up in both hands in front of her face, lifts it above her head and ties it around her head as a headband. The banner carries three marks in a row along it: a dark teal character on the left, a small solid pink heart in the middle, and a dark teal character on the right.
+<Subject 2> is the lettering on the white cloth banner, and it is the one thing in this video that must be drawn as text. It is written in a broad Japanese Mincho serif face: thick dark teal strokes with clear serif terminals and strong thick-to-thin contrast, the same dark teal as the source lettering around RGB 42 92 96. The first character is 贤, the middle mark is a small solid pink heart with no outline, and the third character is 狼, so the whole row reads 贤 ♥ 狼 from left to right.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video continues from the first frame of <Video 1>, and its first frame matches <Video 1> exactly in everything except the lettering on the white cloth banner. The girl, her long chestnut-brown hair, her two wolf ears, her pale pink blouse with its fluffy white fur collar, her two raised arms, the white cloth banner, the lift of the banner over her head, the tying motion into a headband, the pale blue background with its soft cyan glow and the flat cel-shaded anime style are all carried over from <Video 1> completely unchanged. The only change is the lettering: the old left character 必 and the old right character 勝 are gone, and in their place the cloth now carries the character 贤 on the left and the character 狼 on the right, with the same small solid pink heart between them, in the same dark teal colour, at the same size and in the same positions along the cloth.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the girl, her long chestnut-brown hair, her two wolf ears, her pale pink blouse with its fluffy white fur collar, her red-amber eyes, her two raised arms, the white cloth banner with its soft folds, the lift of the banner from chin height to above her head, the tying motion into a headband, the pale blue background with its soft cyan glow and the flat cel-shaded anime style are all retained exactly as they are in <Video 1>.
+<Subject 2>: fully_preserved - the three marks stay in the same left-to-right order, at the same size, in the same positions and in the same dark teal and pink colours on the white cloth in every frame where the banner is visible, and the row reads 贤 ♥ 狼 from left to right.
+The old lettering: completely replaced - the old left character 必 and the old right character 勝 are both gone from the cloth in every frame, and no trace of either old character remains anywhere.
+Everything else in the picture: fully_preserved - the framing, the camera, the timing, the motion, the background, the lighting and the style stay exactly as they are in <Video 1>.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pale blue background with a soft cyan glow behind her.
+[Shot 1] During 00:00.000-00:01.333, the camera holds a completely static medium close-up of the girl from the chest up. The camera does not pan, does not tilt, does not zoom and does not roll.
+The first frame matches <Video 1> exactly in the girl, her pose, her hair, her ears, her blouse, the white cloth banner, the background and the style. The only difference from <Video 1> is the lettering on the cloth.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.292, both of her hands hold the cloth out at chin height and the banner hangs level across her face: the character 贤 sits on the left of the cloth, the small solid pink heart sits in the middle, and the character 狼 sits on the right, and only her eyes and the top of her head show above the cloth.
+Then, during 00:00.292-00:00.667, she lifts the banner steadily upward with both hands: the cloth rises past her eyes and reaches the top of her head, her face comes fully into view with her red-amber eyes open and her chestnut-brown hair falling on both sides, and the three marks 贤, the pink heart and 狼 stay in the same order on the cloth as it rises.
+Finally, during 00:00.667-00:01.333, the cloth settles around her head as a headband, both of her hands come down and rest at her sides, the three marks 贤, the pink heart and 狼 sit in a row across her forehead on the band, and her expression softens into a small calm smile.
+
+The lettering is the only thing that changes, and it must be drawn as real readable text rather than as abstract marks: the left character is 贤, the middle mark is a small solid pink heart with no outline, and the right character is 狼, so the row reads 贤 ♥ 狼 from left to right. All three are painted flat on the white cloth in the same dark teal around RGB 42 92 96 for the two characters and the same solid pink for the heart, each one upright, clearly formed, with clean serif strokes and easy to read, and they keep the same left-to-right order, the same size and the same positions along the cloth for as long as the cloth is in the picture.
+The old characters 必 and 勝 do not appear anywhere in any frame: the cloth carries 贤 on the left and 狼 on the right from the first frame to the last, and neither the old left character nor the old right character is drawn at any point.
+Everything else stays exactly as it is in <Video 1>: the girl, her long chestnut-brown hair drawn in flat colour blocks with clean separated strands, her two wolf ears on top of her head, her pale pink blouse with its fluffy white fur collar, her red-amber eyes, her face, her arms, her hands, the white cloth with its soft folds, the pale blue background with its soft cyan glow, the framing and the timing.
+The scene is lit flat and evenly, and the pale blue background stays even and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

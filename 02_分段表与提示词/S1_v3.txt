@@ -1,0 +1,25 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing a girl on a pure white background covered with pink handwritten kana: an extreme close-up of her face that tilts down, cropped at the top of the head.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>: an extreme close-up of her face, cropped at the top of the head, with the camera tilting slowly downward.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): partially_preserved - the extreme close-up framing, the downward tilt and the singing rhythm are retained; the original character's appearance is not.
+<Subject 2> (appears in [Shot 1]): fully_preserved - wolf ears, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:01.208, the shot is an extreme close-up of <Subject 2>, cropped at the top of the head. The camera tilts slowly downward from the top of the head toward the mouth and keeps tilting until the very last frame; it holds its zoom and holds its roll.
+The shot progresses in four stages inside this single framing:
+First, two fluffy wolf ears enter the frame from the top edge, their soft fur drawn in flat cel-shaded colour blocks.
+Then chestnut-brown hair falls on both sides of the face, the strands separating clearly with sharp clean edges.
+Then the red-amber eyes appear, both of them visible and open toward the camera.
+Finally the mouth opens and closes in a singing rhythm, her cheeks carrying a soft warm-pink blush.
+Throughout the whole shot the camera keeps a continuous slow downward tilt, the face fills the frame with no background revealed, and every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

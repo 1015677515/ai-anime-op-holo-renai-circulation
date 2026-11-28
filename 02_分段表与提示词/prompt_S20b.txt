@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background, two small full-body figures stand side by side and stay still, and a pale pink cross of two thick bands grows across the frame behind them. On the left stands a small girl with long chestnut-brown hair and two fluffy wolf ears on top of her head, in a pale pink blouse with a fluffy white fur collar, a deep red sash bow on her left hip and a long dark brown skirt. On the right stands a taller figure in a deep greyish-brown flat silhouette with his hands in his pockets. The pink cross starts as a narrow horizontal band entering from the right edge, thickens until it runs edge to edge, then a narrow vertical band grows up from the bottom edge until the two bands form one thick pale pink cross behind the two figures.
+<Subject 2> is Kraft Lawrence, whose appearance comes from <Picture 1>: a tall young man with short silver-grey hair and a short beard along his jaw, drawn in flat 2D cel-shaded anime style. He wears a dark brown jacket over a cream shirt, a dark green-brown vest buttoned at the front, dark charcoal trousers and brown boots. His hands rest at his sides and his whole body faces the camera.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The small figure on the left is carried over from <Video 1> unchanged. The tall figure on the right is replaced by <Subject 2>: the deep greyish-brown silhouette is gone, and in its place stands <Subject 2>, a tall young man with short silver-grey hair, a short beard, a dark brown jacket over a cream shirt, a dark green-brown vest, dark charcoal trousers and brown boots, at the same height and in the same place in the frame. Everything else is carried over from <Video 1> unchanged: the pure white background, the small figure on the left, and the pale pink cross of two thick bands growing across the frame behind them.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pure white background, the small figure standing on the left, both figures staying still, and the growth of the pale pink cross from one horizontal band to a full thick cross are retained; the deep greyish-brown flat silhouette on the right is not.
+<Subject 2>: fully_preserved - the short silver-grey hair, the short beard along his jaw, the dark brown jacket, the cream shirt, the dark green-brown vest, the dark charcoal trousers and the brown boots are all retained, and he stays a tall full-body figure at the same height and in the same place in the frame as the silhouette he replaces.
+The small figure on the left: fully_preserved - she keeps exactly the appearance she has in <Video 1> for the whole shot, with her pale pink blouse, her fluffy white fur collar, her deep red sash bow, her long dark brown skirt, her long chestnut-brown hair and her two fluffy wolf ears.
+The pale pink cross: fully_preserved - it starts as a narrow horizontal band entering from the right edge, thickens until it runs edge to edge, then a narrow vertical band grows up from the bottom edge and thickens until both bands form one thick pale pink cross behind the two figures.
+The pure white background: fully_preserved - it stays pure white around RGB 249 249 250 from edge to edge in every frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:03.750, the camera holds a static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+Two figures stand in the same places for the whole shot: the small figure on the left at about one sixth of the frame height, and <Subject 2> on the right, taller, with his feet on the same invisible ground line.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:01.250, the background is pure white and only the two figures are visible: a narrow pale pink horizontal band enters from the right edge of the frame at about the height of their shoulders and slides leftward, growing wider as it comes, while the two figures stay completely still.
+Then, during 00:01.250-00:02.500, that horizontal band reaches the left edge and thickens until it runs from edge to edge across the whole frame, and at the same time a narrow pale pink vertical band starts to grow up from the bottom edge of the frame, widening as it rises behind the two figures.
+Finally, during 00:02.500-00:03.750, the vertical band reaches the top edge and thickens until the two bands meet and form one thick pale pink cross that spans the whole frame, and the two figures keep standing still in front of it with the cross running behind their bodies.
+
+Both figures stay completely still for the whole shot: they do not walk, do not turn, do not gesture and do not change their size or their place in the frame; only the pale pink bands grow and thicken.
+<Subject 2> stays clearly readable as a tall full-body figure: his short silver-grey hair, his short beard along the jaw, his dark brown jacket over a cream shirt, his dark green-brown vest buttoned at the front, his dark charcoal trousers and his brown boots are all visible, drawn in flat colour blocks with clean edges.
+The small figure on the left keeps exactly the appearance she has in <Video 1>, at the same size and in the same place, and she is not changed at all.
+The pale pink bands and the cross are drawn in one flat pale pink tone with clean straight edges and square corners, and they stay exactly horizontal and vertical.
+The background is pure white around RGB 249 249 250 and stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the figure on the right is new.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

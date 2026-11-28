@@ -1,0 +1,5321 @@
+{
+  "id": "29978756-fde6-424a-b9f7-6253b7486e0d",
+  "revision": 0,
+  "last_node_id": 453,
+  "last_link_id": 739,
+  "nodes": [
+    {
+      "id": 92,
+      "type": "SaveVideo",
+      "pos": [
+        1929.4963992014432,
+        5649.229830776039
+      ],
+      "size": [
+        396.11460740719394,
+        141.7242600476188
+      ],
+      "flags": {},
+      "order": 61,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "视频",
+          "name": "video",
+          "type": "VIDEO",
+          "link": 260
+        },
+        {
+          "localized_name": "文件名前缀",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "格式",
+          "name": "format",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "编解码器",
+          "name": "format.codec",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format.codec"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "编码器",
+          "name": "codec",
+          "shape": 7,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "video",
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "title": "一采成片保存（1024x576）",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "video/赫萝_一采_1024x576",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "video/赫萝_一采_1024x576",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      }
+    },
+    {
+      "id": 115,
+      "type": "ResolutionSelector",
+      "pos": [
+        -1480,
+        4274.4480337477125
+      ],
+      "size": [
+        270,
+        170
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "showAdvanced": false,
+      "inputs": [
+        {
+          "localized_name": "宽高比",
+          "name": "aspect_ratio",
+          "type": "COMBO",
+          "widget": {
+            "name": "aspect_ratio"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "百万像素",
+          "name": "megapixels",
+          "type": "FLOAT",
+          "widget": {
+            "name": "megapixels"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "倍数",
+          "name": "multiple",
+          "type": "INT",
+          "widget": {
+            "name": "multiple"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "预览",
+          "name": "preview",
+          "shape": 7,
+          "type": "RESOLUTION_PREVIEW",
+          "widget": {
+            "name": "preview"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "宽度",
+          "name": "width",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "localized_name": "高度",
+          "name": "height",
+          "type": "INT",
+          "links": []
+        }
+      ],
+      "title": "分辨率选择器（可选，未接）",
+      "properties": {
+        "Node name for S&R": "ResolutionSelector",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "16:9 (Widescreen)",
+        0.4,
+        32
+      ],
+      "widgets_values_named": {
+        "aspect_ratio": "16:9 (Widescreen)",
+        "megapixels": 0.4,
+        "multiple": 32
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 116,
+      "type": "MarkdownNote",
+      "pos": [
+        -2062.1122563737845,
+        2985.239962873952
+      ],
+      "size": [
+        450,
+        1337.328125
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明：MiniMax H3",
+      "properties": {},
+      "widgets_values": [
+        "## MiniMax H3\n\n[MiniMax H3](https://www.minimax.io/blog/minimax-h3) 是 MiniMax 的通用全模态生成模型。它能同时理解文本、图像、视频和音频，并在一次前向中**联合生成视频与原生立体声**：人声、音效和音乐一起建模，不是后期叠加。输出最高 2K 分辨率、24fps、最长约 15 秒。\n\n## ComfyUI 相关链接\n- [ComfyUI#15224](https://github.com/Comfy-Org/ComfyUI/pull/15224)\n- [Add Guide for MiniMax H3](https://github.com/Comfy-Org/ComfyUI/pull/15439)\n- [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n\n## 这个工作流做什么\n\n本模板用 **MiniMax H3 Reference to Video** 节点执行**参考生视频（ref2va）**任务。它接收任意组合的参考图、参考视频和独立音频，把它们编织进生成过程，用来锁定角色身份、画风、动作、镜头运动或声音。\n\n在此之上，串联的 **Add Guide for MiniMax H3** 节点可以把额外的静帧（或短片段，可选带音频）钉在**输出时间轴**的指定帧上。模型能在连续时间轴的任意位置响应引导，不限于一头一尾。这就是本图里的多帧／关键帧路径。\n\n**主要输入**\n\n- **ref_images / ref_videos / ref_video_audios / ref_audios**（在 **MiniMax H3 Reference to Video** 上）：最多 9 张参考图、3 个参考视频（每个可带自己的配对音轨）、3 段独立参考音频。这些是**语义参考**，按连线顺序命名为 `<Picture 1>`、`<Video 1>`、`<Audio 1>`。它们本身并不落在时间轴上。\n- **prompt**（**Input Text (Prompt)**）：按连线顺序用标签引用这些输入，再描述目标场景、运动和音频。本模板还要求把后面的每张图命名为某镜头的首帧或关键帧，并在 `detailed_description` 里用对应时间戳切到它。\n- **ref_image_size**：`match` 把参考缩到生成分辨率（更快）；`max` 保留最多 2048px 短边以提升身份保真度，代价是更慢，因为参考 token 会跟着每一步采样走。\n- **width / height**：由 **Resolution Selector (Size)** 设置\n- **duration (seconds)**（**Float (Duration)**）：由 **Math Expression** 节点换算成合法的帧数 `length`\n\n**多帧引导（Add Guide for MiniMax H3）**\n\n每个 **Add Guide** 在 `frame_idx` 处锚定一个引导（负值从视频末尾倒数）：\n\n- 一张静帧\n- 一个片段（图像批会向下吸附到模型的合法片段长度：5、22、39... 帧；短于 5 帧的批只用第一张图）\n- 音频，从同一位置开始\n- 以上任意组合。串联多个节点（`positive` 进、`positive` 出）可以下多个引导\n\n`frame_idx` 以 24fps 的帧为单位。本模板通过 **Frame Index (Second)** 经 **Math Expression** 的 `round(a * 24)` 设置（1.5 秒 → 第 36 帧）。索引加上引导长度必须落在生成的 `length` 之内。\n\n本图把四张图接成这样：\n\n- **Load Image** `h3_frame_ref_1.png` → **MiniMax H3 Reference to Video** 的第一个 `ref_images` 输入。这是 `<Picture 1>`，既是身份锁，也是镜头 1 的首帧。0 秒处没有 Add Guide，prompt 直接告诉模型视频从 `<Picture 1>` 开始。\n- **Load Image** `h3_frame_ref_2.png` → 第一个 **Add Guide**，在 **1.5 秒**（镜头 2 关键帧）\n- **Load Image** `h3_frame_ref_3.png` → 第二个 Add Guide，在 **3.0 秒**（镜头 3 关键帧）\n- **Load Image** `h3_frame_ref_4.png` → 第三个 Add Guide，在 **5.0 秒**（镜头 4 首帧）\n\n要加更多关键帧，复制同一组块：**Load Image** + **Frame Index (Second)** + **Math Expression** + **Add Guide**。让 `positive` 串联（最后一个引导 → **Basic Guider**）。复用同一个视频 VAE、音频 VAE，以及 **MiniMax H3 Reference to Video** 输出的 `LATENT`。除非你要在该时间点锚定音轨，否则 `audio` 留空。\n\n`<Picture N>` 标签只绑定到确实连在 `ref_images` 上的图，且按那个顺序。本图里的 Picture 2-4 只是时间轴锚点。如果你想让文本编码器也把它们当成 `<Picture 2>` / `<Picture 3>` / `<Picture 4>`，就把它们也插到额外的 `ref_images` 槽里。\n\n同一个节点还有别的用法：把已有视频的前 22 帧连同音频喂给 `frame_idx` 为 0 的 Add Guide，可以同时续上画面和声音；或者在片段中间某帧（例如 124 帧中的第 60 帧）放一张静帧，强制镜头命中那一帧。\n"
+      ],
+      "widgets_values_named": {
+        "text": "## MiniMax H3\n\n[MiniMax H3](https://www.minimax.io/blog/minimax-h3) 是 MiniMax 的通用全模态生成模型。它能同时理解文本、图像、视频和音频，并在一次前向中**联合生成视频与原生立体声**：人声、音效和音乐一起建模，不是后期叠加。输出最高 2K 分辨率、24fps、最长约 15 秒。\n\n## ComfyUI 相关链接\n- [ComfyUI#15224](https://github.com/Comfy-Org/ComfyUI/pull/15224)\n- [Add Guide for MiniMax H3](https://github.com/Comfy-Org/ComfyUI/pull/15439)\n- [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n\n## 这个工作流做什么\n\n本模板用 **MiniMax H3 Reference to Video** 节点执行**参考生视频（ref2va）**任务。它接收任意组合的参考图、参考视频和独立音频，把它们编织进生成过程，用来锁定角色身份、画风、动作、镜头运动或声音。\n\n在此之上，串联的 **Add Guide for MiniMax H3** 节点可以把额外的静帧（或短片段，可选带音频）钉在**输出时间轴**的指定帧上。模型能在连续时间轴的任意位置响应引导，不限于一头一尾。这就是本图里的多帧／关键帧路径。\n\n**主要输入**\n\n- **ref_images / ref_videos / ref_video_audios / ref_audios**（在 **MiniMax H3 Reference to Video** 上）：最多 9 张参考图、3 个参考视频（每个可带自己的配对音轨）、3 段独立参考音频。这些是**语义参考**，按连线顺序命名为 `<Picture 1>`、`<Video 1>`、`<Audio 1>`。它们本身并不落在时间轴上。\n- **prompt**（**Input Text (Prompt)**）：按连线顺序用标签引用这些输入，再描述目标场景、运动和音频。本模板还要求把后面的每张图命名为某镜头的首帧或关键帧，并在 `detailed_description` 里用对应时间戳切到它。\n- **ref_image_size**：`match` 把参考缩到生成分辨率（更快）；`max` 保留最多 2048px 短边以提升身份保真度，代价是更慢，因为参考 token 会跟着每一步采样走。\n- **width / height**：由 **Resolution Selector (Size)** 设置\n- **duration (seconds)**（**Float (Duration)**）：由 **Math Expression** 节点换算成合法的帧数 `length`\n\n**多帧引导（Add Guide for MiniMax H3）**\n\n每个 **Add Guide** 在 `frame_idx` 处锚定一个引导（负值从视频末尾倒数）：\n\n- 一张静帧\n- 一个片段（图像批会向下吸附到模型的合法片段长度：5、22、39... 帧；短于 5 帧的批只用第一张图）\n- 音频，从同一位置开始\n- 以上任意组合。串联多个节点（`positive` 进、`positive` 出）可以下多个引导\n\n`frame_idx` 以 24fps 的帧为单位。本模板通过 **Frame Index (Second)** 经 **Math Expression** 的 `round(a * 24)` 设置（1.5 秒 → 第 36 帧）。索引加上引导长度必须落在生成的 `length` 之内。\n\n本图把四张图接成这样：\n\n- **Load Image** `h3_frame_ref_1.png` → **MiniMax H3 Reference to Video** 的第一个 `ref_images` 输入。这是 `<Picture 1>`，既是身份锁，也是镜头 1 的首帧。0 秒处没有 Add Guide，prompt 直接告诉模型视频从 `<Picture 1>` 开始。\n- **Load Image** `h3_frame_ref_2.png` → 第一个 **Add Guide**，在 **1.5 秒**（镜头 2 关键帧）\n- **Load Image** `h3_frame_ref_3.png` → 第二个 Add Guide，在 **3.0 秒**（镜头 3 关键帧）\n- **Load Image** `h3_frame_ref_4.png` → 第三个 Add Guide，在 **5.0 秒**（镜头 4 首帧）\n\n要加更多关键帧，复制同一组块：**Load Image** + **Frame Index (Second)** + **Math Expression** + **Add Guide**。让 `positive` 串联（最后一个引导 → **Basic Guider**）。复用同一个视频 VAE、音频 VAE，以及 **MiniMax H3 Reference to Video** 输出的 `LATENT`。除非你要在该时间点锚定音轨，否则 `audio` 留空。\n\n`<Picture N>` 标签只绑定到确实连在 `ref_images` 上的图，且按那个顺序。本图里的 Picture 2-4 只是时间轴锚点。如果你想让文本编码器也把它们当成 `<Picture 2>` / `<Picture 3>` / `<Picture 4>`，就把它们也插到额外的 `ref_images` 槽里。\n\n同一个节点还有别的用法：把已有视频的前 22 帧连同音频喂给 `frame_idx` 为 0 的 Add Guide，可以同时续上画面和声音；或者在片段中间某帧（例如 124 帧中的第 60 帧）放一张静帧，强制镜头命中那一帧。\n"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 117,
+      "type": "MarkdownNote",
+      "pos": [
+        -2553.1682506899297,
+        2971.202410211944
+      ],
+      "size": [
+        440,
+        1057.40625
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明：模型下载链接",
+      "properties": {},
+      "widgets_values": [
+        "## 输入素材\n- [h3_frame_ref_1.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_1.png)\n- [h3_frame_ref_2.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_2.png)\n- [h3_frame_ref_3.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_3.png)\n- [h3_frame_ref_4.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_4.png)\n\n## 模型下载\n\n- [Hugging Face: Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n\n**ModelScope 镜像**（备用仓库位置）\n\n- [ModelScope: Comfy-Org/MiniMax-H3](https://modelscope.cn/models/Comfy-Org/MiniMax-H3)\n\n**vae**\n\n- [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors)（2.62 GB）\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)（577.2 MB）\n\n**diffusion_models**\n\n- [minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors)（19.53 GB）\n\n**text_encoders**\n\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)（14.61 GB）\n\n**loras**\n\n- 4 步：[minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors)（1.82 GB）\n\n**embeddings**\n\n- [10 个风格 embedding](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/embeddings)（`minimaxh3_*.safetensors`），例如 `minimaxh3_art_is_explosion`\n\n## 模型存放位置\n\n```\nComfyUI/\n├── models/\n│   ├── vae/\n│   │   ├── minimax_h3_video_vae_int8_convrot.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── diffusion_models/\n│   │   └── minimax_h3_ref2va_pruned_int8_convrot.safetensors\n│   ├── text_encoders/\n│   │   └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n│   ├── loras/\n│   │   └── minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors\n│   └── embeddings/\n│       └── minimaxh3_art_is_explosion.safetensors\n```\n\n## 使用提示词 embedding\n\n提示词 embedding（自 [ComfyUI#15697](https://github.com/Comfy-Org/ComfyUI/pull/15697) 起支持）可以把可复用的风格 token 加进提示词。从上面那个目录下载一个或多个 embedding 到 `ComfyUI/models/embeddings/`，然后在提示词文本里用 `embedding:` 前缀加不带后缀的文件名引用它，例如：\n\n`embedding:minimaxh3_art_is_explosion`\n\n使用 embedding 是可选的，不用它模板也能正常跑。\n\n## 报告问题\n\n提示：请先更新 ComfyUI（[指南](https://docs.comfy.org/installation/update_comfyui)）并准备好所需模型。桌面版和云端的更新跟随稳定版，所以某些只在每夜版支持的模型可能还不可用。\n\n- 无法运行／运行报错：[ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI／前端问题：[ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- 工作流问题：[workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
+      ],
+      "widgets_values_named": {
+        "text": "## 输入素材\n- [h3_frame_ref_1.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_1.png)\n- [h3_frame_ref_2.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_2.png)\n- [h3_frame_ref_3.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_3.png)\n- [h3_frame_ref_4.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/h3_frame_ref_4.png)\n\n## 模型下载\n\n- [Hugging Face: Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n\n**ModelScope 镜像**（备用仓库位置）\n\n- [ModelScope: Comfy-Org/MiniMax-H3](https://modelscope.cn/models/Comfy-Org/MiniMax-H3)\n\n**vae**\n\n- [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors)（2.62 GB）\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)（577.2 MB）\n\n**diffusion_models**\n\n- [minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors)（19.53 GB）\n\n**text_encoders**\n\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)（14.61 GB）\n\n**loras**\n\n- 4 步：[minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors)（1.82 GB）\n\n**embeddings**\n\n- [10 个风格 embedding](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/embeddings)（`minimaxh3_*.safetensors`），例如 `minimaxh3_art_is_explosion`\n\n## 模型存放位置\n\n```\nComfyUI/\n├── models/\n│   ├── vae/\n│   │   ├── minimax_h3_video_vae_int8_convrot.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── diffusion_models/\n│   │   └── minimax_h3_ref2va_pruned_int8_convrot.safetensors\n│   ├── text_encoders/\n│   │   └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n│   ├── loras/\n│   │   └── minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors\n│   └── embeddings/\n│       └── minimaxh3_art_is_explosion.safetensors\n```\n\n## 使用提示词 embedding\n\n提示词 embedding（自 [ComfyUI#15697](https://github.com/Comfy-Org/ComfyUI/pull/15697) 起支持）可以把可复用的风格 token 加进提示词。从上面那个目录下载一个或多个 embedding 到 `ComfyUI/models/embeddings/`，然后在提示词文本里用 `embedding:` 前缀加不带后缀的文件名引用它，例如：\n\n`embedding:minimaxh3_art_is_explosion`\n\n使用 embedding 是可选的，不用它模板也能正常跑。\n\n## 报告问题\n\n提示：请先更新 ComfyUI（[指南](https://docs.comfy.org/installation/update_comfyui)）并准备好所需模型。桌面版和云端的更新跟随稳定版，所以某些只在每夜版支持的模型可能还不可用。\n\n- 无法运行／运行报错：[ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI／前端问题：[ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- 工作流问题：[workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 119,
+      "type": "VAELoader",
+      "pos": [
+        -1490,
+        5558.019384062262
+      ],
+      "size": [
+        640,
+        70
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "vae名称",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            251,
+            273,
+            294,
+            619,
+            727
+          ]
+        }
+      ],
+      "title": "视频 VAE（fp16）",
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "minimax_h3_video_vae_fp16.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      }
+    },
+    {
+      "id": 120,
+      "type": "VAELoader",
+      "pos": [
+        -1493.9241319014227,
+        5700.635471996544
+      ],
+      "size": [
+        650,
+        70
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "vae名称",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            274,
+            295,
+            728
+          ]
+        }
+      ],
+      "title": "音频 VAE（fp32）",
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "minimax_h3_audio_vae_fp32.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    {
+      "id": 122,
+      "type": "VAEDecode",
+      "pos": [
+        1201.6703503467502,
+        5679.785644268813
+      ],
+      "size": [
+        230,
+        60
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 56,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "Latent",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 280
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 251
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            258,
+            604
+          ]
+        }
+      ],
+      "title": "一采解码",
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      }
+    },
+    {
+      "id": 123,
+      "type": "KSamplerSelect",
+      "pos": [
+        1200,
+        5200
+      ],
+      "size": [
+        370,
+        70
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "采样器名称",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "采样器",
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            255
+          ]
+        }
+      ],
+      "title": "一采采样器（res_multistep）",
+      "properties": {
+        "Node name for S&R": "KSamplerSelect",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "res_multistep"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    {
+      "id": 124,
+      "type": "BasicScheduler",
+      "pos": [
+        1200,
+        5320
+      ],
+      "size": [
+        370,
+        130
+      ],
+      "flags": {},
+      "order": 48,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 252
+        },
+        {
+          "localized_name": "调度器",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "步数",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": 289
+        },
+        {
+          "localized_name": "降噪",
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Sigmas",
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            256
+          ]
+        }
+      ],
+      "title": "一采调度（8 步 / denoise 1.0）",
+      "properties": {
+        "Node name for S&R": "BasicScheduler",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "simple",
+        20,
+        1
+      ],
+      "widgets_values_named": {
+        "scheduler": "simple",
+        "steps": 20,
+        "denoise": 1
+      }
+    },
+    {
+      "id": 125,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1610,
+        5120
+      ],
+      "size": [
+        296.3638671875,
+        140
+      ],
+      "flags": {},
+      "order": 55,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "噪波",
+          "name": "noise",
+          "type": "NOISE",
+          "link": 253
+        },
+        {
+          "localized_name": "引导器",
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 254
+        },
+        {
+          "localized_name": "采样器",
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 255
+        },
+        {
+          "localized_name": "西格玛",
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 256
+        },
+        {
+          "localized_name": "Latent图像",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 271
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            280,
+            714,
+            715,
+            722
+          ]
+        },
+        {
+          "localized_name": "降噪Latent",
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "title": "一采采样（SamplerCustomAdvanced）",
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      }
+    },
+    {
+      "id": 126,
+      "type": "BasicGuider",
+      "pos": [
+        1200,
+        5090
+      ],
+      "size": [
+        360,
+        60
+      ],
+      "flags": {},
+      "order": 54,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 603
+        },
+        {
+          "localized_name": "条件",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 330
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "引导器",
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            254
+          ]
+        }
+      ],
+      "title": "一采 Guider",
+      "properties": {
+        "Node name for S&R": "BasicGuider",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      }
+    },
+    {
+      "id": 127,
+      "type": "UNETLoader",
+      "pos": [
+        -1504.3886832332655,
+        5088.569295929098
+      ],
+      "size": [
+        640,
+        90
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "UNet名称",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "数据类型",
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            252,
+            285,
+            600
+          ]
+        }
+      ],
+      "title": "扩散模型（ref2va_pruned_w6a8）",
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "minimax_h3_ref2va_pruned_w6a8.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "minimax_h3_ref2va_pruned_w6a8.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": 128,
+      "type": "CLIPLoader",
+      "pos": [
+        -1484.7677243340786,
+        5383.716111262669
+      ],
+      "size": [
+        640,
+        120
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "CLIP名称",
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "类型",
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "设备",
+          "name": "device",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            272,
+            726
+          ]
+        }
+      ],
+      "title": "文本编码器（qwen3vl 32B nvfp4）",
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "type": "minimax",
+        "device": "default"
+      }
+    },
+    {
+      "id": 129,
+      "type": "RandomNoise",
+      "pos": [
+        1200,
+        4950
+      ],
+      "size": [
+        360,
+        90
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "噪波随机种",
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "噪波",
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            253
+          ]
+        }
+      ],
+      "title": "一采 Seed（fixed：同一输入才能复用缓存）",
+      "properties": {
+        "Node name for S&R": "RandomNoise",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        148096032077131,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "noise_seed": 148096032077131,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 130,
+      "type": "CreateVideo",
+      "pos": [
+        1506.324170969196,
+        5647.7088010768875
+      ],
+      "size": [
+        270,
+        150
+      ],
+      "flags": {},
+      "order": 58,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 258
+        },
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "帧率",
+          "name": "fps",
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "bit_depth",
+          "name": "bit_depth",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "bit_depth"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "color_space",
+          "name": "color_space",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "color_space"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "codec",
+          "name": "codec",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "视频",
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            260
+          ]
+        }
+      ],
+      "title": "一采转视频（24fps）",
+      "properties": {
+        "Node name for S&R": "CreateVideo",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        24,
+        "auto",
+        "sRGB",
+        "none"
+      ],
+      "widgets_values_named": {
+        "fps": 24,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      }
+    },
+    {
+      "id": 131,
+      "type": "ComfyMathExpression",
+      "pos": [
+        -1440,
+        4744.4480337477125
+      ],
+      "size": [
+        243.9458984375,
+        74
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 42,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "a",
+          "localized_name": "a",
+          "name": "values.a",
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": 261
+        },
+        {
+          "localized_name": "b",
+          "name": "values.b",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": null
+        },
+        {
+          "localized_name": "表达式",
+          "name": "expression",
+          "type": "STRING",
+          "widget": {
+            "name": "expression"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": []
+        },
+        {
+          "localized_name": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            275,
+            731
+          ]
+        },
+        {
+          "localized_name": "布尔值",
+          "name": "BOOL",
+          "type": "BOOLEAN",
+          "links": []
+        }
+      ],
+      "title": "时长 → 帧数（自动对齐 17k+5）",
+      "properties": {
+        "Node name for S&R": "ComfyMathExpression",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+      ],
+      "widgets_values_named": {
+        "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+      }
+    },
+    {
+      "id": 132,
+      "type": "PrimitiveFloat",
+      "pos": [
+        -1480,
+        4624.4480337477125
+      ],
+      "size": [
+        270,
+        70
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "FLOAT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            261
+          ]
+        }
+      ],
+      "title": "时长（秒）",
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        6.25
+      ],
+      "widgets_values_named": {
+        "value": 5
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 136,
+      "type": "MiniMaxH3ReferenceToVideo",
+      "pos": [
+        -740.8666590295074,
+        4895.364919054984
+      ],
+      "size": [
+        386.91947034856724,
+        424
+      ],
+      "flags": {},
+      "order": 49,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 272
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 273
+        },
+        {
+          "localized_name": "audio_vae",
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 274
+        },
+        {
+          "label": "ref_image_0",
+          "localized_name": "ref_image_0",
+          "name": "ref_images.ref_image_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 314
+        },
+        {
+          "localized_name": "ref_image_1",
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 740
+        },
+        {
+          "localized_name": "ref_image_2",
+          "name": "ref_images.ref_image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "ref_video_0",
+          "localized_name": "ref_video_0",
+          "name": "ref_videos.ref_video_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 401
+        },
+        {
+          "localized_name": "ref_video_1",
+          "name": "ref_videos.ref_video_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "ref_video_audio_0",
+          "localized_name": "ref_video_audio_0",
+          "name": "ref_video_audios.ref_video_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "ref_video_audio_1",
+          "name": "ref_video_audios.ref_video_audio_1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "label": "ref_audio_0",
+          "localized_name": "ref_audio_0",
+          "name": "ref_audios.ref_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "ref_audio_1",
+          "name": "ref_audios.ref_audio_1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "提示词",
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 333
+        },
+        {
+          "localized_name": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "长度",
+          "name": "length",
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": 275
+        },
+        {
+          "localized_name": "参考图像尺寸",
+          "name": "ref_image_size",
+          "type": "COMBO",
+          "widget": {
+            "name": "ref_image_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "正向",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            292,
+            709,
+            732
+          ]
+        },
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            271,
+            293
+          ]
+        }
+      ],
+      "title": "Ref2VA 条件（1024x576）",
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceToVideo",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "",
+        1344,
+        768,
+        124,
+        "match"
+      ],
+      "widgets_values_named": {
+        "prompt": "",
+        "width": 1024,
+        "height": 576,
+        "length": 124,
+        "ref_image_size": "match"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 138,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -400.28282184969794,
+        4258.920716654812
+      ],
+      "size": [
+        480,
+        530
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            333
+          ]
+        }
+      ],
+      "title": "提示词（S20 重跑 · 一采版）",
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "subject_definitions:\n<Video 1> is the source video for the target video edit: on a pure white background around RGB 249 249 250, two small full-body figures face the camera while a pale pink cross of two thick bands travels across the frame behind them. On the left stands a green-haired girl in an open pink jacket with cream fur cuffs over a white top and blue jeans, her hands folded together in front of her waist, shifting her weight slowly from one leg to the other. On the right stands a taller young man in a pale short-sleeved shirt with a notched hem and grey-brown trousers, his arms hanging loosely at his sides, stepping slowly in place so his feet lift a little and come back down one after the other. Both figures drift steadily toward the right side of the frame and grow a little larger as the shot runs.\n<Picture 1> is the identity reference for the girl on the left: it defines her face, her hair, her wolf ears, her outfit colours and her proportions.\n<Picture 2> is the identity reference for the young man on the right: it defines his hair, his short-sleeved shirt with its chest pocket and notched hem, his trousers, the exact shape of his two boots, and his overall muted grey-brown tone.\n<Subject 1> is Holo on the left, whose appearance comes from <Picture 1>: long straight chestnut-brown hair falling past her waist, red-amber eyes with a warm gentle closed-mouth smile, two fluffy wolf ears upright on top of her head, a pale pink blouse with a thick fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt reaching her ankles, brown ankle boots and a fluffy brown wolf tail hanging behind her. Her position, pose, motion and screen size come from the green-haired girl on the left of <Video 1>: her head tilts a little to one side with her chin slightly lowered, her arms hang down close to her body with her hands clasped together low in front of her hips, her shoulders sit slightly raised, and she shifts her weight slowly from one leg to the other without lifting her feet.\n<Subject 2> is the tall young man on the right, whose appearance comes from <Picture 2>: one single flat deep greyish-brown tone around RGB 181 163 161 filling his whole inside evenly, whose outline reads as a tall young man with short pale hair and a soft fringe, a short-sleeved buttoned shirt with a small chest pocket and a notched hem hanging loose, straight trousers, and at each foot one plain solid dark boot with a rounded toe and a flat sole. His position, pose, motion and screen size come from the taller figure on the right of <Video 1>: he steps slowly in place for the whole shot, his feet lifting a little off the ground and coming back down one after the other, his boots landing on the same spot.\n\nsummary:\n[video editing + reference generation] The target video is an edited version of <Video 1>. The small figure on the left is replaced by <Subject 1>, Holo. The tall figure on the right is replaced by <Subject 2>, the flat grey-brown young man. Both keep the same spot, the same size and the same motion as their counterparts in <Video 1>: the girl on the left keeps her hands folded in front of her waist and sways slowly from one leg to the other without lifting her feet, while the young man on the right keeps stepping slowly in place with his feet lifting a little one after the other. Behind them a pale pink cross of two thick bands travels across the frame in the same order and at the same timing as in <Video 1>. Everything else is carried over from <Video 1> unchanged.\n\nretention_analysis:\n<Video 1>: partially_preserved - the pure white background, the two figures facing the camera, the rightward drift, the slight enlargement and the whole travel of the pale pink cross are retained; both figures' identities change.\n<Subject 1>: fully_preserved - the long chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar, the deep red sash bow on the left hip, the long dark brown skirt, the brown ankle boots and the fluffy brown wolf tail from <Picture 1> are retained.\n<Subject 2>: fully_preserved - the single flat deep greyish-brown tone around RGB 181 163 161, the short pale hair with its soft fringe, the short-sleeved buttoned shirt with its chest pocket and notched hem, the straight trousers and the two plain dark boots from <Picture 2> are retained as one flat tone with an outline.\nHolo's head tilt, smile and stance: fully_preserved - her head stays tilted a little to one side with her chin slightly lowered for the whole shot, her face holds a warm gentle closed-mouth smile with her eyes softly open toward the camera, her arms hang down close to her body with her hands clasped together low in front of her hips, her shoulders sit slightly raised, her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, and her brown ankle boots stay planted on the same spot.\nThe young man stepping in place: fully_preserved - he steps slowly for the whole shot, his feet lift a little off the ground and come back down one after the other at about one step every half second, his knees bend slightly with each step, and his boots land on the same spot every time.\nThe boots at the bottom of the frame: fully_preserved - each foot reads as one plain solid dark boot with a rounded toe and a flat sole, both boots the same simple shape, each boot covering the whole foot from ankle to toe as one unbroken dark form.\nThe rightward drift and enlargement: fully_preserved - the pair travels steadily toward the right side of the frame and grows a little larger from the first frame to the last.\nThe pale pink cross: fully_preserved - the horizontal band enters from the right edge and thickens, the vertical band grows up from the bottom edge, the cross travels toward the left and passes out of the picture, and one thin horizontal band is left low in the frame at the end.\nThe white background: fully_preserved - one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame, with one soft brightness across the whole picture.\n\ndetailed_description:\nThe target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background around RGB 249 249 250.\n\n[Shot 1] During 00:00.000-00:06.250, one continuous shot. The framing is a wide shot that eases in very slowly and drifts a little to the right, so both figures grow slightly larger and sit a little further right as the shot runs.\n\nHolo stands on the left as a small full-body figure facing the camera, her long chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, the pale pink blouse with its thick fluffy white fur collar around her neck, the deep red sash tied in a large bow on her left hip, the long dark brown skirt reaching her ankles, brown ankle boots and her fluffy brown wolf tail hanging behind her. Her head stays tilted a little to one side with her chin slightly lowered, held soft and steady for the whole shot, and her face holds a warm gentle closed-mouth smile with her eyes softly open toward the camera.\nHer arms hang down close to her body and her hands are clasped together low in front of her hips, one hand resting in the other, at about the height of the top of her skirt. Her shoulders sit slightly raised and stay soft.\nHolo keeps a slow unhurried sway in place: her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, her brown ankle boots stay planted on the same spot, her long skirt and her fluffy wolf tail sway a little with each shift, and her hair lifts slightly.\nThe young man stands on the right as a taller full-body figure facing the camera, one unbroken flat deep greyish-brown tone around RGB 181 163 161 from the top of his head to the soles of his boots, his inside one even flat colour throughout, his outline reading as a young man with short pale hair and a soft fringe, a short-sleeved buttoned shirt with a small chest pocket and a notched hem hanging loose, and straight trousers.\nAt each foot the young man has one plain solid dark boot: a simple rounded toe, a flat sole and a straight ankle, both boots the same size and the same simple shape, and each boot reads as one unbroken dark form that covers the whole foot from the ankle down to the sole. The two boots stay the same shape in every frame.\nThe young man steps slowly in place for the whole shot in one steady unhurried rhythm: his feet lift a little off the ground and come back down one after the other at about one step every half second, his knees bend slightly with each step, his boots land on the same spot every time, and his shoulders and his arms sway gently in time with the steps.\n\nAt the same time the whole pair drifts steadily toward the right side of the frame and grows a little larger, so the left figure starts about the left third of the frame and ends nearer the centre, and both figures read slightly bigger at the last frame than at the first.\n\nThe shot progresses in these stages inside this one continuous framing.\nFirst, during 00:00.000-00:00.250, the plain white background sits behind the two figures, with both of them alone in the frame.\nThen, during 00:00.250-00:01.250, a narrow pale pink horizontal band slides in from the right edge at about shoulder height and stops partway across the upper part of the frame.\nThen, during 00:01.250-00:01.750, that horizontal band thickens while a narrow pale pink vertical band grows up from the bottom edge of the frame.\nThen, during 00:01.750-00:02.250, the two bands meet and form one pale pink cross standing behind the figures on the right side of the frame.\nThen, during 00:02.250-00:03.500, the whole cross travels steadily toward the left while the horizontal band keeps thickening.\nThen, during 00:03.500-00:04.500, the cross keeps moving up and to the left, its vertical band edge coming close to the figures.\nThen, during 00:04.500-00:05.250, the cross passes out of the picture on the left, leaving only the horizontal band running across the frame.\nFinally, during 00:05.250-00:06.250, the remaining horizontal band slides down and thins out, so one thin pale pink line is left low in the frame at the last frame.\n\nBoth bands are one flat even pale pink with hard clean edges and square corners, and they stay exactly horizontal and vertical.\nThe white background stays one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame, with the same soft brightness across the whole picture and identical from frame to frame. Every horizontal row of the background carries the same tone as every other row, so the white reads as one continuous even surface from the top of the frame to the bottom.\n\nHolo reads clearly even though she is small in the frame: her wolf ears, her tail, her red-amber eyes and the deep red sash bow stay readable at this size, and she is drawn with the same level of finish as the young man beside her.\nThe young man reads clearly even though he is small in the frame: the soft fringe of his hair, the collar and chest pocket of his short-sleeved shirt, its notched hem and the two simple dark boots stay readable as one flat grey-brown tone with a clean outline.\nProduce the entire composition as one video; each figure is drawn whole inside the frame and the background stays one continuous surface behind them.\nEvery silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A"
+      ],
+      "widgets_values_named": {
+        "value": "subject_definitions:\n<Character 1> is Holo the wolf goddess: long sandy-blonde hair, large wolf ears, amber-red eyes,\nblack cropped fur vest over a cream blouse, deep red waist sash tied in a bow, long black skirt with a\nfront slit, dark boots with cream fur cuffs, bushy tail with a red cord.\n<Picture 1> defines ONLY <Character 1>'s appearance: her face, hair, wolf ears and tail, outfit and proportions.\nReference pictures are identity references ONLY, never pose, camera, expression, framing or background references.\n<Video 1> is the COMPLETE source shot: it governs full-frame composition, every pose, performance timing,\ncamera motion, props, occlusion and text layout. It is the only source of motion.\n\nsummary:\n[keyframe completion + reference generation] A cel-shaded anime style clip. <Character 1> stands beside\na loaded wooden merchant cart on a country road at dawn, greets the camera with a bright happy smile,\nthen raises one hand and waves. The camera slowly pushes in.\n\nretention_analysis:\n<Picture 1> (identity reference): fully_preserved - facial identity, hair color, wolf ears and tail,\noutfit colors and the red waist sash stay consistent across all shots.\n<Video 1> (motion reference): fully_preserved - motion, gesture timing and camera path follow it.\n\ndetailed_description:\nThe visuals use flat color fills, clean bold outlines and two-tone cel shading over hand-painted\nbackgrounds.\n\n[Shot 1] The clip opens beside a loaded wooden merchant cart on a country road at dawn, wildflowers\nalong the road edge, distant blue mountains. <Character 1> faces the camera with a bright happy smile,\ntail swaying gently, long hair and skirt moving in a light breeze. The camera pushes in slowly. Warm\nsoft morning light with drifting dust motes.\n\n[Shot 2] At 00:02.500 she cheerfully raises one hand and waves at the camera, her smile widening,\nthen lowers her hand while still smiling toward the lens.\n\nThe source shot is padded at the tail by holding its last frame up to H3's 17k+5 frame grid; that held tail\nis removed after generation, so it is not intended motion. Produce the entire composition as one video;\nno cropped character, mask, compositing patch or separately replaced background.\n\noverall_soundscape:\nGeneration audio is discarded; the original soundtrack is restored after assembly.\nBirdsong at dawn, creaking wooden cart wheels, soft wind through grass, light footsteps on dirt.\n\nnon_diegetic_music:\nA gentle, warm acoustic folk melody with light strings, matching the cheerful morning mood."
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 140,
+      "type": "MarkdownNote",
+      "pos": [
+        -1381.6164729605862,
+        3551.113028456234
+      ],
+      "size": [
+        300,
+        540
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明：视频设置",
+      "properties": {},
+      "widgets_values": [
+        "## Resolution Selector（分辨率选择器）\n\n如果想手动自定义视频尺寸，就删掉 **Resolution Selector** 节点。\n\n| 百万像素 | 画幅 | 输出（multiple=32） |\n|---|---|---|\n| 0.2 | 16:9 | 608 x 352 |\n| 0.3 | 16:9 | 736 x 416 |\n| 0.4 | 16:9 | 864 x 480 |\n| 0.5 | 16:9 | 960 x 544 |\n| 0.6 | 16:9 | 1056 x 608 |\n| 0.7 | 16:9 | 1152 x 640 |\n| 0.8 | 16:9 | 1216 x 672 |\n| 0.9 | 16:9 | 1280 x 736 |\n| 0.98 | 16:9 | 1344 x 768（官方 768p） |\n\n---\n\n## Lightning LoRA\n\n用于快速生成视频，但画质较差\n\n---\n\n## Duration（时长）\n\n最长 15 秒\n"
+      ],
+      "widgets_values_named": {
+        "text": "## Resolution Selector（分辨率选择器）\n\n如果想手动自定义视频尺寸，就删掉 **Resolution Selector** 节点。\n\n| 百万像素 | 画幅 | 输出（multiple=32） |\n|---|---|---|\n| 0.2 | 16:9 | 608 x 352 |\n| 0.3 | 16:9 | 736 x 416 |\n| 0.4 | 16:9 | 864 x 480 |\n| 0.5 | 16:9 | 960 x 544 |\n| 0.6 | 16:9 | 1056 x 608 |\n| 0.7 | 16:9 | 1152 x 640 |\n| 0.8 | 16:9 | 1216 x 672 |\n| 0.9 | 16:9 | 1280 x 736 |\n| 0.98 | 16:9 | 1344 x 768（官方 768p） |\n\n---\n\n## Lightning LoRA\n\n用于快速生成视频，但画质较差\n\n---\n\n## Duration（时长）\n\n最长 15 秒\n"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 142,
+      "type": "ComfySwitchNode",
+      "pos": [
+        -413.84393802800184,
+        5435.197482984105
+      ],
+      "size": [
+        270,
+        110
+      ],
+      "flags": {},
+      "order": 43,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "为假时",
+          "name": "on_false",
+          "shape": 7,
+          "type": "INT",
+          "link": 284
+        },
+        {
+          "localized_name": "为真时",
+          "name": "on_true",
+          "shape": 7,
+          "type": "INT",
+          "link": 283
+        },
+        {
+          "localized_name": "切换",
+          "name": "switch",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "switch"
+          },
+          "link": 291
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "输出",
+          "name": "output",
+          "type": "INT",
+          "links": [
+            289
+          ]
+        }
+      ],
+      "title": "步数开关（false = 用 8 步）",
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        false
+      ],
+      "widgets_values_named": {
+        "switch": false
+      }
+    },
+    {
+      "id": 143,
+      "type": "PrimitiveInt",
+      "pos": [
+        -766.8412608237202,
+        5426.9103630887785
+      ],
+      "size": [
+        270,
+        90
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "数值",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            284
+          ]
+        }
+      ],
+      "title": "一采步数 = 8",
+      "properties": {
+        "Node name for S&R": "PrimitiveInt",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        8,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 8,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 144,
+      "type": "PrimitiveInt",
+      "pos": [
+        -766.5921259939942,
+        5611.07884773306
+      ],
+      "size": [
+        348.80234375,
+        90
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "数值",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            283
+          ]
+        }
+      ],
+      "title": "二采步数 = 4（不生效，二采用 ManualSigmas）",
+      "properties": {
+        "Node name for S&R": "PrimitiveInt",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        4,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 4,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 145,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -1480.843592432656,
+        5230.2563809970525
+      ],
+      "size": [
+        640,
+        90
+      ],
+      "flags": {},
+      "order": 40,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 285
+        },
+        {
+          "localized_name": "LoRA名称",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "模型强度",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            605
+          ]
+        }
+      ],
+      "title": "二采 LoRA — 4step v0.1 @1.0",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "directory": "loras"
+          }
+        ]
+      },
+      "widgets_values": [
+        "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+        "strength_model": 1
+      }
+    },
+    {
+      "id": 146,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        -1480,
+        4504.4480337477125
+      ],
+      "size": [
+        282.7330078125,
+        70
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "布尔",
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            291
+          ]
+        }
+      ],
+      "title": "开关状态（false = 8 步 / true = 4 步）",
+      "properties": {
+        "Node name for S&R": "PrimitiveBoolean",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        false
+      ],
+      "widgets_values_named": {
+        "value": false
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 147,
+      "type": "MiniMaxH3AddGuide",
+      "pos": [
+        -4.4002664002539404,
+        5440.990101201098
+      ],
+      "size": [
+        310,
+        180
+      ],
+      "flags": {},
+      "order": 53,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "正向",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 292
+        },
+        {
+          "localized_name": "潜空间",
+          "name": "latent",
+          "type": "LATENT",
+          "link": 293
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 294
+        },
+        {
+          "localized_name": "audio_vae",
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 295
+        },
+        {
+          "localized_name": "image",
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "audio",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "frame_idx",
+          "name": "frame_idx",
+          "type": "INT",
+          "widget": {
+            "name": "frame_idx"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "positive",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            330
+          ]
+        }
+      ],
+      "title": "单帧锚定（改字镜头必须去掉）",
+      "properties": {
+        "Node name for S&R": "MiniMaxH3AddGuide"
+      },
+      "widgets_values": [
+        0
+      ],
+      "widgets_values_named": {
+        "frame_idx": 0
+      }
+    },
+    {
+      "id": 164,
+      "type": "LoadImage",
+      "pos": [
+        -1168.1359282470653,
+        4258.395711177403
+      ],
+      "size": [
+        334.31712814839335,
+        507.2688195457565
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "选择文件上传",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            314,
+            729
+          ]
+        },
+        {
+          "localized_name": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "人设图（ref_image_0）",
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "S20_horo_pink_ref.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "horo_frame_416x736.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 167,
+      "type": "LoadImage",
+      "pos": [
+        -790.3658282127226,
+        4254.123431310466
+      ],
+      "size": [
+        343.81376885944206,
+        504.10326257917336
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 4,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "选择文件上传",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            740,
+            741
+          ]
+        },
+        {
+          "localized_name": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "男主参考图（1152x864 · ref_image_1 = <Picture 2>）",
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "male_silhouette_brown.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "horo_frame_416x736.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 168,
+      "type": "PrimitiveFloat",
+      "pos": [
+        1190,
+        4290
+      ],
+      "size": [
+        320,
+        70
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "FLOAT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": []
+        }
+      ],
+      "title": "帧索引（秒，可选，未接）",
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "widgets_values": [
+        5
+      ],
+      "widgets_values_named": {
+        "value": 5
+      }
+    },
+    {
+      "id": 171,
+      "type": "MarkdownNote",
+      "pos": [
+        -8.669415143442393,
+        5694.878363050601
+      ],
+      "size": [
+        340,
+        100
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明",
+      "properties": {},
+      "widgets_values": [
+        "Follow the same pattern to add more video frame guidance"
+      ],
+      "widgets_values_named": {
+        "text": "Follow the same pattern to add more video frame guidance"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 200,
+      "type": "LoadVideo",
+      "pos": [
+        -1859.9998617328336,
+        4730.496946881901
+      ],
+      "size": [
+        320,
+        330
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "文件",
+          "name": "file",
+          "type": "COMBO",
+          "widget": {
+            "name": "file"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "选择要上传的文件",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "视频",
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "slot_index": 0,
+          "links": [
+            400
+          ]
+        }
+      ],
+      "title": "参考视频（2–15 秒，24fps）",
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "widgets_values": [
+        "S20_yuanpian_720p_mesh39.mp4",
+        "image"
+      ],
+      "widgets_values_named": {
+        "file": "renai_A_00-10s.mp4",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 201,
+      "type": "GetVideoComponents",
+      "pos": [
+        -1490.1699606513603,
+        4915.879961043502
+      ],
+      "size": [
+        260,
+        130
+      ],
+      "flags": {},
+      "order": 44,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "视频",
+          "name": "video",
+          "type": "VIDEO",
+          "link": 400
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            401
+          ]
+        },
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "localized_name": "帧率",
+          "name": "fps",
+          "type": "FLOAT",
+          "slot_index": 2,
+          "links": []
+        },
+        {
+          "localized_name": "bit_depth",
+          "name": "bit_depth",
+          "type": "COMBO",
+          "slot_index": 3,
+          "links": []
+        },
+        {
+          "localized_name": "color_space",
+          "name": "color_space",
+          "type": "COMBO",
+          "slot_index": 4,
+          "links": []
+        }
+      ],
+      "title": "取帧序列",
+      "properties": {
+        "Node name for S&R": "GetVideoComponents"
+      }
+    },
+    {
+      "id": 400,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        -1490,
+        5980
+      ],
+      "size": [
+        315,
+        106
+      ],
+      "flags": {},
+      "order": 41,
+      "mode": 4,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 600
+        },
+        {
+          "localized_name": "LoRA名称",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "模型强度",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            601
+          ]
+        }
+      ],
+      "title": "一采 LoRA — 8step v1.0 @1.0",
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+        0.7
+      ],
+      "widgets_values_named": {
+        "lora_name": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+        "strength_model": 1
+      },
+      "color": "#232"
+    },
+    {
+      "id": 401,
+      "type": "MiniMaxLowVRAMAttention",
+      "pos": [
+        -1490,
+        6130
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {},
+      "order": 46,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 601
+        },
+        {
+          "localized_name": "head_chunks",
+          "name": "head_chunks",
+          "type": "INT",
+          "widget": {
+            "name": "head_chunks"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            602
+          ]
+        }
+      ],
+      "title": "一采 — LowVRAM head_chunks=4",
+      "properties": {
+        "Node name for S&R": "MiniMaxLowVRAMAttention"
+      },
+      "widgets_values": [
+        4
+      ],
+      "widgets_values_named": {
+        "head_chunks": 4
+      },
+      "color": "#232"
+    },
+    {
+      "id": 402,
+      "type": "MiniMaxChunkFeedForward",
+      "pos": [
+        -1490,
+        6270
+      ],
+      "size": [
+        315,
+        106
+      ],
+      "flags": {},
+      "order": 51,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 602
+        },
+        {
+          "localized_name": "chunks",
+          "name": "chunks",
+          "type": "INT",
+          "widget": {
+            "name": "chunks"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "seq_threshold",
+          "name": "seq_threshold",
+          "type": "INT",
+          "widget": {
+            "name": "seq_threshold"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            603,
+            716
+          ]
+        }
+      ],
+      "title": "一采 — ChunkFFN 4 / 4096",
+      "properties": {
+        "Node name for S&R": "MiniMaxChunkFeedForward"
+      },
+      "widgets_values": [
+        4,
+        4096
+      ],
+      "widgets_values_named": {
+        "chunks": 4,
+        "seq_threshold": 4096
+      },
+      "color": "#232"
+    },
+    {
+      "id": 403,
+      "type": "PreviewImage",
+      "pos": [
+        -49.6901586117844,
+        4907.367073062153
+      ],
+      "size": [
+        480.1911820021194,
+        447.75983044872976
+      ],
+      "flags": {},
+      "order": 59,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 604
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "一采预览窗口",
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "color": "#233"
+    },
+    {
+      "id": 404,
+      "type": "MiniMaxLowVRAMAttention",
+      "pos": [
+        -1490,
+        6460
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {},
+      "order": 45,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 605
+        },
+        {
+          "localized_name": "head_chunks",
+          "name": "head_chunks",
+          "type": "INT",
+          "widget": {
+            "name": "head_chunks"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            606
+          ]
+        }
+      ],
+      "title": "二采 — LowVRAM head_chunks=4",
+      "properties": {
+        "Node name for S&R": "MiniMaxLowVRAMAttention"
+      },
+      "widgets_values": [
+        4
+      ],
+      "widgets_values_named": {
+        "head_chunks": 4
+      },
+      "color": "#322"
+    },
+    {
+      "id": 405,
+      "type": "MiniMaxChunkFeedForward",
+      "pos": [
+        -1490,
+        6600
+      ],
+      "size": [
+        315,
+        106
+      ],
+      "flags": {},
+      "order": 50,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 606
+        },
+        {
+          "localized_name": "chunks",
+          "name": "chunks",
+          "type": "INT",
+          "widget": {
+            "name": "chunks"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "seq_threshold",
+          "name": "seq_threshold",
+          "type": "INT",
+          "widget": {
+            "name": "seq_threshold"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            700
+          ]
+        }
+      ],
+      "title": "二采 — ChunkFFN 4 / 4096",
+      "properties": {
+        "Node name for S&R": "MiniMaxChunkFeedForward"
+      },
+      "widgets_values": [
+        4,
+        4096
+      ],
+      "widgets_values_named": {
+        "chunks": 4,
+        "seq_threshold": 4096
+      },
+      "color": "#322"
+    },
+    {
+      "id": 406,
+      "type": "LTXVSeparateAVLatent",
+      "pos": [
+        1007.8139912180725,
+        5934.275248456714
+      ],
+      "size": [
+        300,
+        82
+      ],
+      "flags": {},
+      "order": 63,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音视频潜空间",
+          "name": "av_latent",
+          "type": "LATENT",
+          "link": 723
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "video_latent",
+          "name": "video_latent",
+          "type": "LATENT",
+          "links": [
+            608
+          ]
+        },
+        {
+          "localized_name": "audio_latent",
+          "name": "audio_latent",
+          "type": "LATENT",
+          "links": [
+            610
+          ]
+        }
+      ],
+      "title": "拆 AV latent（一采输出）",
+      "properties": {
+        "Node name for S&R": "LTXVSeparateAVLatent"
+      },
+      "color": "#442"
+    },
+    {
+      "id": 407,
+      "type": "MinimaxH3LatentUpscaler3D",
+      "pos": [
+        1347.8139912180718,
+        5934.275248456714
+      ],
+      "size": [
+        340,
+        320
+      ],
+      "flags": {},
+      "order": 64,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "latent",
+          "name": "latent",
+          "type": "*",
+          "link": 608
+        },
+        {
+          "localized_name": "model_name",
+          "name": "model_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "model_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "mode",
+          "name": "mode",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "mode"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "scale",
+          "name": "mode.scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "mode.scale"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "align",
+          "name": "align",
+          "type": "INT",
+          "widget": {
+            "name": "align"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "enable_temporal_chunking",
+          "name": "enable_temporal_chunking",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "enable_temporal_chunking"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "force_unload",
+          "name": "force_unload",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "force_unload"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "device",
+          "name": "device",
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "precision",
+          "name": "precision",
+          "type": "COMBO",
+          "widget": {
+            "name": "precision"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "latent",
+          "name": "latent",
+          "type": "*",
+          "links": [
+            609
+          ]
+        }
+      ],
+      "title": "3D 放大 1.5x → 1536x864",
+      "properties": {
+        "Node name for S&R": "MinimaxH3LatentUpscaler3D"
+      },
+      "widgets_values": [
+        "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "scale by multiplier",
+        1.4286,
+        32,
+        true,
+        false,
+        "cuda",
+        "fp16"
+      ],
+      "widgets_values_named": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "scale by multiplier",
+        "mode.scale": 1.5,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": false,
+        "device": "cuda",
+        "precision": "fp16"
+      },
+      "color": "#442"
+    },
+    {
+      "id": 408,
+      "type": "LTXVConcatAVLatent",
+      "pos": [
+        1727.8139912180711,
+        5934.275248456714
+      ],
+      "size": [
+        300,
+        82
+      ],
+      "flags": {},
+      "order": 65,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "video_latent",
+          "name": "video_latent",
+          "type": "LATENT",
+          "link": 609
+        },
+        {
+          "localized_name": "audio_latent",
+          "name": "audio_latent",
+          "type": "LATENT",
+          "link": 610
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "latent",
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            702
+          ]
+        }
+      ],
+      "title": "合 AV latent → 二采输入",
+      "properties": {
+        "Node name for S&R": "LTXVConcatAVLatent"
+      },
+      "color": "#442"
+    },
+    {
+      "id": 410,
+      "type": "KSamplerSelect",
+      "pos": [
+        2108.0456298107006,
+        5970.806500233376
+      ],
+      "size": [
+        315,
+        58
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "采样器名称",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "采样器",
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            704
+          ]
+        }
+      ],
+      "title": "二采 — Sampler",
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
+      "widgets_values": [
+        "res_multistep"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "res_multistep"
+      },
+      "color": "#322"
+    },
+    {
+      "id": 411,
+      "type": "ManualSigmas",
+      "pos": [
+        1744.4947531728874,
+        6100.070567544532
+      ],
+      "size": [
+        400,
+        110
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "sigmas",
+          "name": "sigmas",
+          "type": "STRING",
+          "widget": {
+            "name": "sigmas"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Sigmas",
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            705
+          ]
+        }
+      ],
+      "title": "二采 sigma — 4 步 0.7→0",
+      "properties": {
+        "Node name for S&R": "ManualSigmas"
+      },
+      "widgets_values": [
+        "0.5, 0.35, 0.17, 0.04, 0.0"
+      ],
+      "widgets_values_named": {
+        "sigmas": "0.7, 0.55, 0.3, 0.08, 0.0"
+      },
+      "color": "#322"
+    },
+    {
+      "id": 412,
+      "type": "RandomNoise",
+      "pos": [
+        1753.1425236115576,
+        6272.284288391252
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "噪波随机种",
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "噪波",
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            703
+          ]
+        }
+      ],
+      "title": "二采 Seed",
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
+      "widgets_values": [
+        43,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "noise_seed": 43,
+        "control_after_generate": "fixed"
+      },
+      "color": "#322"
+    },
+    {
+      "id": 414,
+      "type": "VAEDecode",
+      "pos": [
+        2445.909068073205,
+        5966.1738467676705
+      ],
+      "size": [
+        280,
+        82
+      ],
+      "flags": {},
+      "order": 67,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "Latent",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 708
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 619
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            736
+          ]
+        }
+      ],
+      "title": "二采 — 解码 1536x864",
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "color": "#322"
+    },
+    {
+      "id": 415,
+      "type": "RTXVideoSuperResolution",
+      "pos": [
+        2730.6516486003475,
+        6373.465262210164
+      ],
+      "size": [
+        340,
+        250
+      ],
+      "flags": {},
+      "order": 68,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 737
+        },
+        {
+          "localized_name": "resize_type",
+          "name": "resize_type",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "resize_type"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "scale",
+          "name": "resize_type.scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "resize_type.scale"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "quality",
+          "name": "quality",
+          "type": "COMBO",
+          "widget": {
+            "name": "quality"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "strength",
+          "name": "strength",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "image_encoding",
+          "name": "image_encoding",
+          "type": "COMBO",
+          "widget": {
+            "name": "image_encoding"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "upscaled_images",
+          "name": "upscaled_images",
+          "type": "IMAGE",
+          "links": [
+            724
+          ]
+        }
+      ],
+      "title": "超分 — RTX VSR 2x → 3072x1728",
+      "properties": {
+        "Node name for S&R": "RTXVideoSuperResolution"
+      },
+      "widgets_values": [
+        "scale by multiplier",
+        2,
+        "ULTRA",
+        1,
+        "8-bit RGB"
+      ],
+      "widgets_values_named": {
+        "resize_type": "scale by multiplier",
+        "resize_type.scale": 2,
+        "quality": "ULTRA",
+        "strength": 1,
+        "image_encoding": "8-bit RGB"
+      },
+      "color": "#422"
+    },
+    {
+      "id": 416,
+      "type": "CreateVideo",
+      "pos": [
+        3097.3378928884704,
+        6623.0174635398125
+      ],
+      "size": [
+        315,
+        150
+      ],
+      "flags": {},
+      "order": 70,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 725
+        },
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "帧率",
+          "name": "fps",
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "bit_depth",
+          "name": "bit_depth",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "bit_depth"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "color_space",
+          "name": "color_space",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "color_space"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "codec",
+          "name": "codec",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "视频",
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            622
+          ]
+        }
+      ],
+      "title": "成片 — 24fps 无音轨",
+      "properties": {
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24,
+        "auto",
+        "sRGB",
+        "none"
+      ],
+      "widgets_values_named": {
+        "fps": 24,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "color": "#422"
+    },
+    {
+      "id": 417,
+      "type": "SaveVideo",
+      "pos": [
+        3464.4888523732347,
+        6419.000050630379
+      ],
+      "size": [
+        400,
+        350
+      ],
+      "flags": {},
+      "order": 71,
+      "mode": 4,
+      "inputs": [
+        {
+          "localized_name": "视频",
+          "name": "video",
+          "type": "VIDEO",
+          "link": 622
+        },
+        {
+          "localized_name": "文件名前缀",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "格式",
+          "name": "format",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "编解码器",
+          "name": "format.codec",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format.codec"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "encoding",
+          "name": "format.codec.encoding",
+          "shape": 7,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format.codec.encoding"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "crf",
+          "name": "format.codec.encoding.crf",
+          "type": "FLOAT",
+          "widget": {
+            "name": "format.codec.encoding.crf"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "编码器",
+          "name": "codec",
+          "shape": 7,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "video",
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "title": "成片保存 — crf16",
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/赫萝_二采_1080p",
+        "mp4",
+        "h264",
+        "re-encode",
+        16,
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "video/赫萝_二采_1080p",
+        "format": "mp4",
+        "format.codec": "h264",
+        "format.codec.encoding": "re-encode",
+        "format.codec.encoding.crf": 16,
+        "codec": "auto"
+      },
+      "color": "#422"
+    },
+    {
+      "id": 420,
+      "type": "MMH3TemporalSplitParamsV10",
+      "pos": [
+        2193.5672042132114,
+        6485.765196417426
+      ],
+      "size": [
+        340,
+        190
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "chunk_frames",
+          "name": "chunk_frames",
+          "type": "INT",
+          "widget": {
+            "name": "chunk_frames"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "temporal_overlap_frames",
+          "name": "temporal_overlap_frames",
+          "type": "INT",
+          "widget": {
+            "name": "temporal_overlap_frames"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "anchor_strength",
+          "name": "anchor_strength",
+          "type": "FLOAT",
+          "widget": {
+            "name": "anchor_strength"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "motion_anchor_frames",
+          "name": "motion_anchor_frames",
+          "type": "COMBO",
+          "widget": {
+            "name": "motion_anchor_frames"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "identity_anchor_frames",
+          "name": "identity_anchor_frames",
+          "type": "INT",
+          "widget": {
+            "name": "identity_anchor_frames"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "temporal_split_param",
+          "name": "temporal_split_param",
+          "type": "H3_TEMPORAL_PARAM_V10",
+          "links": [
+            706
+          ]
+        }
+      ],
+      "title": "时间分块 — chunk 107 / 重叠 22 / anchor 0",
+      "properties": {
+        "Node name for S&R": "MMH3TemporalSplitParamsV10"
+      },
+      "widgets_values": [
+        107,
+        22,
+        0,
+        "22",
+        24
+      ],
+      "widgets_values_named": {
+        "chunk_frames": 107,
+        "temporal_overlap_frames": 22,
+        "anchor_strength": 0,
+        "motion_anchor_frames": "22",
+        "identity_anchor_frames": 24
+      },
+      "color": "#533"
+    },
+    {
+      "id": 421,
+      "type": "MMH3SpatialSplitParamsV10",
+      "pos": [
+        2193.5672042132114,
+        6705.765196417426
+      ],
+      "size": [
+        415.480078125,
+        198
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "tile_width",
+          "name": "tile_width",
+          "type": "INT",
+          "widget": {
+            "name": "tile_width"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "tile_height",
+          "name": "tile_height",
+          "type": "INT",
+          "widget": {
+            "name": "tile_height"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "overlap_ratio",
+          "name": "overlap_ratio",
+          "type": "FLOAT",
+          "widget": {
+            "name": "overlap_ratio"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "fade_ratio",
+          "name": "fade_ratio",
+          "type": "FLOAT",
+          "widget": {
+            "name": "fade_ratio"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "min_tile_size",
+          "name": "min_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "min_tile_size"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "seam_denoise",
+          "name": "seam_denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "seam_denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "spatial_split_param",
+          "name": "spatial_split_param",
+          "type": "H3_SPATIAL_PARAM_V10",
+          "links": [
+            707
+          ]
+        },
+        {
+          "localized_name": "grid_preview",
+          "name": "grid_preview",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "title": "空间分块 — tile 1024（1024x576→1块 / 1536x864→2块）",
+      "properties": {
+        "Node name for S&R": "MMH3SpatialSplitParamsV10"
+      },
+      "widgets_values": [
+        1280,
+        1280,
+        0.25,
+        0.5,
+        256,
+        1
+      ],
+      "widgets_values_named": {
+        "tile_width": 1024,
+        "tile_height": 1024,
+        "overlap_ratio": 0.25,
+        "fade_ratio": 0.5,
+        "min_tile_size": 256,
+        "seam_denoise": 1
+      },
+      "color": "#533"
+    },
+    {
+      "id": 422,
+      "type": "MMH3SplitUpscale",
+      "pos": [
+        2205.339799512195,
+        6145.850606851098
+      ],
+      "size": [
+        360,
+        330
+      ],
+      "flags": {},
+      "order": 66,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 700
+        },
+        {
+          "localized_name": "conditioning",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 735
+        },
+        {
+          "localized_name": "latent",
+          "name": "latent",
+          "type": "LATENT",
+          "link": 702
+        },
+        {
+          "localized_name": "noise",
+          "name": "noise",
+          "type": "NOISE",
+          "link": 703
+        },
+        {
+          "localized_name": "sampler",
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 704
+        },
+        {
+          "localized_name": "sigmas",
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 705
+        },
+        {
+          "localized_name": "negative",
+          "name": "negative",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "localized_name": "temporal_split_param",
+          "name": "temporal_split_param",
+          "shape": 7,
+          "type": "H3_TEMPORAL_PARAM_V10",
+          "link": 706
+        },
+        {
+          "localized_name": "spatial_split_param",
+          "name": "spatial_split_param",
+          "shape": 7,
+          "type": "H3_SPATIAL_PARAM_V10",
+          "link": 707
+        },
+        {
+          "localized_name": "cfg",
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "seam_polish",
+          "name": "seam_polish",
+          "type": "COMBO",
+          "widget": {
+            "name": "seam_polish"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "color_match",
+          "name": "color_match",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "color_match"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "latent",
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            708
+          ]
+        }
+      ],
+      "title": "二采 — 分块采样（anchor=0 / color_match）",
+      "properties": {
+        "Node name for S&R": "MMH3SplitUpscale"
+      },
+      "widgets_values": [
+        1,
+        "off",
+        true
+      ],
+      "widgets_values_named": {
+        "cfg": 1,
+        "seam_polish": "off",
+        "color_match": true
+      },
+      "color": "#533"
+    },
+    {
+      "id": 430,
+      "type": "MarkdownNote",
+      "pos": [
+        482.07964101666937,
+        1399.7404158505506
+      ],
+      "size": [
+        720,
+        1000
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "5-分块设置建议",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "## 二采分块 —— 怎么调\n\n二采走 **MMH3SplitUpscale**（分块采样，不放大）。它把 AV latent 切成\n**时间块 × 空间块**逐块采样，每块单独跑一次完整采样步进。\n\n### 块数怎么算\n\n```\n空间块 = ceil(latent宽 / (tile_width/8))  ×  ceil(latent高 / (tile_height/8))\n时间块 = ceil(帧数 / chunk_frames)\n总块数 = 空间块 × 时间块\n每块 token = (该块帧数/4) × (tile/16)^2      # 110,592 ≈ 7493 MiB 是安全基准\n```\n\n**块数 = 模型重载次数**。主模型 15.24 GB，每块都要重新 stage 一次，\n所以块数越少越快。但 tile 越大、每块 token 越高，就越容易 OOM ——\n这两个是互斥的，只能按帧数选。\n\n### 二采在 1536×864 上（当前配置，latent 192×108）\n\n| 帧数档 | chunk_frames | tile | 块数 | 每块 token | 判断 |\n|---|---|---|---|---|---|\n| **≤40** | 107 | **1536** | **1×1 = 1** | ≤92,160 | **1/1 不分块，最快** |\n| 41–73 | 107 | 1024 | 1×2 = 2 | ≤74,240 | 默认 |\n| 74–107 | 107 | 1024 | 1×2 = 2 | 110,592 | 安全基准 |\n| 108–158 | 107 | 1024 | 2×2 = 4 | 110,592 | 必须切时间块 |\n| 159–192 | 107 | 1024 | 2×2 = 4 | 110,592 | 同上 |\n\n### 短帧要做 1/1 不分块，改这两个\n\n**`MMH3 Spatial Split Params` 节点：**\n```\ntile_width   = 1536      (原 1024)\ntile_height  = 1536      (原 1024)\n```\ntile 换算成 latent = 192，正好等于 1536×864 的 latent 宽 192 →\n空间 1 列 × 1 行，只有 1 块。\n\n**`MMH3 Temporal Split Params` 节点：**\n```\nchunk_frames = 107       (≥ 帧数即可，≤107 帧不用改)\n```\n\n[注意] **1/1 的帧数上限是 40 帧**。再长，每块 token 会超过 110,592：\n- 56 帧 + tile 1536 → 129,024 → 压线，可能 OOM\n- 73 帧 + tile 1536 → 168,192 → 必炸\n\n### 三个不能动的值\n\n| 参数 | 必须 | 原因 |\n|---|---|---|\n| `anchor_strength` | **0.0** | 默认 0.999 会每步锁回锚点 99.9%，模型根本不重绘 |\n| `color_match` | **True** | 修同一镜头内部的背景色差（硬切片段之间不用管） |\n| `seam_polish` | `off` | 最大提速点；只有肉眼看到接缝才改 `auto` |\n\n### 什么时候改 seam_denoise\n\n默认 **1.0（关）**。块数 ≥ 4 且画面里有快速运动物体穿过块缝时，\n把 `MMH3 Spatial Split Params` 的 `seam_denoise` 改成 **0.7**，\n让缝邻域以中等降噪续写，防止运动在缝处被切断。\n\n### 想完全不进分块采样器\n\n用 `v1.6-一采二采超分-latent直传.json`（SamplerCustomAdvanced 单次整段）。\n但它的帧数上限约 **73 帧**（1536×864），再长就 OOM。\n分工：**短段用 v1.6，长段用本文件 v1.7。**\n"
+      ],
+      "widgets_values_named": {
+        "text": "## 二采分块 —— 怎么调\n\n二采走 **MMH3SplitUpscale**（分块采样，不放大）。它把 AV latent 切成\n**时间块 × 空间块**逐块采样，每块单独跑一次完整采样步进。\n\n### 块数怎么算\n\n```\n空间块 = ceil(latent宽 / (tile_width/8))  ×  ceil(latent高 / (tile_height/8))\n时间块 = ceil(帧数 / chunk_frames)\n总块数 = 空间块 × 时间块\n每块 token = (该块帧数/4) × (tile/16)^2      # 110,592 ≈ 7493 MiB 是安全基准\n```\n\n**块数 = 模型重载次数**。主模型 15.24 GB，每块都要重新 stage 一次，\n所以块数越少越快。但 tile 越大、每块 token 越高，就越容易 OOM ——\n这两个是互斥的，只能按帧数选。\n\n### 二采在 1536×864 上（当前配置，latent 192×108）\n\n| 帧数档 | chunk_frames | tile | 块数 | 每块 token | 判断 |\n|---|---|---|---|---|---|\n| **≤40** | 107 | **1536** | **1×1 = 1** | ≤92,160 | **1/1 不分块，最快** |\n| 41–73 | 107 | 1024 | 1×2 = 2 | ≤74,240 | 默认 |\n| 74–107 | 107 | 1024 | 1×2 = 2 | 110,592 | 安全基准 |\n| 108–158 | 107 | 1024 | 2×2 = 4 | 110,592 | 必须切时间块 |\n| 159–192 | 107 | 1024 | 2×2 = 4 | 110,592 | 同上 |\n\n### 短帧要做 1/1 不分块，改这两个\n\n**`MMH3 Spatial Split Params` 节点：**\n```\ntile_width   = 1536      (原 1024)\ntile_height  = 1536      (原 1024)\n```\ntile 换算成 latent = 192，正好等于 1536×864 的 latent 宽 192 →\n空间 1 列 × 1 行，只有 1 块。\n\n**`MMH3 Temporal Split Params` 节点：**\n```\nchunk_frames = 107       (≥ 帧数即可，≤107 帧不用改)\n```\n\n[注意] **1/1 的帧数上限是 40 帧**。再长，每块 token 会超过 110,592：\n- 56 帧 + tile 1536 → 129,024 → 压线，可能 OOM\n- 73 帧 + tile 1536 → 168,192 → 必炸\n\n### 三个不能动的值\n\n| 参数 | 必须 | 原因 |\n|---|---|---|\n| `anchor_strength` | **0.0** | 默认 0.999 会每步锁回锚点 99.9%，模型根本不重绘 |\n| `color_match` | **True** | 修同一镜头内部的背景色差（硬切片段之间不用管） |\n| `seam_polish` | `off` | 最大提速点；只有肉眼看到接缝才改 `auto` |\n\n### 什么时候改 seam_denoise\n\n默认 **1.0（关）**。块数 ≥ 4 且画面里有快速运动物体穿过块缝时，\n把 `MMH3 Spatial Split Params` 的 `seam_denoise` 改成 **0.7**，\n让缝邻域以中等降噪续写，防止运动在缝处被切断。\n\n### 想完全不进分块采样器\n\n用 `v1.6-一采二采超分-latent直传.json`（SamplerCustomAdvanced 单次整段）。\n但它的帧数上限约 **73 帧**（1536×864），再长就 OOM。\n分工：**短段用 v1.6，长段用本文件 v1.7。**\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 431,
+      "type": "MarkdownNote",
+      "pos": [
+        -2557.9203589833287,
+        1399.7404158505506
+      ],
+      "size": [
+        720,
+        1000
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "1-使用指南 · 先看这个",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "#  使用指南 · 这个工作流怎么跑\n\n## 它做什么\n\n一条链跑完三步：**一采生成（1024×576 / 8 步）→ 二采精修（分块 / 4 步）→ VSR 超分（1920×1080）**。\n一采和二采之间用 `LTXVSeparateAVLatent → 3D 放大 → LTXVConcatAVLatent` 直传 latent，\n不经过 mp4 中转，零 VAE 往返。\n\n## 跑之前要填的 5 处\n\n| 节点 | 填什么 |\n|---|---|\n| `LoadVideo`（一采输入） | 原片对应的片段 |\n| `LoadImage`（ref_image_0） | 目标角色的人设图 |\n| `PrimitiveStringMultiline`（一采提示词） | 按 §提示词范例 写，**六段式不能少** |\n| `PrimitiveFloat`（秒数） | 段长，自动换算成 17k+5 帧数（一采二采共用） |\n| `LoadVideo`（二采输入） | [注意] **不需要填**——二采吃一采的 latent，这条已删 |\n\n## 三个只有一处能改的参数\n\n| 想改 | 改哪里 | 注意 |\n|---|---|---|\n| 一采步数 | `PrimitiveInt`（接 switch） | 8 步配 8step LoRA；改成 4 步要同时换 4step LoRA |\n| 二采强度 | `ManualSigmas` 字符串 | 格式 `x, x, x, 0.0`，**末位必须是 0.0**，步数 = 逗号数 - 1 |\n| 分块块数 | `MMH3 Spatial Split Params` | 见 §二采分块怎么改 |\n\n## 跑完先看哪里\n\n1. **一采 `PreviewImage`**——人物对不对、动作跟不跟得上原片\n2. 如果一采就错 → 改提示词，**不要往下看二采**\n3. 一采对了再看成片 `SaveVideo`\n\n## 三种提示词该用哪种\n\n| 情况 | 用哪个范例 |\n|---|---|\n| 单人物换人 | §正常换人范例 |\n| 一镜里要换 2 人以上 | §多人换人范例（**必须先连多张参考图，否则只换一个**） |\n| 画面里有文字要改 | §换字范例（**必须去掉 AddGuide**） |\n\n## 五个已知的坑\n\n1. **多人物只换一个** → 不是提示词问题，是 `ref_image_1..N` 没连线。图没接进去，写了也没用。\n2. **换字换不掉** → `MiniMaxH3AddGuide` 的锚点帧上有旧字，会压制改字指令。改字镜头去掉它。\n3. **`<Picture N>` 编号 = 参考图连线顺序**。同时要「第二角色」和「首帧锚图」时会冲突，锚图要排在角色之后。\n4. **二采 1536×864 + 长段会 OOM** → 靠分块解决，别用 single pass。\n5. **一采 8 步的 sigma 序列里没有 0.7 附近的点**，所以二采不能靠 `SplitSigmas` 取后半段（会得到 0.923）。\n\n## 文件分工\n\n| 文件 | 用途 |\n|---|---|\n| 本文件（v1.7） | 长段、全部帧数，分块二采 |\n| `v1.6-...-latent直传.json` | 短段 ≤73 帧，single pass（无分块调度开销） |\n\n\n---\n\n# 两种运行模式（一采优先 / 夜间连跑）\n\n## 默认：一采优先（人工验收模式）\n\n`SaveVideo` 节点「成片保存 — crf16」（id 417）**默认是旁路状态**（mode=4）。\n点运行后只跑一二采的第一段：\n\n```\n一采采样 → 解码 → PreviewImage（看这个）→ SaveVideo → video/赫萝_一采_1024x576\n```\n\n二采整条分支**不会被求值**（它的唯一下游输出被旁路了），所以不浪费任何时间。\n\n**满意之后**：\n1. 框选那个被旁路的 `SaveVideo`（灰色/紫色边框的那个）\n2. 按 `Ctrl+B` 取消旁路（变回正常颜色）\n3. 再点运行\n\nComfyUI 会命中**执行缓存**：一采的输入（seed、提示词、参考图、模型）没变，\n采样节点直接复用上次结果，**几秒跳过**，直接从二采开始跑。\n\n[注意] 前提：这期间**没有改过任何一采的参数**。改了 seed / 提示词 / 秒数 / 参考图，\n缓存失效，一采会重新跑——这也是想要的行为（改了一采就该重跑）。\n\n## 夜间：连跑模式\n\n同样操作：框选那个 `SaveVideo` → `Ctrl+B` 取消旁路 → 运行 → 一采二采一次跑完。\n不放心的话跑完再点一次「运行」，因为一采已缓存，等于只补跑二采。\n\n## 开关的本质\n\n`CreateVideo`（id 416）只有 `SaveVideo`（id 417）这一个下游。\n旁路 417 → 416 失去唯一消费者 → 整条二采链不被调度。\n\n所以**只旁路 417 一个节点就够**，不需要全选二采那一组。\n"
+      ],
+      "widgets_values_named": {
+        "text": "#  使用指南 · 这个工作流怎么跑\n\n## 它做什么\n\n一条链跑完三步：**一采生成（1024×576 / 8 步）→ 二采精修（分块 / 4 步）→ VSR 超分（1920×1080）**。\n一采和二采之间用 `LTXVSeparateAVLatent → 3D 放大 → LTXVConcatAVLatent` 直传 latent，\n不经过 mp4 中转，零 VAE 往返。\n\n## 跑之前要填的 5 处\n\n| 节点 | 填什么 |\n|---|---|\n| `LoadVideo`（一采输入） | 原片对应的片段 |\n| `LoadImage`（ref_image_0） | 目标角色的人设图 |\n| `PrimitiveStringMultiline`（一采提示词） | 按 §提示词范例 写，**六段式不能少** |\n| `PrimitiveFloat`（秒数） | 段长，自动换算成 17k+5 帧数（一采二采共用） |\n| `LoadVideo`（二采输入） | [注意] **不需要填**——二采吃一采的 latent，这条已删 |\n\n## 三个只有一处能改的参数\n\n| 想改 | 改哪里 | 注意 |\n|---|---|---|\n| 一采步数 | `PrimitiveInt`（接 switch） | 8 步配 8step LoRA；改成 4 步要同时换 4step LoRA |\n| 二采强度 | `ManualSigmas` 字符串 | 格式 `x, x, x, 0.0`，**末位必须是 0.0**，步数 = 逗号数 - 1 |\n| 分块块数 | `MMH3 Spatial Split Params` | 见 §二采分块怎么改 |\n\n## 跑完先看哪里\n\n1. **一采 `PreviewImage`**——人物对不对、动作跟不跟得上原片\n2. 如果一采就错 → 改提示词，**不要往下看二采**\n3. 一采对了再看成片 `SaveVideo`\n\n## 三种提示词该用哪种\n\n| 情况 | 用哪个范例 |\n|---|---|\n| 单人物换人 | §正常换人范例 |\n| 一镜里要换 2 人以上 | §多人换人范例（**必须先连多张参考图，否则只换一个**） |\n| 画面里有文字要改 | §换字范例（**必须去掉 AddGuide**） |\n\n## 五个已知的坑\n\n1. **多人物只换一个** → 不是提示词问题，是 `ref_image_1..N` 没连线。图没接进去，写了也没用。\n2. **换字换不掉** → `MiniMaxH3AddGuide` 的锚点帧上有旧字，会压制改字指令。改字镜头去掉它。\n3. **`<Picture N>` 编号 = 参考图连线顺序**。同时要「第二角色」和「首帧锚图」时会冲突，锚图要排在角色之后。\n4. **二采 1536×864 + 长段会 OOM** → 靠分块解决，别用 single pass。\n5. **一采 8 步的 sigma 序列里没有 0.7 附近的点**，所以二采不能靠 `SplitSigmas` 取后半段（会得到 0.923）。\n\n## 文件分工\n\n| 文件 | 用途 |\n|---|---|\n| 本文件（v1.7） | 长段、全部帧数，分块二采 |\n| `v1.6-...-latent直传.json` | 短段 ≤73 帧，single pass（无分块调度开销） |\n\n\n---\n\n# 两种运行模式（一采优先 / 夜间连跑）\n\n## 默认：一采优先（人工验收模式）\n\n`SaveVideo` 节点「成片保存 — crf16」（id 417）**默认是旁路状态**（mode=4）。\n点运行后只跑一二采的第一段：\n\n```\n一采采样 → 解码 → PreviewImage（看这个）→ SaveVideo → video/赫萝_一采_1024x576\n```\n\n二采整条分支**不会被求值**（它的唯一下游输出被旁路了），所以不浪费任何时间。\n\n**满意之后**：\n1. 框选那个被旁路的 `SaveVideo`（灰色/紫色边框的那个）\n2. 按 `Ctrl+B` 取消旁路（变回正常颜色）\n3. 再点运行\n\nComfyUI 会命中**执行缓存**：一采的输入（seed、提示词、参考图、模型）没变，\n采样节点直接复用上次结果，**几秒跳过**，直接从二采开始跑。\n\n[注意] 前提：这期间**没有改过任何一采的参数**。改了 seed / 提示词 / 秒数 / 参考图，\n缓存失效，一采会重新跑——这也是想要的行为（改了一采就该重跑）。\n\n## 夜间：连跑模式\n\n同样操作：框选那个 `SaveVideo` → `Ctrl+B` 取消旁路 → 运行 → 一采二采一次跑完。\n不放心的话跑完再点一次「运行」，因为一采已缓存，等于只补跑二采。\n\n## 开关的本质\n\n`CreateVideo`（id 416）只有 `SaveVideo`（id 417）这一个下游。\n旁路 417 → 416 失去唯一消费者 → 整条二采链不被调度。\n\n所以**只旁路 417 一个节点就够**，不需要全选二采那一组。\n"
+      },
+      "color": "#243",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 432,
+      "type": "MarkdownNote",
+      "pos": [
+        -1797.9203589833307,
+        1399.7404158505506
+      ],
+      "size": [
+        720,
+        1000
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "2-范例 · 正常换人（已验收）",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 提示词范例 · 正常换人（单人物）\n\n来源：本项目 S1 段（29 帧），**已验收通过**。\n\n## 全文\n\n```\nsubject_definitions:\n<Subject 1> is the source video in <Video 1>, showing a girl on a pure white background covered\nwith pink handwritten kana: an extreme close-up of her face that tilts down, cropped at the top\nof the head.\n<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair,\nred-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail.\n\nsummary:\n[video editing + reference generation] The target video is an edited version of <Video 1>.\nThe girl in the source video is replaced by <Subject 2>: an extreme close-up of her face,\ncropped at the top of the head, with the camera tilting slowly downward.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): partially_preserved - the extreme close-up framing, the\ndownward tilt and the singing rhythm are retained; the original character's appearance is not.\n<Subject 2> (appears in [Shot 1]): fully_preserved - wolf ears, chestnut-brown long hair,\nred-amber eyes and pale skin are retained.\n\ndetailed_description:\nThe target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart,\ncrisp silhouettes and a pure white background of pink handwritten kana.\n[Shot 1] During 00:00.000-00:01.208, the shot is an extreme close-up of <Subject 2>, cropped\nat the top of the head. The camera tilts slowly downward from the top of the head toward the\nmouth and keeps tilting until the very last frame; it holds its zoom and holds its roll.\nThe shot progresses in four stages inside this single framing:\nFirst, two fluffy wolf ears enter the frame from the top edge, their soft fur drawn in flat\ncel-shaded colour blocks.\nThen chestnut-brown hair falls on both sides of the face, the strands separating clearly with\nsharp clean edges.\nThen the red-amber eyes appear, both of them visible and open toward the camera.\nFinally the mouth opens and closes in a singing rhythm, her cheeks carrying a soft warm-pink blush.\nThroughout the whole shot the camera keeps a continuous slow downward tilt, the face fills the\nframe with no background revealed, and every silhouette edge stays sharp and clean: each contour\nresolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant\nwith sharp outlines.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A\n```\n\n## 为什么这条能成（照抄时保留这些特征）\n\n1. **六段一个都不能少**，标签必须是 `subject_definitions:` / `summary:` / `retention_analysis:` / `detailed_description:` / `overall_soundscape:` / `non_diegetic_music:`。\n2. **`<Subject 1>` 先定义原片，再定义目标角色**。顺序不能反。\n3. **`<Subject 2>` 用 `whose appearance comes from <Picture 1>`** 显式绑定长相来源。\n4. **`summary` 开头固定 `[video editing + reference generation]`**（带锚点时才用 `keyframe completion`）。\n5. **`retention_analysis` 写 `partially_preserved` 给原片、`fully_preserved` 给目标**——保留什么、不保留什么要分开写。\n6. **`detailed_description` 要写镜头运动 + 动作分段**，并且**明确否掉不需要的东西**（\"holds its zoom and holds its roll\"）。\n7. **最后一句写\"干净\"的定义**（\"each contour resolves as one crisp line\"），这是压掉 AI 破碎感的固定句式。\n\n## 换人段落必须保留的 5 类词\n\n`legs cycle` / `skirt swings` / `hair streams` / `ears tip` / `tail swings`\n\n删掉这些改写成静态构图，换人会完全失效（本项目已验证）。\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 提示词范例 · 正常换人（单人物）\n\n来源：本项目 S1 段（29 帧），**已验收通过**。\n\n## 全文\n\n```\nsubject_definitions:\n<Subject 1> is the source video in <Video 1>, showing a girl on a pure white background covered\nwith pink handwritten kana: an extreme close-up of her face that tilts down, cropped at the top\nof the head.\n<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair,\nred-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail.\n\nsummary:\n[video editing + reference generation] The target video is an edited version of <Video 1>.\nThe girl in the source video is replaced by <Subject 2>: an extreme close-up of her face,\ncropped at the top of the head, with the camera tilting slowly downward.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): partially_preserved - the extreme close-up framing, the\ndownward tilt and the singing rhythm are retained; the original character's appearance is not.\n<Subject 2> (appears in [Shot 1]): fully_preserved - wolf ears, chestnut-brown long hair,\nred-amber eyes and pale skin are retained.\n\ndetailed_description:\nThe target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart,\ncrisp silhouettes and a pure white background of pink handwritten kana.\n[Shot 1] During 00:00.000-00:01.208, the shot is an extreme close-up of <Subject 2>, cropped\nat the top of the head. The camera tilts slowly downward from the top of the head toward the\nmouth and keeps tilting until the very last frame; it holds its zoom and holds its roll.\nThe shot progresses in four stages inside this single framing:\nFirst, two fluffy wolf ears enter the frame from the top edge, their soft fur drawn in flat\ncel-shaded colour blocks.\nThen chestnut-brown hair falls on both sides of the face, the strands separating clearly with\nsharp clean edges.\nThen the red-amber eyes appear, both of them visible and open toward the camera.\nFinally the mouth opens and closes in a singing rhythm, her cheeks carrying a soft warm-pink blush.\nThroughout the whole shot the camera keeps a continuous slow downward tilt, the face fills the\nframe with no background revealed, and every silhouette edge stays sharp and clean: each contour\nresolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant\nwith sharp outlines.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A\n```\n\n## 为什么这条能成（照抄时保留这些特征）\n\n1. **六段一个都不能少**，标签必须是 `subject_definitions:` / `summary:` / `retention_analysis:` / `detailed_description:` / `overall_soundscape:` / `non_diegetic_music:`。\n2. **`<Subject 1>` 先定义原片，再定义目标角色**。顺序不能反。\n3. **`<Subject 2>` 用 `whose appearance comes from <Picture 1>`** 显式绑定长相来源。\n4. **`summary` 开头固定 `[video editing + reference generation]`**（带锚点时才用 `keyframe completion`）。\n5. **`retention_analysis` 写 `partially_preserved` 给原片、`fully_preserved` 给目标**——保留什么、不保留什么要分开写。\n6. **`detailed_description` 要写镜头运动 + 动作分段**，并且**明确否掉不需要的东西**（\"holds its zoom and holds its roll\"）。\n7. **最后一句写\"干净\"的定义**（\"each contour resolves as one crisp line\"），这是压掉 AI 破碎感的固定句式。\n\n## 换人段落必须保留的 5 类词\n\n`legs cycle` / `skirt swings` / `hair streams` / `ears tip` / `tail swings`\n\n删掉这些改写成静态构图，换人会完全失效（本项目已验证）。\n"
+      },
+      "color": "#234",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 433,
+      "type": "MarkdownNote",
+      "pos": [
+        -1037.9203589833307,
+        1399.7404158505506
+      ],
+      "size": [
+        720,
+        1000
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "3-范例 · 多人换人（未实测）",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 提示词范例 · 多人换人\n\n来源：ai-school-op `prompts/032-033.txt`（6 人物 + 换字）。**本项目尚未实测**。\n\n## [注意] 先连图，再写词\n\n`<Picture N>` 的编号 = 工作流里 `ref_image_0..8` 的**连线顺序**。\n**有几个人物就连几张图**，否则模型只换收到图的那一个——这正是本项目「只换一个」的根因。\n\n连线对应关系：\n\n```\nPicture 1 → ref_images.ref_image_0\nPicture 2 → ref_images.ref_image_1\nPicture 3 → ref_images.ref_image_2\n…\n```\n\n连错一张，整套编号全错。\n\n## 结构（2 人物示例）\n\n```\nsubject_definitions:\n<Video 1> is the source video for the target video edit: [场景/镜头一句话].\n<Subject 1> is the girl whose appearance comes from <Picture 1>, with [逐件外观：发色/发型/眼睛/\n配饰/衣服/裙子], and whose position, pose and motion come from [原片里那个人的外观特征，\n例如 the tall dark-purple-haired girl with glasses] in <Video 1>.\n<Subject 2> is the girl whose appearance comes from <Picture 2>, with [逐件外观], and whose\nposition, pose and motion come from [原片里另一个人的外观特征，例如 the small red-haired girl]\nin <Video 1>.\n\nsummary:\n[video editing + reference generation] The target video is an edited version of <Video 1>.\n<Subject 1> and <Subject 2> take the places of the two figures, each at the same spot and\nsize as the original. Everything else follows <Video 1>.\n\nretention_analysis:\n<Video 1>: partially_preserved - the background, props, camera, cut and timing are kept;\nonly the figures change.\n<Subject 1> (appears in [Shot 1]): fully_preserved - [外观逐件] from <Picture 1> are retained.\n<Subject 2> (appears in [Shot 1]): fully_preserved - [外观逐件] from <Picture 2> are retained.\n\ndetailed_description:\nIn the left foreground, <Subject 1> [在该位置做什么，与原片同一人对应].\nIn the right foreground, <Subject 2> [在该位置做什么].\n[如果有人较远] <Subject 2> must change as clearly as <Subject 1> even though she is small.\n```\n\n## 四个关键写法（缺一个就容易漏人）\n\n| 写法 | 为什么 |\n|---|---|\n| **每人一句 `appearance comes from <Picture N>`** | 显式把长相绑到某张图上，不绑就等于没给 |\n| **每人一句 `position, pose and motion come from [原片那个人的特征] in <Video 1>`** | 双向绑定。只说「换成 X」模型不知道 X 站哪 |\n| **`summary` 里把所有人列一遍** | 只写「把人都换掉」模型只会处理最显眼的那个 |\n| **`detailed_description` 按画面位置逐个点名** | 按「左下角谁、中间谁、右前谁」写，像分镜图 |\n\n## 远景特判（这条最容易被忽略）\n\n```\nIn the distant wide shot, the two boys among the six friends … become the girls <Subject 3>\nand <Subject 4>, with long hair, glasses or hair clip, bows and pleated skirts,\nas clearly as the other four girls even though they are small.\n```\n\n不写「as clearly as … even though they are small」，远景小人会被当作背景忽略。\n\n## 图号冲突怎么办\n\n如果要同时用 `MiniMaxH3AddGuide`（首帧锚定）和多角色参考图，**锚图必须排在所有角色之后**：\n\n```\nPicture 1..N  = 各角色长相\nPicture N+1   = 首帧锚图\n```\n\n并在 prompt 里写清 `<Picture N+1> is the first frame of [Shot 1], showing …`。\n另一种更省事的做法：**多人物镜头直接去掉 AddGuide**（ai-school-op 全程不用它）。\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 提示词范例 · 多人换人\n\n来源：ai-school-op `prompts/032-033.txt`（6 人物 + 换字）。**本项目尚未实测**。\n\n## [注意] 先连图，再写词\n\n`<Picture N>` 的编号 = 工作流里 `ref_image_0..8` 的**连线顺序**。\n**有几个人物就连几张图**，否则模型只换收到图的那一个——这正是本项目「只换一个」的根因。\n\n连线对应关系：\n\n```\nPicture 1 → ref_images.ref_image_0\nPicture 2 → ref_images.ref_image_1\nPicture 3 → ref_images.ref_image_2\n…\n```\n\n连错一张，整套编号全错。\n\n## 结构（2 人物示例）\n\n```\nsubject_definitions:\n<Video 1> is the source video for the target video edit: [场景/镜头一句话].\n<Subject 1> is the girl whose appearance comes from <Picture 1>, with [逐件外观：发色/发型/眼睛/\n配饰/衣服/裙子], and whose position, pose and motion come from [原片里那个人的外观特征，\n例如 the tall dark-purple-haired girl with glasses] in <Video 1>.\n<Subject 2> is the girl whose appearance comes from <Picture 2>, with [逐件外观], and whose\nposition, pose and motion come from [原片里另一个人的外观特征，例如 the small red-haired girl]\nin <Video 1>.\n\nsummary:\n[video editing + reference generation] The target video is an edited version of <Video 1>.\n<Subject 1> and <Subject 2> take the places of the two figures, each at the same spot and\nsize as the original. Everything else follows <Video 1>.\n\nretention_analysis:\n<Video 1>: partially_preserved - the background, props, camera, cut and timing are kept;\nonly the figures change.\n<Subject 1> (appears in [Shot 1]): fully_preserved - [外观逐件] from <Picture 1> are retained.\n<Subject 2> (appears in [Shot 1]): fully_preserved - [外观逐件] from <Picture 2> are retained.\n\ndetailed_description:\nIn the left foreground, <Subject 1> [在该位置做什么，与原片同一人对应].\nIn the right foreground, <Subject 2> [在该位置做什么].\n[如果有人较远] <Subject 2> must change as clearly as <Subject 1> even though she is small.\n```\n\n## 四个关键写法（缺一个就容易漏人）\n\n| 写法 | 为什么 |\n|---|---|\n| **每人一句 `appearance comes from <Picture N>`** | 显式把长相绑到某张图上，不绑就等于没给 |\n| **每人一句 `position, pose and motion come from [原片那个人的特征] in <Video 1>`** | 双向绑定。只说「换成 X」模型不知道 X 站哪 |\n| **`summary` 里把所有人列一遍** | 只写「把人都换掉」模型只会处理最显眼的那个 |\n| **`detailed_description` 按画面位置逐个点名** | 按「左下角谁、中间谁、右前谁」写，像分镜图 |\n\n## 远景特判（这条最容易被忽略）\n\n```\nIn the distant wide shot, the two boys among the six friends … become the girls <Subject 3>\nand <Subject 4>, with long hair, glasses or hair clip, bows and pleated skirts,\nas clearly as the other four girls even though they are small.\n```\n\n不写「as clearly as … even though they are small」，远景小人会被当作背景忽略。\n\n## 图号冲突怎么办\n\n如果要同时用 `MiniMaxH3AddGuide`（首帧锚定）和多角色参考图，**锚图必须排在所有角色之后**：\n\n```\nPicture 1..N  = 各角色长相\nPicture N+1   = 首帧锚图\n```\n\n并在 prompt 里写清 `<Picture N+1> is the first frame of [Shot 1], showing …`。\n另一种更省事的做法：**多人物镜头直接去掉 AddGuide**（ai-school-op 全程不用它）。\n"
+      },
+      "color": "#334",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 434,
+      "type": "MarkdownNote",
+      "pos": [
+        -277.92035898333046,
+        1399.7404158505506
+      ],
+      "size": [
+        720,
+        1000
+      ],
+      "flags": {},
+      "order": 29,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "4-范例 · 换字（未实测）",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 提示词范例 · 换字\n\n来源：ai-school-op `prompts/016.txt` + 本项目 S8 标题实测经验。**结构未在本项目验证**。\n\n## [注意] 第一件事：去掉 AddGuide\n\n`MiniMaxH3AddGuide` 会把锚点帧的内容**硬注入** conditioning。\n锚帧上有旧字 → 模型认为这些字必须保留 → **改字指令被完全压制，一个字都不改**。\n这是本项目「换字全失败」的根因。\n\n**改字镜头第一步：把 `MiniMaxH3AddGuide` 从链上断开（或换成不含该文字的锚帧）。**\n\n附带说明：本项目旧经验「加形容词描述新字会导致背景崩坏」**只在用 AddGuide 时成立**。\n纯 ref2va 下必须描述新字样式，否则模型不知道新字长什么样。\n\n## 结构：独立的 `text_replacements:` 段\n\n不要塞进 `detailed_description`。单独一段，模型才会当成编辑指令。\n\n```\nsubject_definitions:\n[同正常换人，原片 + 角色]\n\nsummary:\n[video editing + reference generation] Make exactly two edits to <Video 1>: replace [人物]\nand replace the existing lettering. Preserve the original composition throughout.\n\nretention_analysis:\n[同正常换人]\n\ndetailed_description:\n[镜头、动作、背景照常写]\n\ntext_replacements:\nThe lettering itself is an editing target. Its OLD WORDING MUST CHANGE, even though its\nvisual style and animation are retained.\nChange the characters from \"[旧字]\" to exactly \"[新字]\".\nSpecifically, REMOVE [要删的具体字符] and REPLACE that same portion with [新字],\nkeeping [要保留的字符].\nRender the full revised text as one integrated existing logo, not a second caption.\nTransfer the original orientation, colors, outlines, placement, scale, layering and animation\nonto the NEW wording.\nApply this to every place the text appears: [逐个列出位置，如 片头字卡 / 竖排标题 / 横幅].\nNo appearance may retain the old [旧字].\nAdd no other text anywhere in the frame.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A\n```\n\n## 五条必须有的句子\n\n| 句子 | 作用 |\n|---|---|\n| `OLD WORDING MUST CHANGE` | 大写强调，抵消「保持原样」的惯性 |\n| `REMOVE [具体字符] and REPLACE … with [新字]` | 逐字符点名。只写「改成 X」模型容易叠一层 |\n| `as one integrated existing logo, **not a second caption**` | 防双影、防贴纸感 |\n| `Apply this to every place the text appears: …` | 一个镜头里字可能出现 2–3 处，漏一处就前功尽弃 |\n| `No appearance may retain the old [旧字]` | 排除性断言，堵住「只改了一部分」 |\n\n## 本项目已验证的细节写法（S8 标题）\n\n保留这些从句，能显著提高字的稳定性：\n\n```\nits three characters are set tight against one another at the same positions and the same scale\nas in <Video 1>. The first character is 狼, the second is 物 and the third is 語.\nThe title block is not widened, the characters are not spread apart, the characters are not\nenlarged, and the halo is not reduced.\n```\n\n即：**逐个字符点名 + 明确否掉「变宽 / 拉散 / 放大 / 减弱光晕」**。\n\n## 模型选择建议\n\n| 情况 | 做法 |\n|---|---|\n| 汉字结构复杂、笔画多 | 考虑 `draw_image` 生成字卡再合成（本项目 S12 的「贤」「狼」就是这么做的） |\n| 纯字母 / 假名替换 | 提示词可行 |\n| 字是画面主体（片名） | 先生图做静态字卡，按帧数静止输出，比视频生成干净 |\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 提示词范例 · 换字\n\n来源：ai-school-op `prompts/016.txt` + 本项目 S8 标题实测经验。**结构未在本项目验证**。\n\n## [注意] 第一件事：去掉 AddGuide\n\n`MiniMaxH3AddGuide` 会把锚点帧的内容**硬注入** conditioning。\n锚帧上有旧字 → 模型认为这些字必须保留 → **改字指令被完全压制，一个字都不改**。\n这是本项目「换字全失败」的根因。\n\n**改字镜头第一步：把 `MiniMaxH3AddGuide` 从链上断开（或换成不含该文字的锚帧）。**\n\n附带说明：本项目旧经验「加形容词描述新字会导致背景崩坏」**只在用 AddGuide 时成立**。\n纯 ref2va 下必须描述新字样式，否则模型不知道新字长什么样。\n\n## 结构：独立的 `text_replacements:` 段\n\n不要塞进 `detailed_description`。单独一段，模型才会当成编辑指令。\n\n```\nsubject_definitions:\n[同正常换人，原片 + 角色]\n\nsummary:\n[video editing + reference generation] Make exactly two edits to <Video 1>: replace [人物]\nand replace the existing lettering. Preserve the original composition throughout.\n\nretention_analysis:\n[同正常换人]\n\ndetailed_description:\n[镜头、动作、背景照常写]\n\ntext_replacements:\nThe lettering itself is an editing target. Its OLD WORDING MUST CHANGE, even though its\nvisual style and animation are retained.\nChange the characters from \"[旧字]\" to exactly \"[新字]\".\nSpecifically, REMOVE [要删的具体字符] and REPLACE that same portion with [新字],\nkeeping [要保留的字符].\nRender the full revised text as one integrated existing logo, not a second caption.\nTransfer the original orientation, colors, outlines, placement, scale, layering and animation\nonto the NEW wording.\nApply this to every place the text appears: [逐个列出位置，如 片头字卡 / 竖排标题 / 横幅].\nNo appearance may retain the old [旧字].\nAdd no other text anywhere in the frame.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A\n```\n\n## 五条必须有的句子\n\n| 句子 | 作用 |\n|---|---|\n| `OLD WORDING MUST CHANGE` | 大写强调，抵消「保持原样」的惯性 |\n| `REMOVE [具体字符] and REPLACE … with [新字]` | 逐字符点名。只写「改成 X」模型容易叠一层 |\n| `as one integrated existing logo, **not a second caption**` | 防双影、防贴纸感 |\n| `Apply this to every place the text appears: …` | 一个镜头里字可能出现 2–3 处，漏一处就前功尽弃 |\n| `No appearance may retain the old [旧字]` | 排除性断言，堵住「只改了一部分」 |\n\n## 本项目已验证的细节写法（S8 标题）\n\n保留这些从句，能显著提高字的稳定性：\n\n```\nits three characters are set tight against one another at the same positions and the same scale\nas in <Video 1>. The first character is 狼, the second is 物 and the third is 語.\nThe title block is not widened, the characters are not spread apart, the characters are not\nenlarged, and the halo is not reduced.\n```\n\n即：**逐个字符点名 + 明确否掉「变宽 / 拉散 / 放大 / 减弱光晕」**。\n\n## 模型选择建议\n\n| 情况 | 做法 |\n|---|---|\n| 汉字结构复杂、笔画多 | 考虑 `draw_image` 生成字卡再合成（本项目 S12 的「贤」「狼」就是这么做的） |\n| 纯字母 / 假名替换 | 提示词可行 |\n| 字是画面主体（片名） | 先生图做静态字卡，按帧数静止输出，比视频生成干净 |\n"
+      },
+      "color": "#343",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 436,
+      "type": "MarkdownNote",
+      "pos": [
+        3126.117434199963,
+        7118.236090821304
+      ],
+      "size": [
+        720,
+        1180
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "要改哪些参数（操作步骤）",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 只改这两个节点的这几个参数\n\n**真正要动的只有 2 个参数**，其余全部保持默认。\n\n---\n\n## 参数 1：空间分块节点 -> tile_width / tile_height\n\n节点标题：`空间分块 — tile 1024`\n\n| 你要的块数 | tile_width | tile_height |\n|---|---|---|\n| **1 块** | **1536** | **1536** |\n| **2 块** | **1024** | **1024** |\n| 4 块 | 1024 | 1024 |\n| 8 块 | **512** | **512** |\n\n（4 块和 2 块 tile 相同，差别由帧数决定，见下）\n\n---\n\n## 参数 2：时间分块节点 -> chunk_frames\n\n节点标题：`时间分块 — chunk 107`\n\n| 段有多少帧 | chunk_frames |\n|---|---|\n| 任意（默认就行） | **107** |\n| 想强制压成 1 个时间块 | 改成比帧数大，如 **192** |\n\n**大多数情况不用动，保持 107。**\n\n---\n\n## 两个参数合起来才决定总块数\n\n### 情况 A：这一段 ≤107 帧\n\n| tile | chunk | 总块数 |\n|---|---|---|\n| 1536 | 107 | **1** |\n| 1024 或 1280 | 107 | **2** |\n| 768 | 107 | 6 |\n| 512 | 107 | 8 |\n\n### 情况 B：这一段 108–192 帧\n\n帧数自己会多出一个时间块，所以块数翻倍：\n\n| tile | chunk | 总块数 |\n|---|---|---|\n| 1536 | 107 | **2** |\n| 1024 或 1280 | 107 | **4** |\n| 768 | 107 | 12 |\n| 512 | 107 | 16 |\n\n**想让长段也只跑 1 个时间块**：chunk_frames 改成 192（比帧数大），\n但那样每块 token 会变高，可能 OOM。\n\n---\n\n## 不要动的参数（改了会坏）\n\n### 时间分块节点里\n\n| 参数 | 值 | 为什么不能动 |\n|---|---|---|\n| `anchor_strength` | **0.000** | 大于 0 会把画面锁回锚点，模型就不重绘了 |\n| `temporal_overlap_frames` | 22 | 块间重叠，改小会出缝，改大会更慢 |\n| `motion_anchor_frames` | 22 | 运动锚，配合 overlap |\n| `identity_anchor_frames` | 24 | 身份锚，保角色特征 |\n\n### 空间分块节点里\n\n| 参数 | 值 | 什么时候才动 |\n|---|---|---|\n| `overlap_ratio` | 0.25 | 一般不动 |\n| `fade_ratio` | 0.50 | 一般不动 |\n| `min_tile_size` | 256 | 一般不动 |\n| `seam_denoise` | 1.00 | **看到块缝**才改 **0.7** |\n\n### 分块采样节点里\n\n| 参数 | 值 | 什么时候才动 |\n|---|---|---|\n| `seam_polish` | off | **seam_denoise 0.7 还不行**才改 auto |\n| `color_match` | true | 保持开，它修段内色差 |\n| `cfg` | 1.0 | 不动 |\n\n---\n\n## 怎么确认现在是几块\n\n`空间分块` 节点右上有个 `grid_preview` 输出（STRING），\n**接一个 `PreviewAny` 节点，跑一次就能看到实际网格划分文字**。\n\n或者看跑的时候日志里每块开头那行，块数会打印出来。\n\n---\n\n## 一句话记忆\n\n```\n块数 ≈ (帧数 ÷ 107 向上取整) × (宽度 tile 格数 × 高度 tile 格数)\ntile 1536 -> 1x1    tile 1024/1280 -> 1x2    tile 768 -> 2x3    tile 512 -> 4x2\n```\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 只改这两个节点的这几个参数\n\n**真正要动的只有 2 个参数**，其余全部保持默认。\n\n---\n\n## 参数 1：空间分块节点 -> tile_width / tile_height\n\n节点标题：`空间分块 — tile 1024`\n\n| 你要的块数 | tile_width | tile_height |\n|---|---|---|\n| **1 块** | **1536** | **1536** |\n| **2 块** | **1024** | **1024** |\n| 4 块 | 1024 | 1024 |\n| 8 块 | **512** | **512** |\n\n（4 块和 2 块 tile 相同，差别由帧数决定，见下）\n\n---\n\n## 参数 2：时间分块节点 -> chunk_frames\n\n节点标题：`时间分块 — chunk 107`\n\n| 段有多少帧 | chunk_frames |\n|---|---|\n| 任意（默认就行） | **107** |\n| 想强制压成 1 个时间块 | 改成比帧数大，如 **192** |\n\n**大多数情况不用动，保持 107。**\n\n---\n\n## 两个参数合起来才决定总块数\n\n### 情况 A：这一段 ≤107 帧\n\n| tile | chunk | 总块数 |\n|---|---|---|\n| 1536 | 107 | **1** |\n| 1024 或 1280 | 107 | **2** |\n| 768 | 107 | 6 |\n| 512 | 107 | 8 |\n\n### 情况 B：这一段 108–192 帧\n\n帧数自己会多出一个时间块，所以块数翻倍：\n\n| tile | chunk | 总块数 |\n|---|---|---|\n| 1536 | 107 | **2** |\n| 1024 或 1280 | 107 | **4** |\n| 768 | 107 | 12 |\n| 512 | 107 | 16 |\n\n**想让长段也只跑 1 个时间块**：chunk_frames 改成 192（比帧数大），\n但那样每块 token 会变高，可能 OOM。\n\n---\n\n## 不要动的参数（改了会坏）\n\n### 时间分块节点里\n\n| 参数 | 值 | 为什么不能动 |\n|---|---|---|\n| `anchor_strength` | **0.000** | 大于 0 会把画面锁回锚点，模型就不重绘了 |\n| `temporal_overlap_frames` | 22 | 块间重叠，改小会出缝，改大会更慢 |\n| `motion_anchor_frames` | 22 | 运动锚，配合 overlap |\n| `identity_anchor_frames` | 24 | 身份锚，保角色特征 |\n\n### 空间分块节点里\n\n| 参数 | 值 | 什么时候才动 |\n|---|---|---|\n| `overlap_ratio` | 0.25 | 一般不动 |\n| `fade_ratio` | 0.50 | 一般不动 |\n| `min_tile_size` | 256 | 一般不动 |\n| `seam_denoise` | 1.00 | **看到块缝**才改 **0.7** |\n\n### 分块采样节点里\n\n| 参数 | 值 | 什么时候才动 |\n|---|---|---|\n| `seam_polish` | off | **seam_denoise 0.7 还不行**才改 auto |\n| `color_match` | true | 保持开，它修段内色差 |\n| `cfg` | 1.0 | 不动 |\n\n---\n\n## 怎么确认现在是几块\n\n`空间分块` 节点右上有个 `grid_preview` 输出（STRING），\n**接一个 `PreviewAny` 节点，跑一次就能看到实际网格划分文字**。\n\n或者看跑的时候日志里每块开头那行，块数会打印出来。\n\n---\n\n## 一句话记忆\n\n```\n块数 ≈ (帧数 ÷ 107 向上取整) × (宽度 tile 格数 × 高度 tile 格数)\ntile 1536 -> 1x1    tile 1024/1280 -> 1x2    tile 768 -> 2x3    tile 512 -> 4x2\n```\n"
+      },
+      "color": "#7A3B00",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 437,
+      "type": "MiniMaxH3AddLatentGuide",
+      "pos": [
+        500,
+        4900
+      ],
+      "size": [
+        400,
+        260
+      ],
+      "flags": {},
+      "order": 57,
+      "mode": 4,
+      "inputs": [
+        {
+          "localized_name": "正向条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 709
+        },
+        {
+          "localized_name": "目标 Latent",
+          "name": "target_latent",
+          "type": "LATENT",
+          "link": 714
+        },
+        {
+          "localized_name": "源 Latent",
+          "name": "source_latent",
+          "type": "LATENT",
+          "link": 715
+        },
+        {
+          "localized_name": "Guide 帧数",
+          "name": "guide_frames",
+          "type": "INT",
+          "widget": {
+            "name": "guide_frames"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "目标起始帧",
+          "name": "frame_idx",
+          "type": "INT",
+          "widget": {
+            "name": "frame_idx"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "正向条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            717
+          ]
+        },
+        {
+          "localized_name": "实验信息",
+          "name": "Experiment Details",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "title": "修补 — 钉住好帧（默认旁路，修坏帧时开）",
+      "properties": {
+        "Node name for S&R": "MiniMaxH3AddLatentGuide"
+      },
+      "widgets_values": [
+        22,
+        0
+      ],
+      "widgets_values_named": {
+        "guide_frames": 22,
+        "frame_idx": 0
+      },
+      "color": "#5A3A78"
+    },
+    {
+      "id": 438,
+      "type": "MiniMaxH3VisualDifferenceMetrics",
+      "pos": [
+        1270,
+        6300
+      ],
+      "size": [
+        400,
+        230
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "参考",
+          "name": "reference",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "对比",
+          "name": "comparison",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "差异增益",
+          "name": "difference_gain",
+          "type": "FLOAT",
+          "widget": {
+            "name": "difference_gain"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "指标报告",
+          "name": "Metrics Report",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "localized_name": "放大差异",
+          "name": "Amplified Difference",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "差异对比 — 找坏帧（要手动接两根线）",
+      "properties": {
+        "Node name for S&R": "MiniMaxH3VisualDifferenceMetrics"
+      },
+      "widgets_values": [
+        4
+      ],
+      "widgets_values_named": {
+        "difference_gain": 4
+      },
+      "color": "#5A3A78"
+    },
+    {
+      "id": 439,
+      "type": "MarkdownNote",
+      "pos": [
+        -208.64616682926294,
+        6755.126018768555
+      ],
+      "size": [
+        760,
+        1100
+      ],
+      "flags": {},
+      "order": 32,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "局部重绘：修补坏帧 + 整段二采",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 局部重绘：修补坏帧 + 整段二采\n\n## 为什么修补和二分采是两件事\n\n二采 = **整段统一精修**（放大、去拖影、补细节）。\n如果二采时钉住好帧，那些帧就没有经过精修，结果同一段里两种画质，\n交界处会跳。\n\n所以正确顺序是：\n\n```\n一采（整段 8 步）\n  ↓\n修补（只重画坏帧，钉住好帧）      ← 这一步可选\n  ↓\n二采（整段精修，不钉任何帧）\n  ↓\n超分\n```\n\n---\n\n## 支路在哪\n\n`修补采样`（紫色，默认旁路）插在 `一采采样` 和 `拆 AV latent` 之间：\n\n```\n125 一采采样 → 修补采样(bypass 时直通) → 406 拆AV → 3D放大 → 二采\n```\n\n**默认旁路** = 一采 latent 直接穿过，完全不修补，行为和以前一样。\n\n---\n\n## 修补怎么用\n\n### 第 1 步：定位坏帧\n\n跑完一采，在「一采预览窗口」找坏帧的帧号。\n\n### 第 2 步：设钉住区间\n\n点开 `修补 — 钉住好帧`（437）：\n\n| 参数 | 填什么 |\n|---|---|\n| `guide_frames` | 钉住多少帧，**只能 1 或 17k+5**（5/22/39/56…） |\n| `frame_idx` | 从第几帧开始钉 |\n\n**钉住的是好帧，没钉的就是要重画的坏帧。**\n\n例子：坏帧在第 30–34 帧，帧数 56：\n```\n第一次：frame_idx=0,  guide_frames=22   钉 0–21\n第二次：frame_idx=39, guide_frames=17   钉 39–55\n中间 22–38 会被重画（含过渡）\n```\n\n### 第 3 步：设修补强度\n\n点开 `修补 sigma`（默认 `1.0, 0.87, 0.63, 0.35, 0.12, 0.0`）：\n\n- 起点 **1.0** = 完全重新生成坏帧（推荐，因为坏帧是崩的）\n- 想保守一点改 `0.85, 0.72, 0.5, 0.25, 0.08, 0.0`\n\n### 第 4 步：启用\n\n框选 `修补采样`（紫色，`SamplerCustomAdvanced`）→ 按 `Ctrl+B` 取消旁路。\n\n### 第 5 步：跑\n\n一采走缓存秒过 → 修补只重画坏帧（钉住的部分 token 不采样）→ 整段二采。\n\n---\n\n## 三个节点的分工\n\n| 节点 | 作用 | 默认 |\n|---|---|---|\n| **437 修补 — 钉住好帧** | 把好帧的内容复制成 keyframe 锚定 | 旁路 |\n| **修补采样** | 只对没被钉住的帧跑采样 | 旁路 |\n| **438 差异对比** | 比修补前后，看改动落在哪几帧 | 未接线 |\n\n---\n\n## 注意事项\n\n| 项 | 说明 |\n|---|---|\n| **修补用一采的模型** | guider 接的是 `一采 ChunkFFN`，8 步 LoRA，和修补阶段的画风一致 |\n| **修补 seed 要新** | 用同一个 seed 会重现同样的崩坏 |\n| **修补的 sigma 起点高** | 因为要「重新生成」而不是「精修」坏帧 |\n| **钉住的帧数有限** | 段只有 56 帧时，钉两段就占掉大部分，能重画的区间很窄。短段其实不如整段重跑 |\n| **长段才值得修补** | 158/192 帧的段，坏几帧用修补省时间；22 帧的短段直接重跑更快 |\n\n---\n\n## 什么时候干脆别用修补\n\n- 段短（< 73 帧）→ 整段重跑一采更简单\n- 坏帧超过三分之一 → 修补省不了多少\n- 坏的原因是**提示词不对** → 修补也会重犯，得改提示词\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 局部重绘：修补坏帧 + 整段二采\n\n## 为什么修补和二分采是两件事\n\n二采 = **整段统一精修**（放大、去拖影、补细节）。\n如果二采时钉住好帧，那些帧就没有经过精修，结果同一段里两种画质，\n交界处会跳。\n\n所以正确顺序是：\n\n```\n一采（整段 8 步）\n  ↓\n修补（只重画坏帧，钉住好帧）      ← 这一步可选\n  ↓\n二采（整段精修，不钉任何帧）\n  ↓\n超分\n```\n\n---\n\n## 支路在哪\n\n`修补采样`（紫色，默认旁路）插在 `一采采样` 和 `拆 AV latent` 之间：\n\n```\n125 一采采样 → 修补采样(bypass 时直通) → 406 拆AV → 3D放大 → 二采\n```\n\n**默认旁路** = 一采 latent 直接穿过，完全不修补，行为和以前一样。\n\n---\n\n## 修补怎么用\n\n### 第 1 步：定位坏帧\n\n跑完一采，在「一采预览窗口」找坏帧的帧号。\n\n### 第 2 步：设钉住区间\n\n点开 `修补 — 钉住好帧`（437）：\n\n| 参数 | 填什么 |\n|---|---|\n| `guide_frames` | 钉住多少帧，**只能 1 或 17k+5**（5/22/39/56…） |\n| `frame_idx` | 从第几帧开始钉 |\n\n**钉住的是好帧，没钉的就是要重画的坏帧。**\n\n例子：坏帧在第 30–34 帧，帧数 56：\n```\n第一次：frame_idx=0,  guide_frames=22   钉 0–21\n第二次：frame_idx=39, guide_frames=17   钉 39–55\n中间 22–38 会被重画（含过渡）\n```\n\n### 第 3 步：设修补强度\n\n点开 `修补 sigma`（默认 `1.0, 0.87, 0.63, 0.35, 0.12, 0.0`）：\n\n- 起点 **1.0** = 完全重新生成坏帧（推荐，因为坏帧是崩的）\n- 想保守一点改 `0.85, 0.72, 0.5, 0.25, 0.08, 0.0`\n\n### 第 4 步：启用\n\n框选 `修补采样`（紫色，`SamplerCustomAdvanced`）→ 按 `Ctrl+B` 取消旁路。\n\n### 第 5 步：跑\n\n一采走缓存秒过 → 修补只重画坏帧（钉住的部分 token 不采样）→ 整段二采。\n\n---\n\n## 三个节点的分工\n\n| 节点 | 作用 | 默认 |\n|---|---|---|\n| **437 修补 — 钉住好帧** | 把好帧的内容复制成 keyframe 锚定 | 旁路 |\n| **修补采样** | 只对没被钉住的帧跑采样 | 旁路 |\n| **438 差异对比** | 比修补前后，看改动落在哪几帧 | 未接线 |\n\n---\n\n## 注意事项\n\n| 项 | 说明 |\n|---|---|\n| **修补用一采的模型** | guider 接的是 `一采 ChunkFFN`，8 步 LoRA，和修补阶段的画风一致 |\n| **修补 seed 要新** | 用同一个 seed 会重现同样的崩坏 |\n| **修补的 sigma 起点高** | 因为要「重新生成」而不是「精修」坏帧 |\n| **钉住的帧数有限** | 段只有 56 帧时，钉两段就占掉大部分，能重画的区间很窄。短段其实不如整段重跑 |\n| **长段才值得修补** | 158/192 帧的段，坏几帧用修补省时间；22 帧的短段直接重跑更快 |\n\n---\n\n## 什么时候干脆别用修补\n\n- 段短（< 73 帧）→ 整段重跑一采更简单\n- 坏帧超过三分之一 → 修补省不了多少\n- 坏的原因是**提示词不对** → 修补也会重犯，得改提示词\n"
+      },
+      "color": "#4A2A68",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 440,
+      "type": "BasicGuider",
+      "pos": [
+        361.3321740354435,
+        5501.23540022071
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {},
+      "order": 60,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 716
+        },
+        {
+          "localized_name": "条件",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 717
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "引导器",
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            719
+          ]
+        }
+      ],
+      "title": "修补 — Guider（用一采模型）",
+      "properties": {
+        "Node name for S&R": "BasicGuider"
+      },
+      "color": "#4A6A2A"
+    },
+    {
+      "id": 441,
+      "type": "KSamplerSelect",
+      "pos": [
+        342.6268159740481,
+        5641.451874524227
+      ],
+      "size": [
+        315,
+        58
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "采样器名称",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "采样器",
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            720
+          ]
+        }
+      ],
+      "title": "修补 — Sampler",
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
+      "widgets_values": [
+        "res_multistep"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "res_multistep"
+      },
+      "color": "#4A6A2A"
+    },
+    {
+      "id": 442,
+      "type": "ManualSigmas",
+      "pos": [
+        751.266008603197,
+        5471.0163686911055
+      ],
+      "size": [
+        400,
+        110
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "sigmas",
+          "name": "sigmas",
+          "type": "STRING",
+          "widget": {
+            "name": "sigmas"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Sigmas",
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            721
+          ]
+        }
+      ],
+      "title": "修补 sigma — 高起点重生成（默认 6 步）",
+      "properties": {
+        "Node name for S&R": "ManualSigmas"
+      },
+      "widgets_values": [
+        "1.0, 0.87, 0.63, 0.35, 0.12, 0.0"
+      ],
+      "widgets_values_named": {
+        "sigmas": "1.0, 0.87, 0.63, 0.35, 0.12, 0.0"
+      },
+      "color": "#4A6A2A"
+    },
+    {
+      "id": 443,
+      "type": "RandomNoise",
+      "pos": [
+        787.2377665850393,
+        5628.282658834459
+      ],
+      "size": [
+        319.65390625,
+        82
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "噪波随机种",
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "噪波",
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            718
+          ]
+        }
+      ],
+      "title": "修补 Seed",
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
+      "widgets_values": [
+        43,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "noise_seed": 43,
+        "control_after_generate": "fixed"
+      },
+      "color": "#4A6A2A"
+    },
+    {
+      "id": 444,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        818.5986837329835,
+        5189.000694626248
+      ],
+      "size": [
+        330,
+        160
+      ],
+      "flags": {},
+      "order": 62,
+      "mode": 4,
+      "inputs": [
+        {
+          "localized_name": "噪波",
+          "name": "noise",
+          "type": "NOISE",
+          "link": 718
+        },
+        {
+          "localized_name": "引导器",
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 719
+        },
+        {
+          "localized_name": "采样器",
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 720
+        },
+        {
+          "localized_name": "西格玛",
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 721
+        },
+        {
+          "localized_name": "Latent图像",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 722
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            723
+          ]
+        },
+        {
+          "localized_name": "降噪Latent",
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "title": "修补采样（默认旁路 = 不修补）",
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced"
+      },
+      "color": "#4A6A2A"
+    },
+    {
+      "id": 445,
+      "type": "ImageScale",
+      "pos": [
+        3095.75515968823,
+        6394.527843293674
+      ],
+      "size": [
+        315,
+        130
+      ],
+      "flags": {},
+      "order": 69,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 724
+        },
+        {
+          "localized_name": "缩放算法",
+          "name": "upscale_method",
+          "type": "COMBO",
+          "widget": {
+            "name": "upscale_method"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "裁剪",
+          "name": "crop",
+          "type": "COMBO",
+          "widget": {
+            "name": "crop"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            725
+          ]
+        }
+      ],
+      "title": "缩回 1920x1080（lanczos）",
+      "properties": {
+        "Node name for S&R": "ImageScale"
+      },
+      "widgets_values": [
+        "lanczos",
+        1920,
+        1080,
+        "disabled"
+      ],
+      "widgets_values_named": {
+        "upscale_method": "lanczos",
+        "width": 1920,
+        "height": 1080,
+        "crop": "disabled"
+      },
+      "color": "#422"
+    },
+    {
+      "id": 446,
+      "type": "MarkdownNote",
+      "pos": [
+        3947.4455828827136,
+        6214.908157131142
+      ],
+      "size": [
+        740,
+        690
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "超分 2x 显存风险 + 分批方案",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 超分 2x 的显存风险与分批方案\n\n## 为什么突然变危险\n\n```\nVSR 输入  1536x864            (1.6 MP)\nVSR 输出  3072x1728 = 2x      (5.3 MP)   <-- 面积涨 2.56 倍\n缩回      1920x1080           (2.1 MP)\n```\n\n`RTXVideoSuperResolution` 内部是按 16 MP 分块推理的，但**输出张量是一次性分配的**\n（`torch.empty((b,H,W,C))`）。所以峰值和\"总帧数 × 输出面积\"成正比。\n\n## 帧数 vs 显存（推算）\n\n推算依据：你文档里实测「370 帧 2x 需要 37 GB」（4K 输出，约 100 MB/帧）。\n按面积比例换算到 3072x1728 约 64 MB/帧。\n\n| 帧数 | 输出张量本身 | 加内部缓冲估算 | 判断 |\n|---|---|---|---|\n| 22 | 1.4 GB | 2 – 3 GB | 安全 |\n| 40 | 2.6 GB | 4 – 5 GB | 安全 |\n| 56 | 3.6 GB | 5 – 7 GB | **压线** |\n| 73 | 4.7 GB | 7 – 9 GB | **危险** |\n| 90 | 5.8 GB | 超 8 GB | 会炸 |\n| 158 | 10.1 GB | — | 必炸 |\n| 192 | 12.3 GB | — | 必炸 |\n\n以上是**推算不是实测**。你的卡是 8192 MiB，实际可用约 7.7 GB。\n\n---\n\n## 方案 A：降倍率（最简单）\n\n把 `超分 — RTX VSR 2x` 的 `scale` 改成 **1.5**，后面 `缩回` 节点不用动。\n\n| 倍率 | VSR 输出 | 面积 | 56 帧估算 |\n|---|---|---|---|\n| 2.0 | 3072x1728 | 5.3 MP | 5 – 7 GB |\n| **1.5** | 2304x1296 | 3.0 MP | 3 – 4 GB |\n| 1.25 | 1920x1080 | 2.1 MP | 2 – 3 GB（等于原来的做法） |\n\n**代价**：倍率越小，VSR 的\"重画\"越少，收益越接近普通放大。\n\n---\n\n## 方案 B：工作流内分批（不改倍率）\n\n把帧序列切成两半，各自过一遍 VSR，再合回来。需要新增 4 个节点：\n\n```\n414 解码 (N 帧)\n  ├─ ImageFromBatch(index=0,     length=N/2) → 超分A(2x) ┐\n  └─ ImageFromBatch(index=N/2,   length=N/2) → 超分B(2x) ┴→ ImageBatch → 缩回 1920x1080\n```\n\n需要的节点：\n\n| 节点 | 参数 | 说明 |\n|---|---|---|\n| `ImageFromBatch` ×2 | `batch_index` = 0 / N/2，`length` = 各半 | 显示名「Get Image from Batch」 |\n| `RTXVideoSuperResolution` ×1（新增第二个实例） | `scale by multiplier 2`，ULTRA | 和现有 415 同参 |\n| `ImageBatch` | 接两路 IMAGE | 标记 deprecated 但可用 |\n\n**注意**：`ImageFromBatch` 的 `batch_index` 可以是负数（从尾部数）。\n\n**N/2 要算准**：56 帧 → 28 / 28；73 帧 → 37 / 36（两边和要等于总帧数，否则 `ImageBatch` 后帧数不对）。\n\n---\n\n## 方案 C：工作流外切段（最稳）\n\n用 ffmpeg 把二采成片切成两段，分别丢进来跑 VSR，再 concat。\n\n```bash\n# 切（按帧，不重编码）\nffmpeg -i 二采.mp4 -vf \"select='lt(n,28)'\" -vsync 0 -c:v libx264 -crf 16 A.mp4\nffmpeg -i 二采.mp4 -vf \"select='gte(n,28)'\" -vsync 0 -c:v libx264 -crf 16 B.mp4\n\n# 各自过 VSR 后拼回（-c copy，零重编码）\nffmpeg -f concat -safe 0 -i list.txt -c copy out.mp4\n```\n\n**缺点**：切点是重新编码的有损，且两段接缝处要检查有没有跳动。\n\n---\n\n## 怎么选\n\n| 你的情况 | 选 |\n|---|---|\n| 段 ≤40 帧 | 什么都不用改，2x 直接跑 |\n| 段 56–73 帧 | 先试 2x；OOM 就降 1.5x（方案 A） |\n| 段 90–107 帧 | 直接上方案 B 或 A |\n| 段 158–192 帧 | **必须先降倍率或分批**，2x 必炸 |\n\n## 一个省显存的细节\n\n`缩回 1920x1080` 的 `crop` 保持 **disabled**（现在就是）。\n`center` 会先裁再缩，多一份中间张量，峰值更高。\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 超分 2x 的显存风险与分批方案\n\n## 为什么突然变危险\n\n```\nVSR 输入  1536x864            (1.6 MP)\nVSR 输出  3072x1728 = 2x      (5.3 MP)   <-- 面积涨 2.56 倍\n缩回      1920x1080           (2.1 MP)\n```\n\n`RTXVideoSuperResolution` 内部是按 16 MP 分块推理的，但**输出张量是一次性分配的**\n（`torch.empty((b,H,W,C))`）。所以峰值和\"总帧数 × 输出面积\"成正比。\n\n## 帧数 vs 显存（推算）\n\n推算依据：你文档里实测「370 帧 2x 需要 37 GB」（4K 输出，约 100 MB/帧）。\n按面积比例换算到 3072x1728 约 64 MB/帧。\n\n| 帧数 | 输出张量本身 | 加内部缓冲估算 | 判断 |\n|---|---|---|---|\n| 22 | 1.4 GB | 2 – 3 GB | 安全 |\n| 40 | 2.6 GB | 4 – 5 GB | 安全 |\n| 56 | 3.6 GB | 5 – 7 GB | **压线** |\n| 73 | 4.7 GB | 7 – 9 GB | **危险** |\n| 90 | 5.8 GB | 超 8 GB | 会炸 |\n| 158 | 10.1 GB | — | 必炸 |\n| 192 | 12.3 GB | — | 必炸 |\n\n以上是**推算不是实测**。你的卡是 8192 MiB，实际可用约 7.7 GB。\n\n---\n\n## 方案 A：降倍率（最简单）\n\n把 `超分 — RTX VSR 2x` 的 `scale` 改成 **1.5**，后面 `缩回` 节点不用动。\n\n| 倍率 | VSR 输出 | 面积 | 56 帧估算 |\n|---|---|---|---|\n| 2.0 | 3072x1728 | 5.3 MP | 5 – 7 GB |\n| **1.5** | 2304x1296 | 3.0 MP | 3 – 4 GB |\n| 1.25 | 1920x1080 | 2.1 MP | 2 – 3 GB（等于原来的做法） |\n\n**代价**：倍率越小，VSR 的\"重画\"越少，收益越接近普通放大。\n\n---\n\n## 方案 B：工作流内分批（不改倍率）\n\n把帧序列切成两半，各自过一遍 VSR，再合回来。需要新增 4 个节点：\n\n```\n414 解码 (N 帧)\n  ├─ ImageFromBatch(index=0,     length=N/2) → 超分A(2x) ┐\n  └─ ImageFromBatch(index=N/2,   length=N/2) → 超分B(2x) ┴→ ImageBatch → 缩回 1920x1080\n```\n\n需要的节点：\n\n| 节点 | 参数 | 说明 |\n|---|---|---|\n| `ImageFromBatch` ×2 | `batch_index` = 0 / N/2，`length` = 各半 | 显示名「Get Image from Batch」 |\n| `RTXVideoSuperResolution` ×1（新增第二个实例） | `scale by multiplier 2`，ULTRA | 和现有 415 同参 |\n| `ImageBatch` | 接两路 IMAGE | 标记 deprecated 但可用 |\n\n**注意**：`ImageFromBatch` 的 `batch_index` 可以是负数（从尾部数）。\n\n**N/2 要算准**：56 帧 → 28 / 28；73 帧 → 37 / 36（两边和要等于总帧数，否则 `ImageBatch` 后帧数不对）。\n\n---\n\n## 方案 C：工作流外切段（最稳）\n\n用 ffmpeg 把二采成片切成两段，分别丢进来跑 VSR，再 concat。\n\n```bash\n# 切（按帧，不重编码）\nffmpeg -i 二采.mp4 -vf \"select='lt(n,28)'\" -vsync 0 -c:v libx264 -crf 16 A.mp4\nffmpeg -i 二采.mp4 -vf \"select='gte(n,28)'\" -vsync 0 -c:v libx264 -crf 16 B.mp4\n\n# 各自过 VSR 后拼回（-c copy，零重编码）\nffmpeg -f concat -safe 0 -i list.txt -c copy out.mp4\n```\n\n**缺点**：切点是重新编码的有损，且两段接缝处要检查有没有跳动。\n\n---\n\n## 怎么选\n\n| 你的情况 | 选 |\n|---|---|\n| 段 ≤40 帧 | 什么都不用改，2x 直接跑 |\n| 段 56–73 帧 | 先试 2x；OOM 就降 1.5x（方案 A） |\n| 段 90–107 帧 | 直接上方案 B 或 A |\n| 段 158–192 帧 | **必须先降倍率或分批**，2x 必炸 |\n\n## 一个省显存的细节\n\n`缩回 1920x1080` 的 `crop` 保持 **disabled**（现在就是）。\n`center` 会先裁再缩，多一份中间张量，峰值更高。\n"
+      },
+      "color": "#7A1F1F",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 447,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        102.52016872528361,
+        4262.667698438723
+      ],
+      "size": [
+        464.82054768305323,
+        519.9039062607203
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            730
+          ]
+        }
+      ],
+      "title": "二采提示词（S20 重跑 · 已启用）",
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "subject_definitions:\n<Video 1> is the current clip, which ALREADY shows the target characters: on a pure white background around RGB 249 249 250, Holo stands on the left as a small full-body figure and the flat grey-brown young man stands on the right, while a pale pink cross of two thick bands travels across the frame behind them. Holo keeps her hands folded in front of her waist and sways slowly from one leg to the other without lifting her feet; the young man keeps stepping slowly in place with his feet lifting a little one after the other. Both figures drift steadily toward the right side of the frame and grow a little larger.\n<Picture 1> only confirms Holo's face, her hair, her wolf ears, her outfit colours and her proportions.\n<Picture 2> only confirms the young man's hair, his open jacket, his shirt, his zigzag belt, his trousers, his two plain dark boots and his overall muted grey-brown tone.\n<Subject 1> is Holo on the left: long straight chestnut-brown hair falling past her waist, red-amber eyes, two fluffy wolf ears upright on top of her head, a pale pink blouse with a thick fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt reaching her ankles, brown ankle boots and a fluffy brown wolf tail hanging behind her. Her hands stay folded together in front of her waist.\n<Subject 2> is the tall young man on the right: one single flat deep greyish-brown tone around RGB 181 163 161 filling his whole inside evenly, whose outline reads as a tall young man with short pale hair and a soft fringe, a jacket worn open down the front over a pale shirt, a belt with a zigzag pattern at his waist, a small pouch hanging on his right hip, straight trousers, and at each foot one plain solid dark boot with a rounded toe and a flat sole.\n\nsummary:\n[video editing + reference generation] The clip already contains both characters. Refine it in place: sharpen every contour into one crisp line, resolve motion smear into clean frames, and keep every shape, colour, screen position, screen size, camera drift and every gesture exactly as they are in <Video 1>. Holo keeps her hands folded in front of her waist and keeps swaying slowly from one leg to the other, while the young man keeps stepping slowly in place.\n\nretention_analysis:\n<Video 1>: fully_preserved - the composition, the rightward drift, the slight enlargement, the sway of the left figure, the stepping of the right figure, the whole travel of the pale pink cross, the white background tone and all existing shapes stay exactly as in <Video 1>.\n<Subject 1>: fully_preserved - the long chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar, the deep red sash bow on the left hip, the long dark brown skirt, the brown ankle boots and the fluffy brown wolf tail are retained.\n<Subject 2>: fully_preserved - the single flat deep greyish-brown tone around RGB 181 163 161, the short pale hair with its soft fringe, the jacket worn open over a pale shirt, the belt with its zigzag pattern, the pouch on his right hip, the straight trousers and the two plain dark boots are retained as one flat tone with an outline.\nHolo's slow sway: fully_preserved - her hands stay folded in front of her waist, her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, and her boots stay planted on the same spot.\nThe young man stepping in place: fully_preserved - he keeps stepping slowly, his feet lift a little off the ground and come back down one after the other at about one step every half second, and his boots land on the same spot every time.\nThe boots at the bottom of the frame: fully_preserved - each foot stays one plain solid dark boot with a rounded toe and a flat sole, both boots the same simple shape, each boot covering the whole foot from ankle to toe as one unbroken dark form.\nThe rightward drift and enlargement: fully_preserved - the pair keeps travelling toward the right side of the frame and keeps growing a little larger from the first frame to the last.\nThe pale pink cross: fully_preserved - the cross keeps its own travel and stays in the same places at the same moments as in <Video 1>.\nThe white background: fully_preserved - one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame.\n\ndetailed_description:\nThe target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background around RGB 249 249 250.\n\n[Shot 1] During 00:00.000-00:06.250, one continuous shot. The framing keeps the same wide shot and the same slow rightward drift as <Video 1>, so both figures keep growing slightly larger and keep sitting a little further right as the shot runs.\n\nHolo stays on the left as a small full-body figure facing the camera with her long chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, the pale pink blouse with its thick fluffy white fur collar around her neck, the deep red sash tied in a large bow on her left hip, the long dark brown skirt reaching her ankles, brown ankle boots and her fluffy brown wolf tail hanging behind her. Her hands stay folded together in front of her waist.\nHolo keeps the same slow unhurried sway as <Video 1>: her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, her boots stay planted on the same spot, her long skirt and her wolf tail sway a little with each shift, and her hair lifts slightly.\nThe young man stays on the right as a taller full-body figure facing the camera, one unbroken flat deep greyish-brown tone around RGB 181 163 161 from the top of his head to the soles of his boots, his inside one even flat colour throughout, his outline reading as a young man with short pale hair and a soft fringe, a jacket worn open down the front over a pale shirt, a belt with a zigzag pattern at his waist, a small pouch hanging on his right hip and straight trousers.\nAt each foot the young man keeps one plain solid dark boot: a simple rounded toe, a flat sole and a straight ankle, both boots the same size and the same simple shape, and each boot reads as one unbroken dark form that covers the whole foot from the ankle down to the sole. The two boots keep the same shape in every frame.\nThe young man keeps the same slow stepping as <Video 1>: his feet lift a little off the ground and come back down one after the other at about one step every half second, his knees bend slightly with each step, his boots land on the same spot every time, and his shoulders and arms sway gently with the steps.\n\nThe pale pink cross keeps the same travel as <Video 1>.\nFirst, during 00:00.000-00:01.250, both figures stand on the plain white background while the narrow horizontal band sits partway across the upper area of the frame.\nThen, during 00:01.250-00:02.250, the horizontal band thickens while the vertical band rises from the bottom edge, and the two meet into one cross on the right side of the frame.\nThen, during 00:02.250-00:04.500, the cross travels steadily toward the left while the horizontal band keeps thickening.\nThen, during 00:04.500-00:06.250, the cross passes out of the picture on the left and the remaining horizontal band slides down and thins into one line low in the frame.\n\nBoth bands are one flat even pale pink with hard clean edges and square corners, and they stay exactly horizontal and vertical.\nThe white background stays one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame, with the same soft brightness across the whole picture and identical from frame to frame. Every horizontal row of the background carries the same tone as every other row, so the white reads as one continuous even surface from the top of the frame to the bottom.\n\nRedraw the existing footage at higher fidelity. Each strand of Holo's hair resolves as one crisp line, each tuft of her fur collar and of her wolf tail reads as a separate soft shape, each fold of her skirt keeps one flat tone with a hard clean edge, and each line of the young man's outline, of his fringe, his open jacket, his zigzag belt, his pouch, his trousers and his two simple dark boots resolves as one crisp line. Moving areas become crisp with each frame reading as one clean instant.\nHolo reads clearly even though she is small in the frame: her wolf ears, her tail, her red-amber eyes and the deep red sash bow stay readable at this size, and she keeps the same level of finish as the young man beside her.\nThe young man reads clearly even though he is small in the frame, and he keeps the same muted grey-brown tone as one continuous flat fill across his whole body.\nProduce the entire composition as one video; each figure stays drawn whole inside the frame and the background stays one continuous surface behind them.\nEvery silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A"
+      ],
+      "widgets_values_named": {
+        "value": "subject_definitions:\n<Video 1> is the current clip, which ALREADY shows the target character <Character 1>.\n<Character 1> is Holo: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears,\na fluffy brown wolf tail, pale pink blouse with a fluffy white fur collar, deep red waist sash,\nlong dark brown skirt, brown ankle boots.\n<Picture 1> only confirms her face, hair, outfit colours and proportions.\n\nsummary:\n[video editing + reference generation] The clip already contains <Character 1>. Refine it in place:\nsharpen contours into single crisp lines, resolve motion smear into clean frames, and keep every\nshape, colour, screen position and camera movement exactly as they are in <Video 1>. Do not swap\nany character. Do not change the background tone between frames.\n\nretention_analysis:\n<Video 1>: fully_preserved - composition, camera motion, timing, character identity, outfit colours,\nbackground tone and all existing shapes stay exactly as in <Video 1>.\n<Character 1>: fully_preserved - face, hair, wolf ears, tail and outfit colours are retained.\n\ndetailed_description:\nRedraw the existing footage at higher fidelity: every contour resolves as one clean sharp line,\nmoving areas become crisp with no trailing edge and no ghost of the previous frame, and fine detail\nsuch as fur, hair strands and fabric folds becomes readable. Colour stays identical frame to frame.\nDo not add characters, props, text, captions or camera moves.\n\noverall_soundscape:\nGeneration audio is discarded; the original soundtrack is restored after assembly.\n\nnon_diegetic_music:\nN/A\n"
+      },
+      "color": "#4A3A6A"
+    },
+    {
+      "id": 448,
+      "type": "MiniMaxH3ReferenceToVideo",
+      "pos": [
+        630.6589407503166,
+        4291.157850879431
+      ],
+      "size": [
+        430,
+        430
+      ],
+      "flags": {},
+      "order": 47,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 726
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 727
+        },
+        {
+          "localized_name": "audio_vae",
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 728
+        },
+        {
+          "localized_name": "ref_image_0",
+          "name": "ref_images.ref_image_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 729
+        },
+        {
+          "localized_name": "ref_image_1",
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 741
+        },
+        {
+          "localized_name": "ref_video_0",
+          "name": "ref_videos.ref_video_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "ref_video_audio_0",
+          "name": "ref_video_audios.ref_video_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "ref_audio_0",
+          "name": "ref_audios.ref_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "ref_audio_1",
+          "name": "ref_audios.ref_audio_1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "localized_name": "提示词",
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 730
+        },
+        {
+          "localized_name": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "长度",
+          "name": "length",
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": 731
+        },
+        {
+          "localized_name": "参考图像尺寸",
+          "name": "ref_image_size",
+          "type": "COMBO",
+          "widget": {
+            "name": "ref_image_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "正向",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            733
+          ]
+        },
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "title": "二采条件（1536x864，只接参考图）",
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+      },
+      "widgets_values": [
+        "",
+        1920,
+        1088,
+        124,
+        "match"
+      ],
+      "widgets_values_named": {
+        "prompt": "",
+        "width": 1536,
+        "height": 864,
+        "length": 124,
+        "ref_image_size": "match"
+      },
+      "color": "#4A3A6A"
+    },
+    {
+      "id": 449,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1126.6287068077584,
+        4596.784072862379
+      ],
+      "size": [
+        367.4029296875,
+        130
+      ],
+      "flags": {},
+      "order": 52,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "为假时",
+          "name": "on_false",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": 732
+        },
+        {
+          "localized_name": "为真时",
+          "name": "on_true",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": 733
+        },
+        {
+          "localized_name": "切换",
+          "name": "switch",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "switch"
+          },
+          "link": 734
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "输出",
+          "name": "output",
+          "type": "CONDITIONING",
+          "links": [
+            735
+          ]
+        }
+      ],
+      "title": "二采提示词开关（false=用一采 / true=用二采专用）",
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "widgets_values": [
+        false
+      ],
+      "widgets_values_named": {
+        "switch": false
+      },
+      "color": "#4A3A6A"
+    },
+    {
+      "id": 450,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        1160.909449970339,
+        4460.697241201764
+      ],
+      "size": [
+        283,
+        70
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "布尔",
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            734
+          ]
+        }
+      ],
+      "title": "开关值（false=一采 prompt）",
+      "properties": {
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "widgets_values": [
+        true
+      ],
+      "widgets_values_named": {
+        "value": false
+      },
+      "color": "#4A3A6A"
+    },
+    {
+      "id": 451,
+      "type": "MarkdownNote",
+      "pos": [
+        1558.3726083678243,
+        4135.316454059046
+      ],
+      "size": [
+        510,
+        620
+      ],
+      "flags": {},
+      "order": 39,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "二采提示词怎么切",
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "# 二采提示词（默认不生效）\n\n## 现在的行为\n\n```\n136 一采 ref2va ─┐\n                 ├─ 二采提示词开关(false) ─→ 422 二采分块采样\n二采条件(ref2va) ─┘\n```\n\n开关 `false` → 用一采的 prompt（和你 `ks_second_pass.py` 一致，已验证 20 段）\n开关 `true`  → 用左边这份二采专用 prompt\n\n**默认 false，所以现在跑起来和二采提示词组件不存在时完全一样。**\n\n## 什么时候切 true\n\n只有当你发现「二采把角色又改了一次」或「二采保留了原片的错误细节」时才切。\n这两种症状说明一采 prompt 里的 `replaced by` 在二采语境下产生了副作用。\n\n## 二采 prompt 和一采 prompt 的三个差别\n\n| 位置 | 一采写法 | 二采专用写法 |\n|---|---|---|\n| `summary` | The girl **is replaced by** Subject 2 | The clip **already contains** Character 1. **Refine it in place** |\n| `retention_analysis` | 原片 `partially_preserved` | 原片也 `fully_preserved`（不再换人） |\n| `detailed_description` | 写新内容 | 只写「变清晰、去拖影、颜色不变」 |\n\n## 注意两点\n\n1. **二采 ref2va 不接参考视频**（`ref_video_0` 空着）。这是因为 latent 已经是目标画面，\n   再给原片当参考会制造冲突。你的 `ks_second_pass.py` 也是只接参考图。\n2. **宽度/高度设的是 1536×864**，和 3D 放大后的 latent 一致；`length` 接的是\n   `时长 → 帧数` 那个换算节点，和一采共用，不会错位。\n\n## 想改默认值\n\n点 `开关值` 那个节点的下拉，false 改 true。或者直接把 `二采提示词开关` 的 widgets 里\nfalse 改成 true。\n"
+      ],
+      "widgets_values_named": {
+        "text": "# 二采提示词（默认不生效）\n\n## 现在的行为\n\n```\n136 一采 ref2va ─┐\n                 ├─ 二采提示词开关(false) ─→ 422 二采分块采样\n二采条件(ref2va) ─┘\n```\n\n开关 `false` → 用一采的 prompt（和你 `ks_second_pass.py` 一致，已验证 20 段）\n开关 `true`  → 用左边这份二采专用 prompt\n\n**默认 false，所以现在跑起来和二采提示词组件不存在时完全一样。**\n\n## 什么时候切 true\n\n只有当你发现「二采把角色又改了一次」或「二采保留了原片的错误细节」时才切。\n这两种症状说明一采 prompt 里的 `replaced by` 在二采语境下产生了副作用。\n\n## 二采 prompt 和一采 prompt 的三个差别\n\n| 位置 | 一采写法 | 二采专用写法 |\n|---|---|---|\n| `summary` | The girl **is replaced by** Subject 2 | The clip **already contains** Character 1. **Refine it in place** |\n| `retention_analysis` | 原片 `partially_preserved` | 原片也 `fully_preserved`（不再换人） |\n| `detailed_description` | 写新内容 | 只写「变清晰、去拖影、颜色不变」 |\n\n## 注意两点\n\n1. **二采 ref2va 不接参考视频**（`ref_video_0` 空着）。这是因为 latent 已经是目标画面，\n   再给原片当参考会制造冲突。你的 `ks_second_pass.py` 也是只接参考图。\n2. **宽度/高度设的是 1536×864**，和 3D 放大后的 latent 一致；`length` 接的是\n   `时长 → 帧数` 那个换算节点，和一采共用，不会错位。\n\n## 想改默认值\n\n点 `开关值` 那个节点的下拉，false 改 true。或者直接把 `二采提示词开关` 的 widgets 里\nfalse 改成 true。\n"
+      },
+      "color": "#3A2A5A",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 452,
+      "type": "ImageFromBatch",
+      "pos": [
+        3096,
+        6280
+      ],
+      "size": [
+        315,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 736
+        },
+        {
+          "name": "batch_index",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "batch_index"
+          }
+        },
+        {
+          "name": "length",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "length"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            737
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageFromBatch"
+      },
+      "widgets_values": [
+        0,
+        150
+      ],
+      "title": "裁尾 → 150 帧（S20 原片长度）",
+      "color": "#7A1F1F"
+    }
+  ],
+  "links": [
+    [
+      251,
+      119,
+      0,
+      122,
+      1,
+      "VAE"
+    ],
+    [
+      252,
+      127,
+      0,
+      124,
+      0,
+      "MODEL"
+    ],
+    [
+      253,
+      129,
+      0,
+      125,
+      0,
+      "NOISE"
+    ],
+    [
+      254,
+      126,
+      0,
+      125,
+      1,
+      "GUIDER"
+    ],
+    [
+      255,
+      123,
+      0,
+      125,
+      2,
+      "SAMPLER"
+    ],
+    [
+      256,
+      124,
+      0,
+      125,
+      3,
+      "SIGMAS"
+    ],
+    [
+      258,
+      122,
+      0,
+      130,
+      0,
+      "IMAGE"
+    ],
+    [
+      271,
+      136,
+      1,
+      125,
+      4,
+      "LATENT"
+    ],
+    [
+      280,
+      125,
+      0,
+      122,
+      0,
+      "LATENT"
+    ],
+    [
+      283,
+      144,
+      0,
+      142,
+      1,
+      "INT"
+    ],
+    [
+      284,
+      143,
+      0,
+      142,
+      0,
+      "INT"
+    ],
+    [
+      285,
+      127,
+      0,
+      145,
+      0,
+      "MODEL"
+    ],
+    [
+      291,
+      146,
+      0,
+      142,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      292,
+      136,
+      0,
+      147,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      293,
+      136,
+      1,
+      147,
+      1,
+      "LATENT"
+    ],
+    [
+      294,
+      119,
+      0,
+      147,
+      2,
+      "VAE"
+    ],
+    [
+      295,
+      120,
+      0,
+      147,
+      3,
+      "VAE"
+    ],
+    [
+      330,
+      147,
+      0,
+      126,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      400,
+      200,
+      0,
+      201,
+      0,
+      "VIDEO"
+    ],
+    [
+      600,
+      127,
+      0,
+      400,
+      0,
+      "MODEL"
+    ],
+    [
+      601,
+      400,
+      0,
+      401,
+      0,
+      "MODEL"
+    ],
+    [
+      602,
+      401,
+      0,
+      402,
+      0,
+      "MODEL"
+    ],
+    [
+      603,
+      402,
+      0,
+      126,
+      0,
+      "MODEL"
+    ],
+    [
+      604,
+      122,
+      0,
+      403,
+      0,
+      "IMAGE"
+    ],
+    [
+      605,
+      145,
+      0,
+      404,
+      0,
+      "MODEL"
+    ],
+    [
+      606,
+      404,
+      0,
+      405,
+      0,
+      "MODEL"
+    ],
+    [
+      609,
+      407,
+      0,
+      408,
+      0,
+      "LATENT"
+    ],
+    [
+      610,
+      406,
+      1,
+      408,
+      1,
+      "LATENT"
+    ],
+    [
+      619,
+      119,
+      0,
+      414,
+      1,
+      "VAE"
+    ],
+    [
+      700,
+      405,
+      0,
+      422,
+      0,
+      "MODEL"
+    ],
+    [
+      708,
+      422,
+      0,
+      414,
+      0,
+      "LATENT"
+    ],
+    [
+      289,
+      142,
+      0,
+      124,
+      2,
+      "INT"
+    ],
+    [
+      702,
+      408,
+      0,
+      422,
+      2,
+      "LATENT"
+    ],
+    [
+      703,
+      412,
+      0,
+      422,
+      3,
+      "NOISE"
+    ],
+    [
+      704,
+      410,
+      0,
+      422,
+      4,
+      "SAMPLER"
+    ],
+    [
+      705,
+      411,
+      0,
+      422,
+      5,
+      "SIGMAS"
+    ],
+    [
+      706,
+      420,
+      0,
+      422,
+      7,
+      "H3_TEMPORAL_PARAM"
+    ],
+    [
+      707,
+      421,
+      0,
+      422,
+      8,
+      "H3_SPATIAL_PARAM"
+    ],
+    [
+      709,
+      136,
+      0,
+      437,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      714,
+      125,
+      0,
+      437,
+      1,
+      "LATENT"
+    ],
+    [
+      715,
+      125,
+      0,
+      437,
+      2,
+      "LATENT"
+    ],
+    [
+      716,
+      402,
+      0,
+      440,
+      0,
+      "MODEL"
+    ],
+    [
+      717,
+      437,
+      0,
+      440,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      718,
+      443,
+      0,
+      444,
+      0,
+      "NOISE"
+    ],
+    [
+      719,
+      440,
+      0,
+      444,
+      1,
+      "GUIDER"
+    ],
+    [
+      720,
+      441,
+      0,
+      444,
+      2,
+      "SAMPLER"
+    ],
+    [
+      721,
+      442,
+      0,
+      444,
+      3,
+      "SIGMAS"
+    ],
+    [
+      722,
+      125,
+      0,
+      444,
+      4,
+      "LATENT"
+    ],
+    [
+      723,
+      444,
+      0,
+      406,
+      0,
+      "LATENT"
+    ],
+    [
+      724,
+      415,
+      0,
+      445,
+      0,
+      "IMAGE"
+    ],
+    [
+      725,
+      445,
+      0,
+      416,
+      0,
+      "IMAGE"
+    ],
+    [
+      732,
+      136,
+      0,
+      449,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      733,
+      448,
+      0,
+      449,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      734,
+      450,
+      0,
+      449,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      735,
+      449,
+      0,
+      422,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      260,
+      130,
+      0,
+      92,
+      0,
+      "VIDEO"
+    ],
+    [
+      261,
+      132,
+      0,
+      131,
+      0,
+      "FLOAT"
+    ],
+    [
+      608,
+      406,
+      0,
+      407,
+      0,
+      "*"
+    ],
+    [
+      622,
+      416,
+      0,
+      417,
+      0,
+      "VIDEO"
+    ],
+    [
+      726,
+      128,
+      0,
+      448,
+      0,
+      "CLIP"
+    ],
+    [
+      727,
+      119,
+      0,
+      448,
+      1,
+      "VAE"
+    ],
+    [
+      728,
+      120,
+      0,
+      448,
+      2,
+      "VAE"
+    ],
+    [
+      729,
+      164,
+      0,
+      448,
+      3,
+      "IMAGE"
+    ],
+    [
+      272,
+      128,
+      0,
+      136,
+      0,
+      "CLIP"
+    ],
+    [
+      273,
+      119,
+      0,
+      136,
+      1,
+      "VAE"
+    ],
+    [
+      274,
+      120,
+      0,
+      136,
+      2,
+      "VAE"
+    ],
+    [
+      314,
+      164,
+      0,
+      136,
+      3,
+      "IMAGE"
+    ],
+    [
+      401,
+      201,
+      0,
+      136,
+      6,
+      "IMAGE"
+    ],
+    [
+      333,
+      138,
+      0,
+      136,
+      12,
+      "STRING"
+    ],
+    [
+      275,
+      131,
+      1,
+      136,
+      15,
+      "INT"
+    ],
+    [
+      730,
+      447,
+      0,
+      448,
+      9,
+      "STRING"
+    ],
+    [
+      731,
+      131,
+      1,
+      448,
+      12,
+      "INT"
+    ],
+    [
+      736,
+      414,
+      0,
+      452,
+      0,
+      "IMAGE"
+    ],
+    [
+      737,
+      452,
+      0,
+      415,
+      0,
+      "IMAGE"
+    ],
+    [
+      740,
+      167,
+      0,
+      136,
+      4,
+      "IMAGE"
+    ],
+    [
+      741,
+      167,
+      0,
+      448,
+      4,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "模型（扩散模型 / 文本编码器 / VAE / LoRA）",
+      "bounding": [
+        -1520,
+        4840,
+        700,
+        990
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "采样参数",
+      "bounding": [
+        1170,
+        4840,
+        690,
+        700
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "步数开关（保留，已固定 8 步）",
+      "bounding": [
+        -790,
+        5340,
+        730,
+        490
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "解码与出片",
+      "bounding": [
+        1170,
+        5570,
+        1242.315467195536,
+        259.01724720725633
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "用户输入（参考视频 / 人设图 / 提示词 / 时长）",
+      "bounding": [
+        -1520,
+        4170,
+        3380,
+        650
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "条件（Ref2VA + 单帧锚定）",
+      "bounding": [
+        -790,
+        4840,
+        730,
+        480
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "额外图像引导",
+      "bounding": [
+        -30,
+        4840,
+        1170,
+        990
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "视频设置（分辨率）",
+      "bounding": [
+        -1490,
+        4204.4480337477125,
+        292.3251232742416,
+        548.0986135774447
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 10,
+      "title": "说明文档（纯注解，不参与运行）1→5 按顺序读",
+      "bounding": [
+        -2587.9203589833287,
+        1354.7404158505506,
+        3852.442269092823,
+        1711.8961947776575
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 11,
+      "title": "二采",
+      "bounding": [
+        994.8023534902384,
+        5880.124641718151,
+        1631.0205737143508,
+        1021.2201088923503
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 12,
+      "title": "显存优化",
+      "bounding": [
+        -1528.8672930127373,
+        5906.797958038917,
+        433.52956708725446,
+        859.8677789126032
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 13,
+      "title": "★ 分块设置（要调就改这三个）",
+      "bounding": [
+        2159.5672042132114,
+        6071.765196417426,
+        483.4800781250001,
+        872
+      ],
+      "color": "#A63600",
+      "flags": {}
+    },
+    {
+      "id": 14,
+      "title": "局部重绘",
+      "bounding": [
+        342.9076146645436,
+        5075.883042278813,
+        831.980797998534,
+        656.0400029876682
+      ],
+      "color": "#A88",
+      "flags": {}
+    },
+    {
+      "id": 15,
+      "title": "超分",
+      "bounding": [
+        2699.8705671110774,
+        6272.127535653374,
+        1230.5199598832996,
+        741.5927418587698
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 16,
+      "title": "★ 二采总开关（框住的就是它）— 旁路=只跑一采 / Ctrl+B=连跑二采",
+      "bounding": [
+        3430.4888523732347,
+        6373.000050630379,
+        468,
+        442
+      ],
+      "color": "#B58B00",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.672749994932563,
+      "offset": [
+        610.2498867679817,
+        -4367.514888917226
+      ]
+    },
+    "frontendVersion": "1.51.9",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

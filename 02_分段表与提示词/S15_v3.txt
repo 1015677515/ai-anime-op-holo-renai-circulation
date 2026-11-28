@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale pink background around RGB 251 226 229, Holo in her mint green palette runs across the frame, drawn in one narrow palette: the thin outlines are the only darker tone around RGB 88 124 120, every filled area is a light even mint green around RGB 168 210 204, and the lightest areas are almost white around RGB 226 251 247. The shot opens as a close view of her lower body only, framed on the long mid green skirt and her legs below it, with her white ankle boots and the hem swinging as she runs; a large soft white feathered shape spreads behind her in the background. About a third of the way in the framing widens and her whole running figure comes into view, leaning forward with her long mint hair streaming behind her, her two fluffy wolf ears upright on top of her head, a thick fluffy near-white fur collar bunched at her neck, a long pale mint coat whose hem flies out in a wide shape behind her back, and her arms held forward as she runs; she keeps running toward the right side of the frame and by the last frames she has almost left the picture.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Holo runs across the pale pink background in one narrow mint green palette: the shot opens as a close view of her lower body only, the long mid green skirt and her legs with white ankle boots and the hem swinging as she runs, with a large soft white feathered shape spreading behind her; about a third of the way in the framing widens and her whole running figure comes into view, leaning forward with her long mint hair streaming behind her head, her two fluffy wolf ears upright, the thick fluffy near-white fur collar bunched at her neck, the long pale mint coat flying out wide behind her back, and her arms held forward as she runs, and she keeps running toward the right side of the frame until she has almost left the picture by the last frames. Everything stays in the same narrow palette and the same framing, and everything else stays exactly as it is in <Video 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the pale pink background around RGB 251 226 229, the close framing on the lower body at the start, the widening of the framing about a third of the way in, the running motion, the swinging skirt hem, the streaming hair, the upright wolf ears, the flying coat and the run toward the right edge are all retained exactly as in <Video 1>.
+The narrow palette: fully_preserved - the thin outlines stay the only darker tone around RGB 88 124 120, every filled area stays a light even mint green around RGB 168 210 204, the lightest areas stay almost white around RGB 226 251 247, and each filled area holds one single flat colour from edge to edge.
+The white feathered shape: fully_preserved - it spreads behind her in the background as one broad soft white shape with feathered edges.
+The fur collar: fully_preserved - it sits around the base of her neck as a wide soft collar whose outer edge is uneven and furry with many small soft tufts sticking out, drawn in the lighter mint green with fine pale strand strokes along the direction of the fur.
+The long skirt: fully_preserved - it is filled with one single flat mint green around RGB 168 210 204 across the whole of it, and its soft folds and its swinging hem are drawn by the thin outlines.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale pink background.
+[Shot 1] During 00:00.000-00:08.000, the camera holds a fixed lateral view: the horizon and the scale stay fixed from the first frame to the last, and only the framing width changes once about a third of the way in.
+The whole picture is drawn in one narrow palette: the thin outlines are the only darker tone around RGB 88 124 120, and every filled area is a light even mint green around RGB 168 210 204, with the lightest areas almost white around RGB 226 251 247, all of them set against the pale pink background around RGB 251 226 229. Each filled area holds one single flat colour from edge to edge.
+
+The shot progresses in two stages.
+First, during 00:00.000-00:03.500, the view is close on her lower body only: the long mid green skirt fills the upper part of the frame and her legs below it step and kick as she runs, her white ankle boots planting and lifting one after the other, the hem of the skirt swinging out and settling with each stride, and a large soft white feathered shape spreading behind her across the pale pink background.
+Then, during 00:03.500-00:08.000, the framing widens and her whole running figure comes into view, keeping the same lateral direction: she leans forward as she runs toward the right side of the frame, her long mint hair streaming out behind her head, her two fluffy wolf ears upright on top of her head and tipping slightly with the rhythm, the thick fluffy near-white fur collar bunched around the base of her neck, the long pale mint coat flapping out wide behind her back, and her arms held forward; her legs keep cycling under the skirt, the skirt whips out and settles again with the stride, and she keeps moving toward the right edge until almost all of her has left the picture by the last frames.
+
+Her thick fluffy fur collar is a real fur piece and it reads as soft and furry rather than as a smooth flat cloth band: its outer edge is uneven and furry with many small soft tufts sticking out, and the fur is drawn in the lighter mint green with fine pale strand strokes along the direction of the fur.
+Her long hair is drawn as many fine separate strands like silk threads, each strand thin and long with a fine pointed tip, the strands lying close together and overlapping in thin layers, in two tones only, a lighter tone for the lit side and a darker tone for the shadowed side, with thin pale highlight streaks running along the length of the strands.
+The long skirt is the largest area of her figure and it is filled with one single flat mint green around RGB 168 210 204 across the whole of it, and its soft folds are drawn only by the thin outlines.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of hair resolves as one crisp line with a fine pointed tip, each tuft of the fur collar reads as a separate soft shape, and each fold of the skirt and of the coat resolves as one crisp line.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

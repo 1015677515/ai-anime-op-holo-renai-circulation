@@ -1,0 +1,35 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale yellow-green background covered with pale blue handwritten kana, the shot is a close-up of a pair of legs only, framed from the hip down so the upper body is out of frame. The camera stays still and the legs do all of the moving. The legs wear a long dark charcoal skirt with a black fur trim at the hem that stops above the knees, and below the hem the bare lower legs show clearly from just under the knee down to the ankles, wrapped from the ankle up over the calf in loose brown cloth bindings with a small folded cuff at the top, with black ankle boots on the feet; a soft pale pink shadow of the legs lies on the ground behind them.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. On the same pale yellow-green background with its pale blue handwritten kana, a pair of pale bare lower legs wrapped in brown cloth bindings with black ankle boots, under the hem of a long dark charcoal skirt with black fur trim that stops above the knees. Everything stays exactly as it is in <Video 1>: the framing from the hip down, the still camera, the soft pale pink shadow on the ground, and the whole motion of the legs across the frame from left to right.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the framing from the hip down, the still camera, the two lifting steps of the legs, the left-to-right travel of the legs across the frame, the pale yellow-green background with its pale blue kana and the soft pale pink shadow on the ground are retained exactly as in <Video 1>.
+The dark charcoal skirt and its black fur trim: fully_preserved - the long dark charcoal skirt with its black fur trim hangs above the knees, so the bare lower legs stay uncovered from just below the knee down to the ankles.
+The bare lower legs: fully_preserved - her lower legs stay uncovered from just below the knee down to the ankles for the whole shot, with only the brown cloth bindings wrapped over the calf, so the pale skin of the shins is visible in every frame, and this stays true on whichever leg is lifted.
+The pale yellow-green background: fully_preserved - it stays the same pale yellow-green tone around RGB 253 250 207 with the same pale blue handwritten kana drifting across it.
+The soft pale pink shadow: fully_preserved - it lies on the ground behind the legs and shifts with them.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale yellow-green background covered with pale blue handwritten kana.
+[Shot 1] During 00:00.000-00:00.833, the camera holds a static close-up from the hip down: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+The shot progresses in four stages inside this single fixed framing, and the legs travel from the left half of the frame to the right half as the shot runs.
+First, during 00:00.000-00:00.167, the two legs stand close together in the left half of the frame, one slightly behind the other, with the pale pink shadow under them; the hem of the long dark charcoal skirt with its black fur trim hangs across the upper part of the frame and stops above her knees, so both bare lower legs are uncovered from just below the knee down to the ankles, and the brown cloth bindings are wrapped over each calf.
+Then, during 00:00.167-00:00.333, the leg in front lifts high: its knee bends and rises until the thigh is level with her hip and the black boot of that leg rises to the middle of the frame with its sole turned down and forward, the bare lower leg of that lifted leg fully visible from the knee down with the brown bindings over its calf, while the other leg stays planted and takes her weight; the lifted leg crosses in front of the standing leg and hides most of it.
+Then, during 00:00.333-00:00.625, the lifted leg comes down and the legs travel toward the right half of the frame: the skirt hem lifts and settles with the steps, both bare lower legs stay uncovered from just below the knee down to the ankles, the brown bindings stay readable on both calves, and by the end of this stage the black boots have come down in the right half of the frame with the pale pink shadow following them.
+Finally, during 00:00.625-00:00.833, the second leg lifts the same way as the first: its knee rises to the level of her hip and its black boot rises to the middle of the frame with the sole turned down and forward, its bare lower leg uncovered and fully visible from the knee down, the skirt hem lifting a little again, and then that leg comes down so the shot ends with the legs standing slightly apart in the right half of the frame, and the pale pink shadow settled under them.
+
+Her lower body stays clearly readable the whole time: the long dark charcoal skirt with its black fur trim hangs above the knees so the bare lower legs stay uncovered the whole time, the pale skin of the shins is drawn in flat even colour with a single hard shadow tone, the brown cloth bindings are wrapped in soft even bands over each calf with a small folded cuff at the top, and the black ankle boots have a clean solid silhouette with a flat sole.
+The two legs stay one behind the other and lift in turn; one foot always stays planted on the ground while the other rises.
+Only the legs and the skirt hem appear in the frame; the rest of her body stays above the upper edge of the picture.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each contour of the boots, the bindings and the fur trim resolves as one crisp line with a hard clean edge.
+The scene is lit flat and evenly, and the pale yellow-green background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

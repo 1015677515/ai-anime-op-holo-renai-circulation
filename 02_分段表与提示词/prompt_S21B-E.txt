@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background, two half-figures stand side by side, both cropped by the edges of the picture, with a pale pink vertical block behind them that changes width from frame to frame. The figure on the right is a flat mid-grey silhouette seen from the top of the picture down to his waist, with the very top of his head cut off by the upper edge of the frame so that the lower half of his face and his jaw are visible above his shoulders.
+<Subject 2> is Kraft Lawrence, whose appearance comes from <Picture 1>: he is drawn as one single flat mid-grey silhouette around RGB 162 167 171, with no interior colour at all. In the picture his upper body is in frame from the top of the picture down to his waist, and the very top of his head is cut off by the upper edge of the frame, so the lower half of his face and the whole of his jaw are visible above his shoulders. His outline reads as a young man in an open jacket worn over a shirt, with a wide belt at his waist and his right hand resting at his hip, and his whole body is one unbroken flat tone in which the shapes of his jacket collar, his jacket front, his sleeves, his belt and his hip are all readable.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The figure on the right is completely replaced by <Subject 2>: the plain mid-grey shirt with its buttoned front, its short sleeves and its flat collar, and the whole tall grey outline of the source figure, are all gone, and in their place <Subject 2> is a single flat mid-grey silhouette around RGB 162 167 171 whose outline reads as Kraft Lawrence in an open jacket worn over a shirt, with a wide belt at his waist and his right hand resting at his hip, with his upper body in frame from the top of the picture down to his waist, the very top of his head cut off by the upper edge of the frame so that the lower half of his face and his jaw are visible above his shoulders. During the shot he walks slowly forward on the spot: his shoulders swing gently from side to side in time with his steps, his chest rises and falls a little with each step, and his whole upper body sways slightly, while his place in the frame stays the same. Everything else is carried over from <Video 1> unchanged, including the figure on the left and the pale pink vertical block behind them.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pure white background, the two half-figures standing side by side, the figure on the left, and the pale pink vertical block behind them changing width from frame to frame are retained; the plain mid-grey shirt with its buttoned front, its short sleeves and its flat collar, and the whole tall grey outline of the source figure on the right, are all gone.
+<Subject 2>: fully_preserved - the single flat mid-grey tone around RGB 162 167 171, the open jacket over a shirt, the wide belt at his waist, his right hand resting at his hip, and the crop from the top of the picture down to his waist are all retained, with the very top of his head cut off by the upper edge of the frame so that the lower half of his face and his jaw are visible.
+His slow walk: fully_preserved - he walks slowly forward on the spot in a steady unhurried rhythm for the whole shot, his shoulders swinging gently from side to side in time with his steps, his chest rising and falling a little with each step, and his whole upper body swaying slightly, while his place in the frame stays the same.
+Everything else: fully_preserved - the figure on the left, the pale pink vertical block and the pure white background all stay exactly as they are in <Video 1> for the whole shot.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:03.750, the camera holds a static medium close shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:01.250, the silhouette on the right begins to walk slowly forward on the spot with his shoulders swinging gently from side to side, while everything else holds as it is in <Video 1>.
+Then, during 00:01.250-00:02.500, the silhouette keeps walking slowly forward on the spot in the same steady rhythm, his chest rising and falling a little with each step, while everything else holds as it is in <Video 1>.
+Finally, during 00:02.500-00:03.750, the silhouette keeps walking slowly forward on the spot in the same steady rhythm and carries it to the last frame, while everything else holds as it is in <Video 1>.
+
+The silhouette on the right walks slowly forward on the spot for the whole shot in one steady unhurried rhythm: his shoulders swing gently from side to side in time with his steps, his chest rises and falls a little with each step, and his whole upper body sways slightly, and he keeps this rhythm to the last frame.
+He walks on the spot and does not travel across the frame: his place in the frame stays the same from the first frame to the last, he does not walk out of the picture, and he does not lean toward the figure beside him.
+The silhouette stays one single flat mid-grey tone around RGB 162 167 171 for the whole shot: his jacket, his shirt, his belt, his hand and his sleeves are all the same one flat colour, and no second colour appears anywhere on him.
+His outline reads clearly as a young man walking, with the lower half of his face and his jaw visible above his shoulders, an open jacket worn over a shirt, a wide belt at his waist and his right hand resting at his hip.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the outline of the figure on the right is new.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

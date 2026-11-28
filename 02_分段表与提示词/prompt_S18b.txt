@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale yellow-green background covered with pale blue handwritten kana, the shot is a close-up of a pair of legs only, framed from the hip down so the upper body is out of frame. The legs are seen from the front-left at about three-quarter angle and they step in place: first the left leg lifts straight up in front of her with the sole of its shoe turned down and forward, rises to its highest point, and comes back down; then the right leg lifts the same way, rises high, and comes back down, and the shot ends with both feet on the ground and the legs standing slightly apart. The trousers are dark blue with a pale cream turned-back cuff, the shoes are brown with pale green soles, and a soft pale pink shadow of the legs lies on the ground behind them.
+<Subject 2> is Holo. Only her lower body appears in this shot, from her hip down to her boots: she wears a long dark charcoal skirt with a black fur trim at the hem that stops above her knees, and below the hem her bare lower legs show clearly from just under the knee down to her ankles, wrapped from the ankle up over the calf in loose brown cloth bindings with a small folded cuff at the top, and she wears black ankle boots. Her legs are pale skin.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The legs in the source video are replaced by those of <Subject 2>: on the same pale yellow-green background with its pale blue handwritten kana, a pair of pale bare lower legs wrapped in brown cloth bindings with black ankle boots, under the hem of a long dark charcoal skirt with black fur trim that stops above the knees. Everything else is carried over from <Video 1> unchanged: the framing from the hip down, the three-quarter angle, the soft pale pink shadow on the ground, and the whole motion — the left leg lifting straight up in front of her with the sole turned down and forward, rising to its highest point and coming down, then the right leg lifting the same way and coming down, ending with both feet on the ground and the legs standing slightly apart.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing from the hip down, the three-quarter angle, the lift of the left leg followed by the lift of the right leg, the rise and fall of each leg, the ending stance with both feet down, the pale yellow-green background with its pale blue kana and the soft pale pink shadow on the ground are retained; the original dark blue trousers, the cream turned-back cuffs and the brown shoes are not.
+<Subject 2>: fully_preserved - the long dark charcoal skirt with its black fur trim, the bare pale lower legs, the brown cloth bindings wrapped over the calf and the black ankle boots are all retained.
+The bare lower legs: fully_preserved - her lower legs stay uncovered from just below the knee down to the ankles for the whole shot, with only the brown cloth bindings wrapped over the calf, so the pale skin of the shins is visible in every frame, and this stays true on the lifted leg as well.
+The pale yellow-green background: fully_preserved - it stays the same pale yellow-green tone around RGB 253 250 207 with the same pale blue handwritten kana drifting across it.
+The soft pale pink shadow: fully_preserved - it lies on the ground behind the legs and shifts with them.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale yellow-green background covered with pale blue handwritten kana.
+[Shot 1] During 00:00.000-00:00.833, the camera holds a static close-up from the hip down, looking at the legs from the front-left at about three-quarter angle. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.333, the left leg lifts: it rises straight up in front of her, the knee bending as the foot leaves the ground, and it keeps rising until the black boot of that leg is at its highest point with the sole turned down and forward; the bare lower leg of that lifted leg stays uncovered and fully visible from the knee down, the brown cloth bindings stay wrapped over its calf, and the hem of the long dark charcoal skirt lifts a little with the movement but still stops above the knees, while the right leg stays planted and the pale pink shadow spreads on the ground under both legs.
+Then, during 00:00.333-00:00.792, that left leg comes back down and the right leg lifts the same way: the right leg rises straight up in front of her, its knee bending, until its black boot reaches the same high point with the sole turned down and forward, its bare lower leg uncovered and fully visible from the knee down with the brown cloth bindings over the calf, the skirt hem lifting a little again, and the left leg planting on the ground with the pale pink shadow shifting to follow the legs.
+Finally, during 00:00.792-00:00.833, the right leg comes down and the shot ends with both feet on the ground and the legs standing slightly apart, the bare lower legs and the brown bindings still uncovered and clearly readable, and the pale pink shadow settling on the ground under them.
+
+Her lower body stays clearly readable the whole time: the long dark charcoal skirt with its black fur trim hangs above the knees so the bare lower legs are never covered, the pale skin of the shins is drawn in flat even colour with a single hard shadow tone, the brown cloth bindings are wrapped in soft even bands over each calf with a small folded cuff at the top, and the black ankle boots have a clean solid silhouette with a flat sole.
+The two legs stay one behind the other and move up and down in turn; both feet never leave the ground at the same time, and the legs do not spread out to the sides of the frame.
+Only the legs and the skirt hem appear in the frame; the rest of her body stays above the upper edge of the picture.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the legs are new.
+The scene is lit flat and evenly, and the pale yellow-green background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background with a soft cyan glow behind her, a girl holds a white cloth banner up in both hands in front of her face, lifts it above her head and ties it around her head as a headband, then lowers her hands and smiles. A short line of lettering runs across the white cloth.
+<Subject 2> is the lettering on the white cloth banner, and it is the one thing in this video that must be drawn as readable text. It is set in a broad Japanese Mincho serif face with thick strokes, clear serif terminals and strong thick-to-thin contrast. The row carries three marks in a line along the cloth: the character 贤 on the left, a small solid pink heart in the middle, and the character 狼 on the right, so the row reads 贤 ♥ 狼 from left to right. The two characters are painted in one flat dark teal around RGB 42 92 96, and the heart is one flat solid pink with no outline.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the lettering on the white cloth banner becomes <Subject 2>. The girl, her clothing, her two raised arms, her hair, her face, the white cloth and its soft folds, the lift of the banner from chin height to above her head, the tying motion around her head, the lowering of her hands, the pale blue background with its soft cyan glow and the flat cel-shaded anime style are all carried over from <Video 1> unchanged. The cloth now carries 贤 on the left, the small solid pink heart in the middle and 狼 on the right, in the same dark teal, at the same size and in the same positions along the cloth.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the girl, her hair, her face, her clothing, her two raised arms and hands, the white cloth banner with its soft folds, the lift of the banner from chin height to above her head, the tying motion into a headband, the lowering of her hands, the pale blue background with its soft cyan glow and the flat cel-shaded anime style are all retained exactly as they are in <Video 1>.
+<Subject 2>: fully_preserved - the three marks stay in the same left-to-right order, at the same size, in the same positions along the cloth and in the same dark teal and pink colours in every frame where the cloth is visible, and the row reads 贤 ♥ 狼 from left to right in every frame.
+Everything else in the picture: fully_preserved - the framing, the camera, the timing, the motion, the background, the lighting and the style stay exactly as they are in <Video 1>.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pale blue background with a soft cyan glow behind her.
+[Shot 1] During 00:00.000-00:01.333, the camera holds a completely static medium close-up of the girl from the chest up. The camera does not pan, does not tilt, does not zoom and does not roll.
+The task is a change of the lettering on the white cloth banner, nothing more: take the picture of <Video 1> as it is and repaint only the marks on the cloth as <Subject 2>.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.292, both of her hands hold the cloth out at chin height and the banner hangs level across her face: the character 贤 sits on the left of the cloth, the small solid pink heart sits in the middle and the character 狼 sits on the right, and only her eyes and the top of her head show above the cloth.
+Then, during 00:00.292-00:00.667, she lifts the banner steadily upward with both hands: the cloth rises past her eyes and reaches the top of her head, her face comes fully into view, and the three marks 贤, the pink heart and 狼 stay in the same order on the cloth as it rises.
+Finally, during 00:00.667-00:01.333, the cloth settles around her head as a headband, both of her hands come down and rest at her sides, the three marks 贤, the pink heart and 狼 sit in a row across her forehead on the band, and her expression softens into a small calm smile.
+
+The lettering is written in a broad Japanese Mincho serif face: thick strokes with clear serif terminals and strong thick-to-thin contrast, painted flat on the white cloth. All three marks keep the same size and the same positions along the cloth, each one upright, clearly formed and easy to read, and the row reads 贤 ♥ 狼 from left to right for as long as the cloth is in the picture.
+The character on the left of the row is 贤, the mark in the middle is a small solid pink heart with no outline, and the character on the right of the row is 狼.
+Everything else stays exactly as it is in <Video 1>: the girl, her hair, her face, her clothing, her arms and hands, the white cloth with its soft folds and its shading, the pale blue background with its soft cyan glow, the framing, the timing and the motion.
+The scene is lit flat and evenly, and the pale blue background stays even and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background around RGB 250 250 250, two half-figures stand side by side, both cropped by the edges of the picture. On the left stands Holo, seen from the top of her head down to her chest with her head and shoulders in the lower half of the frame: long chestnut-brown hair falling past her shoulders on both sides, two fluffy wolf ears upright on top of her head, a pale pink blouse with a thick fluffy white fur collar and a deep red sash at her waist; she smiles with her mouth open and turns her face toward the right side of the frame. On the right stands a taller figure drawn as one single flat mid-grey silhouette around RGB 121 122 128, seen from the top of the picture down to his waist, with the very top of his head cut off by the upper edge of the frame so that the lower half of his face and his jaw are visible above his shoulders; his outline reads as a young man in an open jacket worn over a shirt, with a wide belt at his waist and his right hand resting at his hip, and behind them the pale pink block around RGB 240 176 176 covers about a quarter of the frame.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. Two half-figures stand side by side on the pure white background: Holo on the left, seen from the top of her head down to her chest with her head and shoulders in the lower half of the frame, smiling with her mouth open and her face turned toward the right side of the frame, and on the right a taller figure drawn as one single flat mid-grey silhouette with the top of his head cut off by the upper edge, his right hand resting at his hip. The pale pink block behind them covers about a quarter of the frame. Everything stays exactly as it is in <Video 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the pure white background, the two half-figures standing side by side, their positions and their crops at the picture edges, the pale pink block covering about a quarter of the frame, Holo's open-mouthed smile and turned face, and the silhouette figure's standing pose with his right hand at his hip are all retained exactly as in <Video 1>.
+Holo on the left: fully_preserved - the long chestnut-brown hair falling past her shoulders on both sides, the two fluffy wolf ears upright on top of her head, the pale pink blouse with its thick fluffy white fur collar and the deep red sash at her waist are all retained, and her head and shoulders stay in the lower half of the frame.
+The silhouette on the right: fully_preserved - it stays one single flat mid-grey tone around RGB 121 122 128 filling its whole inside evenly, the very top of his head stays cut off by the upper edge of the frame, and his right hand stays resting at his hip.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:08.000, the camera holds a static medium shot: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+On the left side of the frame Holo is seen from the top of her head down to her chest, with her head and shoulders sitting in the lower half of the frame. She smiles with her mouth open and turns her face toward the right side of the frame. Her long chestnut-brown hair falls past her shoulders on both sides, her two fluffy wolf ears stand upright on top of her head, the thick fluffy white fur collar sits around her neck as a soft even band, and the deep red sash is wrapped at her waist.
+On the right side of the frame the taller figure stands as one single flat mid-grey silhouette around RGB 121 122 128, filling its whole inside evenly with its lineart only at the outer contour. He is seen from the top of the picture down to his waist, the very top of his head is cut off by the upper edge of the frame so that the lower half of his face and his jaw are visible above his shoulders, and his right hand rests at his hip. His outline reads as a young man in an open jacket worn over a shirt, with a wide belt at his waist.
+Behind the two figures the pale pink block covers about a quarter of the frame as one flat even tone with a hard clean edge, and the block widens very slowly through the shot so it covers a little more of the frame by the last frames than at the start.
+The two figures hold their places the whole time: only Holo's small expression changes, her mouth opening a little wider and then settling into a soft smile, while the silhouette figure stays completely still with his right hand at his hip.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each strand of Holo's hair resolves as one crisp line with a fine pointed tip, each tuft of her fur collar reads as a separate soft shape, and the silhouette stays one unbroken flat fill.
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

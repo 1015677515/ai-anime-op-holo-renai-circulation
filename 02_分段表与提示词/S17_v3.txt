@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: an extreme close-up of Holo's head on a pale pink background covered with pale pink handwritten kana. The shot opens on the top of her head seen from slightly above and behind, then she lifts her head until her face comes into view, her mouth opening and closing in a singing rhythm, and it ends with her eyes closed in a small smile while her head tilts a little to one side.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair around RGB 180 131 87 that falls past her shoulders, two large fluffy wolf ears standing upright on top of her head with the inner surface a soft near-white, red-amber eyes around RGB 155 60 60, and pale skin around RGB 245 215 198 with a soft warm-pink blush on the cheeks. She wears a pale cream blouse around RGB 230 213 205 with a thick fluffy white fur collar around RGB 240 234 228 at her neck. Only her head, her hair, her two ears, her neck and the top of that fur collar appear in this shot.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. An extreme close-up of Holo's head on a pale pink background of pale pink handwritten kana, opening on the top of her head, then her face lifting into view, her mouth opening and closing in a singing rhythm, and finally her eyes closed in a small smile with her head tilted slightly to one side. Every element stays where it is in <Video 1> and keeps the same timing, and Holo's look matches <Picture 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the framing, the upward lift of the head, the timing of the mouth movement, the closed-eye smile at the end and the tilt of the head are retained exactly as in <Video 1>.
+<Subject 2>: fully_preserved - the chestnut-brown hair, the two large fluffy wolf ears, the red-amber eyes, the pale skin with its warm-pink blush and the fluffy white fur collar are all retained.
+The pale pink background: fully_preserved - it stays the same pale pink tone around RGB 251 229 220 with the same pale pink handwritten kana drifting across it.
+The motion and timing of <Video 1>: fully_preserved - the head lift, the singing mouth, the closing of the eyes and the head tilt follow <Video 1> frame for frame.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale pink background covered with pale pink handwritten kana.
+Every area of colour is one flat even tone with a single hard-edged shadow tone beside it, drawn with clean vector-like fills: each fill stays one solid even block, each shadow stays one flat tone with a hard clean edge, and the outlines stay thin and even like the source video.
+[Shot 1] During 00:00.000-00:01.708, the camera holds a static extreme close-up: the framing, the angle, the scale and the horizon stay fixed from the first frame to the last.
+The shot progresses in four stages inside this single fixed framing.
+First, during 00:00.000-00:00.167, the frame is filled by the top of <Subject 2>'s head seen from slightly above and behind: the rounded crown of her chestnut-brown hair sits across the lower half of the frame, the hair falls away to both sides in flat colour blocks with clean separated strands, and her two fluffy wolf ears stand upright from the crown with their inner surface in soft near-white, while the pale pink background with its handwritten kana fills the upper half.
+Then, during 00:00.167-00:00.417, she lifts and turns her head: the crown rolls away toward the bottom of the frame and her face rises into view, her fringe sliding down over her forehead in separate flat locks, both red-amber eyes opening, and the fluffy white fur collar of her blouse coming into view under her chin.
+Then, during 00:00.417-00:00.958, her face fills the frame facing the camera: her mouth opens and closes in a singing rhythm, the pale pink inner lip clearly readable, both red-amber eyes looking toward the viewer, her cheeks carrying a soft warm-pink blush drawn as a few even hatching lines, and the strands of her chestnut-brown hair hanging in flat colour blocks on both sides of her face while her two fluffy wolf ears stay upright at the top of the frame.
+Finally, during 00:00.958-00:01.708, she closes her eyes into two curved lines and smiles a small closed-mouth smile, her head tilts slightly to one side, the warm-pink blush stays on both cheeks, and she holds that smile until the very last frame.
+
+Her appearance stays clearly readable the whole time: the chestnut-brown hair is drawn in flat colour blocks with clean separated strands, the two large fluffy wolf ears stand upright on top of her head with the inner surface near-white, the eyes are red-amber, and the thick fluffy white fur collar sits as a soft even band around her neck.
+The background is a plain pale pink around RGB 251 229 220 covered with pale pink handwritten kana, held at a single even tone, and it keeps the same tone and the same density of kana in every frame.
+Everything else is carried over from <Video 1> unchanged. Only the fine surface detail is redrawn: each hair strand resolves as one crisp line, each fur tuft on the ears reads as a separate soft shape, and each area of colour stays one flat even fill.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

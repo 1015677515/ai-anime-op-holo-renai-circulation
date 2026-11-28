@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale pink background a figure runs through the frame in a forward-leaning sprint, drawn in one flat pale mint green palette; the long garment behind the back keeps swinging out and settling as the legs cycle steadily, and soft pale orange brush strokes drift slowly behind the figure.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>. She is a girl with long straight hair that reaches her waist, two large fluffy wolf ears standing upright on top of her head, and a large fluffy wolf tail. She wears a pale pink blouse with a thick fluffy white fur collar around her neck, a deep red sash tied in a large bow on her left hip, a long dark brown skirt that reaches her ankles, and brown ankle boots. In this shot her whole outfit keeps exactly that shape and every piece of it is repainted in the one flat pale mint green palette: the blouse is the palest mint, the thick fluffy fur collar is the lightest near-white mint, the sash bow on her left hip is the deepest green, the long skirt that reaches her ankles is the mid mint green, and her ankle boots are the deepest green.
+<Picture 2> is the first frame of [Shot 1], fixing the framing and the position: <Subject 2> is already caught mid-run leaning forward, her long mid green skirt flying out behind her back, her long hair streaming behind her head and her two fluffy wolf ears upright on top of her head, over a pale pink background. In the target video this figure is <Subject 2>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. The running figure is replaced by <Subject 2>, drawn in the same flat pale mint green silhouette palette as the original. The forward-leaning sprint, the steady cycling of the legs, the swing of the long skirt behind her back and the drift of the soft pale orange brush strokes are carried over from <Video 1> unchanged.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the forward-leaning sprint, the steady cycling of the legs, the swing of the long garment behind the back and the pale pink background with its drifting soft pale orange brush strokes are retained; the original character's identity and costume are not.
+<Subject 2>: fully_preserved - the long waist-length hair, the two large fluffy wolf ears standing upright on top of her head, the large fluffy wolf tail, the pale pink blouse with its thick fluffy white fur collar, the deep red sash tied in a large bow on her left hip, the long dark brown skirt reaching her ankles and the brown ankle boots are all retained in shape, and every one of them is repainted inside the one flat pale mint green palette.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject position, subject size and background.
+The pale pink background and the soft pale orange brush strokes: fully_preserved in the same pale pink tone around RGB 251 226 229 with the same soft pale orange shapes behind the figure.
+The single flat palette: fully_preserved - every part of <Subject 2> is painted in the same pale mint green family, with the deepest green reserved for the lines, the sash bow and the boots and the lightest near-white reserved for the fluffy fur collar.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale pink background.
+[Shot 1] During 00:00.000-00:02.083, the camera holds a static shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with <Subject 2> already leaning forward mid-run, her skirt flying behind her back and her ears upright on top of her head, over the pale pink background.
+The whole picture is drawn in one narrow palette: the lines are a deep grey-green around RGB 111 147 143, the mid tone is a pale mint green around RGB 147 192 185, the light tone is a paler mint around RGB 176 222 219 and the lightest areas are almost white around RGB 226 251 247, all of them set against the pale pink background around RGB 251 226 229.
+
+The shot progresses in three stages.
+First, during 00:00.000-00:00.667, she keeps the same forward lean and the same place in the frame: her chest stays low, her head stays down and turned away, one arm stays bent in front of her chest and the other reaches back, the thick fluffy near-white fur collar stays bunched around her neck and the deep green sash bow rides on her left hip, while her legs cycle steadily under the long skirt.
+Then, during 00:00.667-00:01.417, the long mid green skirt whips out wider behind her back and then settles back, opening into a broad bell shape with soft folds in the flat shading, her long hair streams further out behind her head and lifts at the tips, and her two fluffy wolf ears tip slightly with the rhythm while her fluffy tail swings out behind her.
+Finally, during 00:01.417-00:02.083, the skirt settles into a wide smooth curve that trails behind her back, the hair and the tail keep swaying with the same rhythm, the soft pale orange brush shapes drift slowly behind her, and she keeps the same forward lean and the same place in the frame until the last frame.
+
+Her costume stays clearly readable the whole time: the thick fluffy fur collar sits around her neck in a soft even band, the deep green sash bow sits on her left hip tied as a large bow with its ends hanging down, the long skirt reaches her ankle boots and opens into a wide bell as she runs, and the two large fluffy wolf ears stand upright on top of her head with their tips catching the pale mint light.
+She keeps the same size and the same position in the frame from the first frame to the last, and only her limbs and the fabric of her skirt and hair move.
+The scene is lit flat and evenly, and the pale pink background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

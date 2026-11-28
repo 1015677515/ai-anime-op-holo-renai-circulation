@@ -1,0 +1,25 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a plain white background a girl sits at a pale yellow desk writing on a sheet of paper, with a pink desk lamp, a cup of pink pens and a small stack of colourful books on the desk beside her, and a window with pale pink curtains and a pale blue sky stands to the right of the desk; through the shot wide flat bands of pale blue, pale pink and pale mint green drift slowly across the picture from the right side to the left side.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, and two fluffy wolf ears on top of her head. She wears a pale pink blouse with a fluffy white fur collar. She sits leaning slightly forward over the desk with her head bowed toward the paper.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl sitting at the desk is replaced by <Subject 2>. The pale yellow desk, the pink desk lamp, the cup of pink pens, the small stack of colourful books, the window with pale pink curtains and pale blue sky, the plain white background and the slowly drifting wide colour bands are all carried over from <Video 1> unchanged. The camera holds a static distant wide shot for the whole segment.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the static distant wide framing, the seated posture over the desk, the writing motion of her hand, the pale yellow desk, the pink desk lamp, the cup of pink pens, the stack of colourful books, the curtained window and the drifting pale blue, pale pink and pale mint green bands are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - the long straight chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar and the clearly readable seated silhouette are retained.
+The plain white background and the drifting colour bands: fully_preserved - the background stays plain white and the wide flat bands of pale blue, pale pink and pale mint green keep drifting slowly from the right side of the picture toward the left side at the same even pace.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a plain white background.
+[Shot 1] During 00:00.000-00:03.708, the camera holds a completely static distant wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole segment.
+<Subject 2> sits behind the pale yellow desk at the left of the frame, leaning slightly forward with her head bowed over a sheet of paper, and her right hand moves in small even strokes as she writes. Her chestnut-brown hair falls forward over her shoulders, her two fluffy wolf ears sit on top of her head, and her whole seated figure is small in the frame against the white background.
+On the desk beside her, the pink desk lamp leans over from the left, the cup of pink pens stands in front of it and the small stack of colourful books sits at her right. The window with pale pink curtains and a pale blue sky with soft white clouds stands to the right of the desk, and a flat pink horizontal band crosses the lower part of the picture behind the desk.
+Wide flat bands drift slowly across the picture through the whole segment, drawn as broad solid rectangles with hard clean edges: a pale blue vertical band, a pale pink horizontal band and a pale mint green vertical band, each one sliding steadily from the right side of the frame toward the left side at an even pace, passing behind the desk and the window as they go, and each band keeps its flat even colour and its crisp edge the whole time it is in the picture.
+Her long straight chestnut-brown hair is drawn in flat colour blocks with clean separated strands, and her seated silhouette stays clearly readable against the white background in every frame.
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

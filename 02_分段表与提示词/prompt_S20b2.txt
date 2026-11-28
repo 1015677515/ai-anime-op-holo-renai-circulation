@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background, two small full-body figures stand side by side, and a pale pink cross of two thick bands slides out of the frame behind them. On the left stands a small girl with long chestnut-brown hair and two fluffy wolf ears on top of her head, in a pale pink blouse with a fluffy white fur collar, a deep red sash bow on her left hip and a long dark brown skirt. On the right stands a taller figure drawn as one flat deep greyish-brown silhouette. The pink cross starts as two thick bands meeting near the left and lower part of the frame, then the vertical band slides leftward out of the left edge while the horizontal band slides downward out of the bottom edge, so the cross leaves the frame band by band.
+<Subject 2> is Kraft Lawrence, whose appearance comes from <Picture 1>: he is drawn as one single flat deep greyish-brown silhouette around RGB 181 163 161, with no interior colour at all. His outline reads as a tall young man with short hair, a short beard along his jaw, a jacket open over a buttoned vest, straight trousers and boots. His whole body is one unbroken flat tone from the top of his head to the soles of his boots, and only the soft edge shapes of his hair, his jaw, his shoulders, his jacket, his vest, his legs and his boots are readable.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The two figures are carried over from <Video 1> unchanged: the small girl with her chestnut-brown hair, her wolf ears, her pale pink blouse, her white fur collar, her deep red sash bow and her long dark brown skirt on the left, and the tall single flat deep greyish-brown silhouette of <Subject 2> on the right. The pale pink cross slides out of the frame band by band behind them: the vertical band slides leftward past the left edge while the horizontal band slides downward past the bottom edge, until the frame is left pure white with only the two figures in it.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the pure white background, the two small figures standing side by side, their still poses, and the departure of the pale pink cross from the frame are retained; the exact interior detail of the two figures is not, because they are redrawn as <Subject 2> and as the girl described here.
+The tall silhouette on the right: fully_preserved - <Subject 2> keeps the single flat deep greyish-brown tone around RGB 181 163 161, the short hair, the short beard along his jaw, the jacket open over a buttoned vest, the straight trousers and the boots, as an outline only, at the same height and in the same place in the frame.
+The small girl on the left: fully_preserved - she keeps the pale pink blouse, the fluffy white fur collar, the deep red sash bow on her left hip, the long dark brown skirt, the long chestnut-brown hair and the two fluffy wolf ears, at the same size and in the same place in the frame.
+The pale pink cross: fully_preserved - it stays one flat pale pink tone with clean straight edges and square corners, and it leaves the frame band by band: the vertical band slides leftward past the left edge and the horizontal band slides downward past the bottom edge, never changing thickness or colour as it goes.
+The pure white background: fully_preserved - it stays pure white around RGB 249 249 250 from edge to edge in every frame, and by the last frame it is clean pure white behind the two figures from edge to edge.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background.
+[Shot 1] During 00:00.000-00:03.042, the camera holds a static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The first frame matches <Video 1> exactly: the two figures stand in the same places, and the pale pink cross of two thick bands sits behind them with the horizontal band across the lower half of the frame and the vertical band near the left third of the frame.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:01.125, the vertical band slides steadily leftward and the horizontal band slides steadily downward at the same time, both keeping their thickness and their flat pale pink tone, while the two figures stay completely still.
+Then, during 00:01.125-00:01.750, the vertical band passes out of the left edge of the frame and disappears, and the horizontal band keeps sliding downward until it sits near the bottom edge of the frame.
+Finally, during 00:01.750-00:03.042, the horizontal band slides down past the bottom edge and leaves the frame, so the last frame is clean pure white with only the two figures standing in it.
+
+Both figures stay completely still for the whole shot: they do not walk, do not turn, do not gesture and do not change their size or their place in the frame; only the pale pink bands slide and leave.
+The tall silhouette on the right stays one single flat deep greyish-brown tone for the whole shot: his head, his hair, his face, his beard, his jacket, his vest, his hands, his trousers and his boots are all the same one flat colour around RGB 181 163 161, and no second colour appears anywhere on him.
+The small girl on the left stays exactly as she is in the first frame: her chestnut-brown hair, her wolf ears, her pale pink blouse, her white fur collar, her deep red sash bow and her long dark brown skirt all stay the same, at the same size and in the same place.
+The pale pink bands are drawn in one flat pale pink tone with clean straight edges and square corners, and they stay exactly horizontal and vertical as they slide out.
+The background is pure white around RGB 249 249 250 and stays clean and even from edge to edge in every single frame.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

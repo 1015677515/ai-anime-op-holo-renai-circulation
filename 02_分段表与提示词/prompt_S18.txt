@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale yellow-green background covered with pale blue handwritten kana, the shot is a close-up of a pair of legs only, framed from the hip down so the upper body is out of frame: dark blue trousers with a pale cream turned-back cuff above brown shoes with pale green soles, and a soft pale pink shadow of the legs on the ground behind them. The legs start close together, one leg swings up and out so its sole faces the camera, the legs open wide toward the camera and then close again into a walking stance.
+<Subject 2> is Holo. Only her lower body appears in this shot, from her hip down to her boots: she wears a long dark charcoal skirt with a black fur trim at the hem that stops above her knees, and below the hem her bare lower legs show clearly from just under the knee down to her ankles, wrapped from the ankle up over the calf in loose brown cloth bindings, and she wears black ankle boots. Her legs are pale skin.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The legs in the source video are replaced by those of <Subject 2>: on the same pale yellow-green background with its pale blue handwritten kana, a pair of pale legs wrapped in brown cloth bindings with black ankle boots, under the hem of a long dark charcoal skirt with black fur trim that stops above the knees so her bare lower legs stay visible. Everything else is carried over from <Video 1> unchanged: the framing from the hip down, the soft pale pink shadow on the ground, and the whole motion of the legs — starting close together, one leg swinging up and out with its sole toward the camera, the legs opening wide toward the camera and closing again into a walking stance.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing from the hip down, the leg motion, the opening and closing of the legs, the pale yellow-green background with its pale blue kana and the soft pale pink shadow on the ground are retained; the original dark blue trousers, the cream turned-back cuffs and the brown shoes are not.
+<Subject 2>: fully_preserved - the long dark charcoal skirt with its black fur trim, the bare pale lower legs, the brown cloth bindings wrapped over the calf and the black ankle boots are all retained.
+The bare lower legs: fully_preserved - her lower legs stay uncovered from just below the knee down to the ankles for the whole shot, with only the brown cloth bindings wrapped over the calf, so the pale skin of the shins is visible in every frame.
+The pale yellow-green background: fully_preserved - it stays the same pale yellow-green tone around RGB 253 250 207 with the same pale blue handwritten kana drifting across it.
+The soft pale pink shadow: fully_preserved - it stays on the ground behind the legs and moves with them.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale yellow-green background covered with pale blue handwritten kana.
+[Shot 1] During 00:00.000-00:00.833, the camera holds a static close-up from the hip down. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot progresses in four stages inside this single fixed framing.
+First, during 00:00.000-00:00.208, the two legs stand close together at the centre-left of the frame, seen from the front: the hem of the long dark charcoal skirt with its black fur trim hangs across the upper part of the frame and stops above her knees, so both bare lower legs are uncovered from just below the knee down to the ankles, the loose brown cloth bindings are wrapped over each calf, and the black ankle boots rest on the ground with the pale pink shadow spreading behind them.
+Then, during 00:00.208-00:00.458, one leg swings up and out to the left of the frame so the sole of its black boot turns toward the camera, and the bare lower leg of that leg is fully visible in the air from the knee down, with the brown cloth bindings catching the light and the pale skin of the shin clearly uncovered.
+Then, during 00:00.458-00:00.708, both legs open wide toward the camera: the skirt hem lifts a little with the movement but still stops above the knees, both bare lower legs stay uncovered in full from just below the knee down to the ankles, the brown cloth bindings on both calves are clearly readable, and the two black ankle boots separate toward the left and right edges of the frame.
+Finally, during 00:00.708-00:00.833, the legs close again into a walking stance and settle: one boot steps forward and the other stays behind, the bare lower legs and the brown bindings stay uncovered and clearly readable until the last frame, and the pale pink shadow on the ground settles with them.
+
+Her lower body stays clearly readable the whole time: the long dark charcoal skirt with its black fur trim hangs above the knees so the bare lower legs are never covered, the pale skin of the shins is drawn in flat even colour with a single hard shadow tone, the brown cloth bindings are wrapped in soft even bands over each calf with a small folded cuff at the top, and the black ankle boots have a clean solid silhouette.
+Only the legs and the skirt hem appear in the frame; the rest of her body stays above the upper edge of the picture.
+Every other element of the picture is carried over from <Video 1> unchanged. Do not add anything, do not remove anything and do not re-arrange anything. Only the legs are new.
+The scene is lit flat and evenly, and the pale yellow-green background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

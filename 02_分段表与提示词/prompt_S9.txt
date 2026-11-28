@@ -1,0 +1,33 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a plain pure white background a girl in a pink jacket and blue jeans walks on the spot, seen from behind; at the right side of the frame a young man also walks on the spot, seen from the front; a wide pale yellow bar and several thin pastel oval lines lie in the background.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, two fluffy wolf ears on top of her head, and a large fluffy brown wolf tail. She wears a beige travel cape with a hood, dark blue sleeves underneath, a brown leather belt with a small red pouch on her left hip, a long dark brown skirt, and brown leather boots.
+<Subject 3> is the young man on the right, whose appearance comes from <Picture 2>: short tousled pale hair, a plain short-sleeved shirt with a turned collar and a chest pocket, straight trousers and flat shoes. His whole figure is drawn as a flat pale grey-green underdrawing in muted tones, with simple clean lineart, soft even shading and a clearly readable face and body: the eyes, the brows, the nose, the mouth, the collar, the chest pocket and the front placket are all easy to make out, and the silhouette reads at a glance.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2> and is still seen from behind, walking on the spot on the pure white background; the young man on the right is replaced by <Subject 3> and also walks on the spot in the same place, facing the camera. The pale yellow bar, the thin pastel oval lines and the plain white background are carried over from <Video 1> unchanged.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing, the spot where each figure moves, the walking gait of both figures, the wide pale yellow bar and the thin pastel oval lines are retained; the original character appearances are not.
+<Subject 2>: fully_preserved - the two fluffy wolf ears, the large fluffy brown wolf tail, the long chestnut-brown hair, the beige travel cape, the small red pouch on her left hip and the brown boots are retained.
+<Subject 3>: fully_preserved - the short tousled pale hair, the short-sleeved shirt with a turned collar and a chest pocket, the straight trousers, the readable face and the flat pale grey-green underdrawing style are retained.
+The plain white background of <Video 1>: fully_preserved as plain blank white.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a plain pure white background.
+[Shot 1] During 00:00.000-00:03.042, the camera holds a completely static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot.
+
+Both figures walk on the spot the whole time, each in its own place, neither of them travelling across the frame.
+
+<Subject 2> is seen from behind for the whole shot. Her two fluffy wolf ears swivel slightly at the top of her head, her long chestnut-brown hair sways and lifts with each step, her large fluffy brown wolf tail swings slowly from side to side behind her, and the hem of her long dark brown skirt swings gently as her legs take small alternating steps. The beige travel cape with its hood hangs down her back and shifts slightly with her shoulders, the brown leather belt stays around her waist with the small red pouch on her left hip, and her brown leather boots step forward one after the other on the white floor.
+
+<Subject 3> stands on the right side of the frame facing the camera and walks on the spot without leaving that spot: his legs take small alternating steps one after the other, his flat shoes lift and set down again on the white floor, his shoulders and arms sway a little with the rhythm, and both hands stay in his pockets. His upper body keeps the same size and the same place from the first frame to the last. His whole figure stays a flat pale grey-green underdrawing with soft even tones and simple clean lineart: short tousled pale hair, a plain short-sleeved shirt with a turned collar, a chest pocket and a vertical front placket, and straight trousers, with his eyes, brows, nose and mouth clearly readable.
+
+The background stays pure white and clean in every single frame. A wide pale yellow bar lies behind the figures: at the start of the shot it runs as a horizontal band across the lower half of the frame, then it swings up and narrows into a diagonal band, and by the end of the shot it has become a broad upright vertical band standing on the right side behind the young man, and then it leaves the frame. Several thin pastel oval lines lie on the white floor around the figures' feet and they drift slowly, keeping their thin even line weight.
+
+The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

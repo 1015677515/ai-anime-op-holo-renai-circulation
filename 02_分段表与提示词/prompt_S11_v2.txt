@@ -1,0 +1,33 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pure white background covered with pale pink handwritten kana, a girl with pale green hair in a coral-pink jacket with a large white collar and round buttons travels steadily upward through the frame, so the shot opens on the very top of her head at the lower edge of the picture and closes on an upper-body close-up with the top of her head above the top edge of the frame; her left hand lifts to her chin and then rests at her collar.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+<Picture 2> is the first frame of [Shot 1], fixing the framing and the position: only the crown of the head is inside the picture at the first frame, appearing at the lower edge over a pure white background covered with pale pink handwritten kana. In the target video that head belongs to <Subject 2>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. The girl in the source video is replaced by <Subject 2>, and <Subject 2> travels steadily upward through the frame in exactly the same way: her crown enters at the lower edge, her face and then her upper body come into view, and by the last frame the top of her head sits above the top edge of the frame while her left hand rests at her collar. The pure white background and the pale pink handwritten kana scattered across it are carried over from <Video 1> unchanged.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the upward travel of the figure, the entrance of the crown at the lower edge of the frame, the arrival of the upper-body close-up and the lift of the left hand to the chin and collar are retained; the original girl's appearance is not.
+<Subject 2>: fully_preserved - the long straight chestnut-brown hair, the red-amber eyes, the pale pink blouse with its fluffy white fur collar, the deep red sash tied in a large bow on her left hip, the long dark brown skirt and the brown ankle boots are retained.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject position, subject size and background.
+The pale pink handwritten kana of <Video 1>: fully_preserved - the kana stay scattered across the white background in the same places, at the same density and in the same soft pale pink tone as in <Video 1>.
+The pure white background of <Video 1>: fully_preserved as plain blank white behind the kana.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background covered with pale pink handwritten kana.
+[Shot 1] During 00:00.000-00:02.042, the camera holds a completely static shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with only the crown of <Subject 2>'s head inside the picture at the lower edge of the frame, standing out against a pure white background that is scattered with pale pink handwritten kana.
+
+The shot progresses in three stages inside this single continuous upward travel.
+First, during 00:00.000-00:00.333, only the top of <Subject 2>'s head is inside the picture: a small rounded crown of chestnut-brown hair rises up from the lower edge of the frame, and the crown grows quickly as it travels upward while the pale pink kana stay scattered across the empty white area around it.
+Then, during 00:00.333-00:01.083, her face and shoulders arrive: her eyes open and her mouth curves into a small smile, then her gaze turns down to the side; her left hand lifts from below the frame to her chin and to the white fur collar of her pale pink blouse; the white fur collar and the deep red sash stay clearly readable near the lower edge of the picture, and the pale pink kana remain visible on both sides of her head.
+Finally, during 00:01.083-00:02.042, her eyelids half close and her head tips slightly down while her left hand stays at her collar, and she keeps travelling upward until the top of her head passes above the top edge of the frame, so her forehead and hairline sit inside the upper part of the picture and her face fills the upper middle of the frame; the pale pink kana stay scattered across the white area on both sides of her hair until the last frame.
+
+The pale pink handwritten kana are soft, light and clearly letter-shaped, drawn as loose handwritten characters in a pale pink tone, and they stay in the same loose scattered arrangement at the same density as in <Video 1> from the first frame to the last.
+The whole picture is drawn in flat cel shading with solid blocks of colour: there are no gradients, no soft airbrushed shading and no glossy highlights, and every shadow is a single flat tone with a hard clean edge.
+Her long straight chestnut-brown hair falls on both sides of her face and sways softly as she travels, drawn in flat colour blocks with clean separated strands; her two fluffy wolf ears sit on top of her head and are partly above the top edge of the frame, and her eyes are red-amber.
+The scene is lit flat and evenly. Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

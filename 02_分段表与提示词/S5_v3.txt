@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing an extreme low-angle close-up on a pure white background covered with pink handwritten kana: the sole of a plush-styled shoe fills the right side of the frame, connected to a bare lower leg and a pale sleeve cuff, while the camera swings sideways around it and a pale-green plush toy drifts into the background.
+<Subject 2> is Holo. Only one lower leg, its foot and the hem of her clothing appear in this shot. On her foot and lower leg she wears loose brown knitted stockings with a soft folded cuff, and no shoes.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The foot and lower leg in the source video are replaced by those of <Subject 2>, who wears loose brown knitted stockings instead of shoes, seen from an extreme low angle while the camera swings sideways around the sole.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background of pink handwritten kana.
+[Shot 1] During 00:00.000-00:00.667, the camera sits almost on the floor and looks steeply upward, so the shot is an extreme low-angle close-up. The camera holds its tilt, holds its zoom and holds its roll; the only camera motion is a wide sideways swing to the left, so the sole of the foot travels from the right side of the frame toward the centre while the background slides the other way.
+The shot progresses in three stages inside this single framing:
+First, the right side of the frame is filled by the large rounded sole of <Subject 2>'s foot seen from directly below, drawn with a soft plush-like surface in pale yellow with scattered brown oval spots, and above it a short stretch of her bare ankle in a single flat skin tone.
+Then the camera swings further left and the sole turns into a wider oval as it comes closer to the camera; the soft folded cuff of her loose brown knitted stocking comes into view just above the ankle, showing gentle knitted folds in flat cel-shaded colour blocks, with no shoe on the foot at any point.
+Finally the camera settles as the oval sole reaches the centre-right of the frame; the brown knitted stocking and the pale ankle stay clearly readable, a square pale-green plush toy sits in the background behind the leg, and the dark blue hem of her skirt hangs at the lower left corner.
+Throughout the whole shot only the camera's sideways swing changes what is visible; the leg itself holds its position, holds its pose, the knitted folds stay soft and flat, and every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

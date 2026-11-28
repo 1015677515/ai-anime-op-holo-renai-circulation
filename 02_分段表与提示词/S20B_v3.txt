@@ -1,0 +1,54 @@
+subject_definitions:
+<Video 1> is the current clip, which ALREADY shows the target characters in place: on a pure white background around RGB 249 249 250, Holo stands on the left as a small full-body figure and the flat grey-brown young man stands on the right, while a pale pink cross of two thick bands travels across the frame behind them. Holo keeps her hands folded in front of her waist and sways slowly from one leg to the other without lifting her feet. The young man walks slowly on the spot for the whole shot: his knees lift one after the other, each boot leaves the ground and comes back down on the same spot, and his shoulders and arms sway with the steps.
+<Picture 1> only confirms Holo's face, her hair, her wolf ears, her outfit colours and her proportions.
+<Picture 2> only confirms the young man's hair, his short-sleeved shirt with its chest pocket and notched hem, his trousers and above all the exact shape of his two boots.
+<Subject 1> is Holo on the left: long straight chestnut-brown hair falling past her waist, red-amber eyes, two fluffy wolf ears upright on top of her head, a pale pink blouse with a thick fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt reaching her ankles, brown ankle boots with a soft cream cuff at the top and a fluffy brown wolf tail hanging behind her. Her hands stay folded together in front of her waist.
+<Subject 2> is the tall young man on the right: one single flat deep greyish-brown tone around RGB 181 163 161 filling his whole inside evenly, whose outline reads as a tall young man with short pale hair and a soft fringe, a short-sleeved buttoned shirt with a small chest pocket and a notched hem hanging loose over straight trousers. At each foot he wears one plain solid dark boot exactly as in <Picture 2>: a rounded closed toe, a thick flat sole, a straight ankle cuff and a smooth clean surface with a single simple seam line, both boots identical in size and shape and both drawn as one unbroken dark form that encloses the whole foot.
+
+summary:
+[video editing + reference generation] The clip already contains both characters. Refine it in place and fix one defect. Keep every shape, colour, screen position, screen size, camera drift and every gesture exactly as they are in <Video 1>, and keep both figures drawn whole with clean outlines. Holo keeps her hands folded in front of her waist and keeps swaying slowly from one leg to the other. The young man keeps walking slowly on the spot, and his two boots are redrawn correctly as clean solid dark boots following <Picture 2>.
+
+retention_analysis:
+<Video 1>: fully_preserved - the composition, the rightward drift, the slight enlargement, the sway of the left figure, the walking of the right figure, the whole travel of the pale pink cross, the white background tone and all existing shapes stay exactly as in <Video 1>.
+<Subject 1>: fully_preserved - the long chestnut-brown hair, the red-amber eyes, the two fluffy wolf ears, the pale pink blouse with its fluffy white fur collar, the deep red sash bow on the left hip, the long dark brown skirt, the brown ankle boots with their cream cuff and the fluffy brown wolf tail are retained.
+<Subject 2>: fully_preserved - the single flat deep greyish-brown tone around RGB 181 163 161, the short pale hair with its soft fringe, the short-sleeved buttoned shirt with its chest pocket and notched hem, and the straight trousers are retained as one flat tone with an outline.
+The young man's two boots: fully_preserved - every frame shows two intact closed dark boots, each one a rounded toe with a thick flat sole and a straight ankle cuff, both the same size and the same shape, the surface smooth and even in one solid dark tone, the outline continuous from the ankle down around the toe and back along the sole.
+The young man walking on the spot: fully_preserved - he walks slowly for the whole shot, his knees lift one after the other at about one step every half second, each boot leaves the ground a little and settles back down on the same spot, and his shoulders and arms sway gently with the steps.
+Holo's slow sway: fully_preserved - her hands stay folded in front of her waist, her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, and her boots stay planted on the same spot.
+The rightward drift and enlargement: fully_preserved - the pair keeps travelling toward the right side of the frame and keeps growing a little larger from the first frame to the last.
+The pale pink cross: fully_preserved - the cross keeps its own travel and stays in the same places at the same moments as in <Video 1>.
+The white background: fully_preserved - one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard edges, thin uniform lineart and crisp silhouettes, on a pure white background around RGB 249 249 250. This is a cleanup pass on footage that already exists, keeping the same single scene.
+
+[Shot 1] During 00:00.000-00:06.250, one continuous shot. The framing keeps the same wide shot and the same slow rightward drift as <Video 1>, so both figures keep growing slightly larger and keep sitting a little further right as the shot runs.
+
+Holo stays on the left as a small full-body figure facing the camera with her long chestnut-brown hair falling past her waist, two fluffy wolf ears upright on top of her head, the pale pink blouse with its thick fluffy white fur collar around her neck, the deep red sash tied in a large bow on her left hip, the long dark brown skirt reaching her ankles, brown ankle boots with a soft cream cuff at the top and her fluffy brown wolf tail hanging behind her. Her hands stay folded together in front of her waist. Her weight shifts gently from one leg to the other, her knees ease apart and together about once a second, her boots stay planted on the same spot, her long skirt and her wolf tail sway a little with each shift, and her hair lifts slightly.
+
+The young man stays on the right as a taller full-body figure facing the camera, rendered as one continuous flat deep greyish-brown tone around RGB 181 163 161 across his whole body, his inside one even flat colour throughout, his outline reading as a young man with short pale hair and a soft fringe, a short-sleeved buttoned shirt with a small chest pocket and a notched hem hanging loose over straight trousers.
+
+The young man's feet are the one thing that must be drawn cleanly in every single frame. Each foot ends in one plain solid dark boot: a rounded closed toe that wraps smoothly over the front of the foot, a thick flat sole running straight from heel to toe, and a straight ankle cuff where the trouser leg meets the boot. The boot surface is one smooth even dark tone with a single simple seam line, both boots are exactly the same size and the same shape, and each boot is one unbroken closed dark form that encloses the whole foot from the ankle down. Both boots stay in this same clean shape at the first frame, in the middle, at the last frame, and in every frame while the feet move.
+
+The young man walks slowly on the spot for the whole shot in one steady unhurried rhythm: his knees lift one after the other at about one step every half second, his boots leave the ground a little and come back down on the same spot, his trousers break and fold slightly at the ankle with each step, and his shoulders and his arms sway gently in time with the steps.
+
+The pale pink cross keeps the same travel as <Video 1>.
+First, during 00:00.000-00:01.250, both figures stand on the plain white background while the narrow horizontal band sits partway across the upper area of the frame.
+Then, during 00:01.250-00:02.250, the horizontal band thickens while the vertical band rises from the bottom edge, and the two meet into one cross on the right side of the frame.
+Then, during 00:02.250-00:04.500, the cross travels steadily toward the left while the horizontal band keeps thickening.
+Then, during 00:04.500-00:06.250, the cross passes out of the picture on the left and the remaining horizontal band slides down and thins into one line low in the frame.
+
+Both bands are one flat even pale pink with hard clean edges and square corners, and they stay exactly horizontal and vertical.
+The white background stays one perfectly even flat tone around RGB 249 249 250 from edge to edge in every frame, with the same soft brightness across the whole picture and identical from frame to frame. Every horizontal row of the background carries the same tone as every other row, so the white reads as one continuous even surface from the top of the frame to the bottom.
+
+Redraw the existing footage at higher fidelity. Each strand of Holo's hair resolves as one crisp line, each tuft of her fur collar and of her wolf tail reads as a separate soft shape, each fold of her skirt keeps one flat tone with a hard clean edge, and every line of the young man's outline, of his fringe, his short-sleeved shirt, its chest pocket, its notched hem and his trousers resolves as one crisp line. Every contour of both boots is a closed clean curve with one crisp edge, the sole line unbroken and the toe rounded, so each boot reads as a finished shoe rather than an open shape.
+Holo reads clearly even though she is small in the frame: her wolf ears, her tail, her red-amber eyes and the deep red sash bow stay readable at this size, and she keeps the same level of finish as the young man beside her.
+The young man reads clearly even though he is small in the frame, and he keeps the same muted grey-brown tone as one continuous flat fill across his whole body.
+Produce the entire composition as one video; each figure stays drawn whole inside the frame and the background stays one continuous surface behind them.
+Every silhouette edge stays sharp and clean: each contour resolves as one crisp line with a sharp boundary, and every frame reads as a single clean instant with sharp outlines.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

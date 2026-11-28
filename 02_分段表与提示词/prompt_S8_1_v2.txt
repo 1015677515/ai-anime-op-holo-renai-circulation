@@ -1,0 +1,34 @@
+# S8-1 v2 — 修左侧竖排假名污染
+# 改动（相对原版）：
+#   ① <Subject 1> 删掉"布满粉色手写假名"的表述
+#   ② detailed_description 删掉同一表述
+#   ③ 新增 S8-4d 验证过的压制句：用"淡到不成字"来压，绝不点出那类元素的名字
+# 参数：f232-f321 / 90 帧 / length 90 / 零填充 / 无锚点（接 S7 硬切）
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing on a pure white background with pale yellow horizontal bars a low-angle close-up that begins on a girl's walking legs in blue jeans, white socks and orange slippers, with thin pastel arc lines drifting across the background, while the camera pulls back and tilts up continuously so that her body and then her upper figure come into view as she walks.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2>: the shot opens on an extreme close-up of her walking legs below a long dark brown skirt and brown ankle boots, and the camera pulls back and tilts up steadily so that her waist, then her torso come into view as she keeps walking.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the framing, the continuous pull-back, the upward tilt, the steady walking gait and the pastel background bars and arcs are retained; the original character's appearance is not.
+<Subject 2>: fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+The plain white background of <Video 1>: fully_preserved as plain blank white.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes, a pure white background with pale yellow horizontal bars and thin pastel arc lines.
+[Shot 1] During 00:00.000-00:03.750, the camera starts at an extreme low angle very close to <Subject 2>'s feet and pulls back steadily and continuously for the whole shot while tilting slowly upward, so the framing widens from her feet to her torso. The camera does not pan, does not roll, does not zoom in and never stops moving.
+
+The white background is almost completely plain: any faint marking on it is so light that it does not read as text at all, and the background stays blank white behind the figure. The scene is lit flat and evenly, and the white background stays bright and clean from edge to edge in every single frame.
+
+The shot progresses in four stages inside this single continuous move:
+First, only her walking legs fill the frame: brown ankle boots stepping forward on the white background, the hem of a long dark brown skirt swinging just above her ankles, and the pale yellow horizontal bars sliding past behind her.
+Then the pull-back reveals her waist: the deep red sash tied in a large bow on her left hip becomes clearly readable, the long dark brown skirt opens and swings from side to side with each step, and the thin pastel arc lines drift behind her.
+Then her torso enters the frame: the pale pink blouse with its fluffy white fur collar fills the upper part of the picture, her chestnut-brown hair falls over her shoulders, and the tips of her two fluffy wolf ears appear at the top edge of the frame.
+Finally the camera settles on a medium shot of her upper body and the very top of her skirt, her fluffy brown wolf tail swinging behind her, and she keeps walking forward at a steady even pace until the last frame.
+
+Throughout the whole shot she walks at a steady pace with an even gait; the skirt swings softly from side to side with each step and never reads as a rigid trouser leg, the pale yellow horizontal bars keep their exact height and thickness as in <Video 1>, the thin pastel arc lines keep their exact positions, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

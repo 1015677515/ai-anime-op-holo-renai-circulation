@@ -1,0 +1,66 @@
+# A/B 提示词对照 —— 恋爱循环 S1 / 赫萝换角色
+# 两版唯一差异是 prompt，其余参数必须完全一致：
+#   1344x768 / length=22 / steps=4 / euler / seed 42
+#   ref_images.ref_image_0 = horo_ref_01.png
+#   ref_videos.ref_video_0 = renai_S1_22f_1080p.mp4 (22帧, 1:1 映射)
+
+# ============================================================
+# A 组 —— 旧版（我最初手写的，非官方规范）
+# ============================================================
+subject_definitions:
+<Holo> is a young wolf harvest deity with long straight chestnut-brown hair reaching her waist, red-amber eyes, and two fluffy wolf ears on top of her head.
+<Picture 1> is her identity reference and defines her face, hair, outfit and proportions.
+<Video 1> supplies body motion, gesture timing and camera framing.
+
+summary:
+An extreme close-up of Holo singing, the camera tilting down from her hair and forehead to her mouth.
+
+retention_analysis:
+<Picture 1> (identity): fully_preserved - wolf ears, chestnut-brown long hair, red eyes, skin tone
+<Video 1> (motion): fully_preserved - the camera tilt direction and the mouth movement timing
+
+detailed_description:
+[2D cel-shaded anime, flat colors, clean lineart, soft studio lighting, white background]
+
+[Shot 1] Extreme close-up framing only the lower half of her face: two wolf ears at the top edge, chestnut-brown hair falling on both sides, one eye partially visible, pale skin, lips opening as she sings.
+
+overall_soundscape:
+Quiet indoor room tone.
+
+non_diegetic_music:
+None.
+
+No text, no subtitles, no watermark.
+
+
+# ============================================================
+# B 组 —— 新版（按官方 VIDEO_PROMPT_WRITING_GUIDE_ref_en.md 规范）
+# 关键差异：
+#   1. 角色用 <Subject N> 定义，不用 <Picture N> 单独立条
+#   2. summary 带 [video editing + reference generation] 前缀 + 规定句式
+#   3. retention_analysis 用 partially_preserved / attribute_transfer
+#   4. 风格前置在 [Shot 1] 之前，[Shot 1] 不带时间戳
+#   5. 无音频写 N/A
+# ============================================================
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing a girl's face in an extreme close-up against a plain white background.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, and two fluffy wolf ears on top of her head.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The girl in the source video is replaced by <Subject 2> while the framing, the slow downward camera tilt and the mouth movement of <Subject 1> stay unchanged.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): partially_preserved - the framing, camera tilt and mouth movement rhythm are retained; the original character's appearance is not.
+<Subject 2> (appears in [Shot 1]): fully_preserved - wolf ears, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+<Video 1> (cut and pacing structure): fully_preserved - a single continuous shot with one slow downward tilt.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and a pure white background.
+[Shot 1] The shot begins from the first frame of <Video 1>. An extreme close-up crops the top of the head, then tilts slowly downward to reveal the eyes and finally the mouth. The character is <Subject 2>: two fluffy wolf ears enter the frame first, then chestnut-brown hair falls on both sides of the face, then the red-amber eyes appear, and finally the mouth opens and closes in a singing rhythm.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

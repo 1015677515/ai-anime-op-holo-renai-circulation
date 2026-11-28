@@ -1,0 +1,21 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>, showing on a pure white background a small girl standing in the middle of pale yellow and pastel arc lines, walking in place, with a large glowing pink title above her: the three large characters forming a Japanese title, plus a small line of pale blue subtitle text underneath it.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight chestnut-brown hair, red-amber eyes, two fluffy wolf ears on top of her head, and a fluffy brown wolf tail. She wears a pale pink blouse with a fluffy white fur collar, a deep red sash tied in a large bow on her left hip, a long dark brown skirt, and brown ankle boots.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The small girl standing in the frame is replaced by <Subject 2>, and the large glowing pink title above her is changed: its first character becomes the character 狼 instead of 化, so the title reads 狼物語, while the rest of the layout, the glow and the pale blue subtitle underneath stay exactly where they are.
+
+retention_analysis:
+<Subject 1> (appears throughout): partially_preserved - the static framing, the position and size of the girl in the frame, the pale yellow and pastel arc background lines, and the exact position, size and glow of the pink title block are retained; the original character's appearance is not.
+<Subject 2> (appears throughout): fully_preserved - wolf ears, the fluffy wolf tail, chestnut-brown long hair, red-amber eyes and pale skin are retained.
+The title (appears throughout): partially_preserved - its position, scale and pink glow stay identical, and only its first character differs.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart, crisp silhouettes and a pure white background.
+[Shot 1] During 00:00.000-00:01.583, the camera holds a completely static wide shot. The camera does not pan, does not tilt, does not zoom and does not roll for the whole shot.
+The upper part of the frame is occupied by a large glowing pink title block: three broad characters in white with a soft pink halo, standing at the same position and scale as in the source video. The first character of the title is the character 狼, the second is 物 and the third is 語, so the whole title reads 狼物語 and is clearly legible. Underneath the title runs one short line of small pale blue subtitle text in the same position as in the source video, reading ホロ ウルフ.
+<Subject 2> stands small in the middle-lower part of the frame, inside a ring of pale yellow and pastel arc lines, and walks in place without travelling: her body stays at the same spot, her legs take small alternating steps, the hem of her long dark brown skirt sways gently with each step, and her fluffy brown wolf tail moves slightly behind her. Her pale pink blouse with its fluffy white fur collar and the deep red sash tied in a large bow on her left hip stay clearly readable even at this small size.
+Throughout the whole shot nothing else changes: the title block keeps exactly the same position, size and glow, the pale blue subtitle stays beneath it, the background lines stay where they are, every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

@@ -1,0 +1,34 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: a girl with short pink hair in a pale pink dress and a long pink coat with white turned-back sleeve cuffs stands facing the camera with both arms spread wide while the long sleeves of her coat fly out to the sides; behind her is a pale blue background with soft white and clear blue shapes and one large pale blue silhouette figure standing to her right.
+<Subject 2> is Holo, whose appearance comes from <Picture 1>: long straight hair that reaches her waist, two large fluffy wolf ears standing upright on top of her head, and a large fluffy wolf tail. She wears a blouse with a thick fluffy fur collar around her neck, a sash tied in a large bow on her left hip, a long skirt that reaches her ankles, and ankle boots. In this shot her whole figure is repainted in one pink palette that follows the shading of her original outfit: her hair is a mid pink around RGB 228 153 158, her blouse is a pale pink around RGB 251 217 218, the thick fur collar is the lightest near-white pink around RGB 251 232 232, the sash bow on her left hip is a deep rose around RGB 154 95 101, the long skirt that reaches her ankles is the deepest rose around RGB 140 85 92, and her ankle boots are the darkest rose around RGB 120 72 78.
+<Picture 2> is the first frame of [Shot 1], fixing the framing, the size and the position: <Subject 2> stands at the centre of the frame facing the camera with both arms spread wide, her long deepest rose skirt hanging down, her long pale pink hair falling past her waist, her two fluffy wolf ears upright on top of her head, her fluffy tail swinging out to the right, over the pale blue background.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> and its first frame is exactly <Picture 2>. The girl in the source video is completely replaced by <Subject 2>: the short pink hair, the pale pink dress, the long pink coat with its white turned-back sleeve cuffs and the bare legs of the source figure are all gone, and in their place <Subject 2> has long waist-length hair, two upright wolf ears, a fluffy wolf tail, a fur-collared blouse, a sash bow on her left hip, a long ankle-length skirt and ankle boots, all painted in one pink palette that follows the shading of her original outfit, with the deepest rose on the long skirt and the sash bow and the lightest near-white pink on the fur collar. The spread arms, the flying sleeves, the small idle motions and the pale blue background with its soft shapes and the large pale blue silhouette figure all stay as they are.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the spread arms, the flying sleeves and the pale blue background with its soft shapes are retained; the original character's identity and costume are not.
+<Subject 2>: fully_preserved - the long waist-length hair, the two large fluffy wolf ears standing upright on top of her head, the large fluffy wolf tail, the fur-collared blouse, the sash tied in a large bow on her left hip, the long ankle-length skirt and the ankle boots are all retained in shape, and every one of them is repainted inside the one pink palette, with the long skirt and the sash bow in the deepest rose and the fur collar in the lightest near-white pink.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject position, subject size and background.
+The size and the placement of <Subject 2>: fully_preserved - she keeps exactly the same size and the same position in the frame as in <Picture 2> from the first frame to the last.
+The pale blue background: fully_preserved - it stays the same pale blue tone around RGB 226 246 251 with the same soft white shapes, the same clear blue shapes and the same large pale blue silhouette figure standing behind her.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, thin uniform lineart and crisp silhouettes, on a pale blue background.
+[Shot 1] During 00:00.000-00:01.833, the camera holds a static shot. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with <Subject 2> standing at the centre of the frame facing the camera, both arms spread wide.
+The whole picture is drawn in one narrow palette: the thin outlines are a deep rose around RGB 120 72 78, the deepest filled areas are a deep rose around RGB 140 85 92 and are used for the long skirt and the sash bow, the mid filled areas are a pink around RGB 228 153 158 and are used for her hair, the light filled areas are a pale pink around RGB 251 217 218 and are used for her blouse, the lightest areas are a near-white pink around RGB 251 232 232 and are used for the fur collar, and the background is the pale blue around RGB 226 246 251.
+
+The shot progresses in two stages.
+First, during 00:00.000-00:00.917, she holds the pose: both arms spread wide to the sides with the long sleeves flying out, her chest and waist facing the camera, the near-white fur collar bunched around her neck and the deep rose sash bow on her left hip, the long deepest rose skirt hanging straight down and reaching her ankle boots, while her long pale pink hair lifts and settles at the tips.
+Then, during 00:00.917-00:01.833, she keeps the same pose in the same place until the last frame: her two fluffy wolf ears tip slightly, her fluffy tail swings slowly out to the right behind her, the long skirt swings a little at the hem, her hair settles, and the soft white and clear blue shapes drift slowly across the pale blue background behind her while the large pale blue silhouette figure stays standing behind her to the right.
+
+Her costume stays clearly readable the whole time: the near-white fur collar sits around her neck in a soft even band, the deep rose sash bow sits on her left hip tied as a large bow with its ends hanging down, the long deepest rose skirt reaches her ankle boots, and the two large fluffy wolf ears stand upright on top of her head.
+Her whole figure is painted in the one pink palette, with a single even flat colour inside each area: the long skirt and the sash bow are the deepest rose, the fur collar is the lightest near-white pink, and the thin outlines are the darkest rose of all.
+Her arms stay spread wide and her sleeves stay flying out to the sides for the whole shot, and only her ears, her tail, her skirt and her hair move.
+The scene is lit flat and evenly, and the pale blue background stays clean and even from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A

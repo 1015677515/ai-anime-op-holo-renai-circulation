@@ -1,0 +1,33 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: on a pale blue background with a soft cyan glow behind her, a girl holds a white cloth banner stretched between her two hands out in front of her, raises it from below her chin up to her forehead, and holds it there as a headband for the rest of the shot while her two hands stay raised at either side of her head. The white cloth in <Picture 2> is blank, and lettering appears on it in this shot.
+<Subject 2> is the lettering on the white cloth banner, and it is the one thing in this video that must be drawn as readable text. It is set in a broad Japanese Mincho serif face with thick strokes, clear serif terminals and strong thick-to-thin contrast. The row carries three marks in a line along the cloth: the character 贤 on the left, a small solid pink heart in the middle, and the character 狼 on the right, so the row reads 贤 ♥ 狼 from left to right. The two characters are painted in one flat dark teal around RGB 42 92 96, and the heart is one flat solid pink with no outline.
+<Picture 2> is the first frame of [Shot 1], fixing the framing, the position and the blank cloth: the girl is caught with her two hands holding the white cloth stretched out below her chin, her whole face visible above it with her eyes open, the cloth completely blank with no lettering on it at all, over a pale blue background with a soft cyan glow behind her.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + keyframe completion] The target video continues from the first frame of <Video 1> and its first frame is exactly <Picture 2>. The white cloth banner in <Picture 2> is blank, and in the target video the lettering <Subject 2> is drawn onto that cloth: the character 贤 on the left, a small solid pink heart in the middle and the character 狼 on the right, so the row reads 贤 ♥ 狼 from left to right. Everything else is carried over from <Video 1> unchanged: the girl, her clothing, her two raised arms, her hair, her face, the white cloth and its soft folds, the rise of the banner from below her chin up to her forehead, the way she holds it there as a headband with both hands still raised, the pale blue background with its soft cyan glow and the flat cel-shaded anime style.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the girl, her hair, her face, her clothing, her two raised arms and hands, the white cloth banner with its soft folds, the rise of the banner from below her chin up to her forehead, the way both hands stay raised at either side of her head, the pale blue background with its soft cyan glow and the flat cel-shaded anime style are all retained exactly as they are in <Video 1>.
+<Subject 2>: fully_preserved - the three marks stay in the same left-to-right order, at the same size, in the same positions along the cloth and in the same dark teal and pink colours in every frame where the cloth is visible, and the row reads 贤 ♥ 狼 from left to right in every frame.
+<Picture 2>: used as the concrete opening frame - the first frame of the target video reproduces it exactly in composition, subject position, subject size and background, with the cloth still blank at that instant.
+Everything else in the picture: fully_preserved - the framing, the camera, the timing, the motion, the background, the lighting and the style stay exactly as they are in <Video 1>.
+
+detailed_description:
+The target video is in a flat 2D cel-shaded anime style with hard edges, uniform lineart and crisp silhouettes, on a pale blue background with a soft cyan glow behind her.
+[Shot 1] During 00:00.000-00:01.333, the camera holds a completely static medium close-up of the girl from the chest up. The camera does not pan, does not tilt, does not zoom and does not roll.
+The shot begins exactly from <Picture 2>: its first frame is <Picture 2>, with the white cloth blank and hanging below her chin, her face visible above it and her eyes open.
+The task is to draw the lettering onto the white cloth banner, nothing more: take the picture of <Video 1> as it is and paint the row <Subject 2> onto the cloth.
+The shot progresses in three stages inside this single fixed framing.
+First, during 00:00.000-00:00.167, both of her hands hold the cloth stretched out below her chin: the character 贤 sits on the left of the cloth, the small solid pink heart sits in the middle and the character 狼 sits on the right, and her whole face is visible above the cloth with her eyes open.
+Then, during 00:00.167-00:00.500, she raises the cloth steadily upward with both hands: it rises from below her chin up across her face and reaches the level of her forehead, her eyes close partway as the cloth passes them, and the three marks 贤, the pink heart and 狼 stay in the same order on the cloth as it rises.
+Finally, during 00:00.500-00:01.333, the cloth stays at her forehead as a headband for the rest of the shot: both of her hands stay raised at either side of her head holding the cloth taut, her eyes open again, the three marks 贤, the pink heart and 狼 sit in a row across her forehead on the band, and her expression softens into a small calm smile.
+
+The lettering is written in a broad Japanese Mincho serif face: thick strokes with clear serif terminals and strong thick-to-thin contrast, painted flat on the white cloth. All three marks keep the same size and the same positions along the cloth, each one upright, clearly formed and easy to read, and the row reads 贤 ♥ 狼 from left to right for as long as the cloth is in the picture.
+The character on the left of the row is 贤, the mark in the middle is a small solid pink heart with no outline, and the character on the right of the row is 狼.
+Everything else stays exactly as it is in <Video 1>: the girl, her hair, her face, her clothing, her arms and hands, the white cloth with its soft folds and its shading, the pale blue background with its soft cyan glow, the framing, the timing and the motion.
+The scene is lit flat and evenly, and the pale blue background stays even and clean from edge to edge in every single frame.
+Every silhouette edge stays sharp and clean, and there is no motion blur and no trailing smear.
+
+overall_soundscape: N/A
+non_diegetic_music: N/A
